@@ -6,7 +6,8 @@ Runs in the children's desktop session (autostart). Settings: /etc/kids-pc/remin
   break_after_minutes   continuous use before a "take a break" reminder (input within idle_reset_minutes)
   idle_reset_minutes    this long with no keyboard/mouse counts as a break
   bedtime               "HH:MM"; a warning bedtime_warning_minutes before, one at bedtime, then
-                        one every after_bedtime_every_minutes while someone is still using it
+                        one every after_bedtime_every_minutes while someone is still using it.
+                        "" (empty) = no bedtime reminders at all
   quiet                 true = show the message without speaking
 """
 from __future__ import annotations
@@ -72,6 +73,9 @@ def main() -> None:
         if streak >= cfg["break_after_minutes"] * 60:
             remind(cfg["break_message"], cfg["quiet"])
             streak = 0.0
+        if not cfg["bedtime"]:  # "" = no bedtime reminders, break reminders only
+            time.sleep(TICK)
+            continue
         bed = bedtime_today(cfg["bedtime"], now)
         warn_at = bed - dt.timedelta(minutes=cfg["bedtime_warning_minutes"])
         today = now.date().isoformat()

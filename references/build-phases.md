@@ -105,7 +105,7 @@ library and videos on the data disk.
   - After 45 min of continuous use it speaks and shows "Time for a short break!".
   - It gives a "bedtime in 15 minutes" warning, a bedtime message, then a reminder every 30 min if someone is
     still using the computer.
-  - It only reminds; nothing closes.
+  - It only reminds; nothing closes. Set `"bedtime": ""` for break reminders only (no bedtime messages).
 - **Message to the screen:** `kids-say "Dinner in 5 minutes"` shows a big message and reads it aloud. Run it from
   the support login; it switches to the child's session by itself.
 - **Spoken launch:** lg-run says "Opening <name>" through `kids-speak` (an Indian-English flite voice if
