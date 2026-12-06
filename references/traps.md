@@ -37,6 +37,7 @@
 | Dock (plank) pushes windows near the bottom up | Its strut reserves the bottom; place the screen-time widget above it. |
 | `scp file "host:/path/With Space/"` | SFTP mode makes a folder literally named `With\ Space`. Use `ssh host 'cat > "/path/With Space/f"' < f`. |
 | CRLF in an id list written on Windows | Every `flatpak install` fails "Invalid id". `sed -i 's/\r$//'` first. |
+| Editing scripts with Python on Windows (`Path.write_text`) | It writes CRLF; a script with a CRLF shebang fails with "No such file or directory". Git Bash's `grep $'\r'` does not see the CR. Convert with bytes (`b.replace(b"\r\n", b"\n")`) and keep `* text=auto eol=lf` in `.gitattributes`. |
 
 ## Content
 
@@ -64,3 +65,4 @@
 | SSH password logins still on | On a strange network anyone can guess. `config/50-kids-pc.conf`: keys only. |
 | Old Timeshift snapshots at handover | They contain the setup sudo file and the Wi-Fi passwords. Delete them all after the lock-down, then take a fresh one. |
 | Timeshift crashes after rsync (`free(): invalid pointer`) | Delete the partial snapshot directory and run it again. |
+| `systemctl show -p Result` of a unit that does not exist | Says `success`. A health check must first confirm the unit file exists (`kids_pc_check.py` matches by name pattern). |

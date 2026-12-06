@@ -17,6 +17,8 @@ A [Claude skill](https://docs.claude.com/en/docs/agents-and-tools/agent-skills) 
   - a memory guard always picks the game, never the desktop.
 - **Safe internet.** Family DNS filtering over DNS-over-TLS, a locked Firefox policy, game lobbies and chat blocked, and unfiltered streaming apps removed.
 - **Hot-climate cooling.** A measured power cap, an earlier fan curve and a thermal safety net take full load from 84 °C to 72 °C. It also switches itself back on after a power cut.
+- **Looked after without anyone noticing.** The children's own work (drawings, projects, game saves) is backed up every day, with 14 days kept, because Timeshift skips `/home`. A daily safety self-check confirms every protection is still in place and writes a report the parent can read remotely. uBlock Origin keeps ads off the online learning sites.
+- **Gentle, never strict.** Spoken break reminders after 45 minutes and a bedtime warning, with nothing locked or closed. Each game says "Opening <name>" so a pre-reader knows she picked the right one. `kids-say` puts a big spoken message on the TV from anywhere.
 - **HDMI sound that just works on a TV,** and **remote support from anywhere** through Tailscale with a hidden key-only support login.
 
 ## The hard-won lessons baked in

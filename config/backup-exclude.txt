@@ -1,0 +1,16 @@
+# Left out of the children's daily work backup (rsync --exclude-from): caches and downloaded content that
+# can be fetched again. Their own saves, drawings, worlds and progress stay in.
+.cache/
+.var/app/*/cache/
+.var/app/space.gaiasky.GaiaSky/
+.var/app/org.luanti.luanti/.minetest/games/
+.local/share/supertuxkart/addons/
+.stellarium/stars/
+.local/share/Trash/
+.local/share/flatpak/
+.local/share/icons/
+.mozilla/firefox/*/cache2/
+.config/mozilla/firefox/*/cache2/
+.zoom/
+snap/
+setup/

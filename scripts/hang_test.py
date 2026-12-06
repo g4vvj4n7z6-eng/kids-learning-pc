@@ -2,7 +2,7 @@
 """Open and close every menu entry and desktop tile on hidden screens, the way the children would.
 
 Parent's request: "you must see that nothing hangs. Every app needs to be tested properly".
-Run on the computer: nohup python3 hang_test.py OUT_DIR [WORKERS] > OUT_DIR.log 2>&1 &
+Run on the mini: nohup python3 hang_test.py OUT_DIR [WORKERS] > OUT_DIR.log 2>&1 &
 
 For each program (launchers that run the same command are tested once):
   1. start it on its own hidden screen (Xvfb :91.., metacity), with sound off so the children hear nothing
@@ -35,7 +35,7 @@ from library_open import book_url  # noqa: E402
 OPEN_TIMEOUT, SETTLE, CLOSE_TIMEOUT, CONFIRM_TIMEOUT = 60, 8, 20, 10
 VIA_LAUNCHER = os.environ.get("LG_VIA_LAUNCHER") == "1"  # 1 = start through /usr/local/bin/lg-run
 LAUNCHER_OF: dict[tuple, str] = {}
-# The children's session bus let tested apps reach their screen (an on-screen keyboard, an Open With box).
+# The children's session bus let tested apps reach their screen: on-screen keyboard, an Open With box).
 PRIVATE_BUS = os.environ.get("LG_SHARED_BUS") != "1"  # default: every hidden screen gets its own bus
 BUS_OF: dict[str, str] = {}
 
@@ -50,7 +50,7 @@ if os.environ.get("LG_FILES"):  # a list of launcher files to test instead (one 
 BACKGROUND = {"kdeinit5", "kded5", "kded6", "klauncher", "kiod5", "kiod6", "kioworker", "kioslave5", "dbus-daemon",
               "at-spi-bus-laun", "at-spi2-registr", "dconf-service", "xdg-dbus-proxy", "gvfsd", "gvfsd-fuse",
               "ibus-daemon", "ibus-x11", "kwalletd5", "kwalletd6", "baloo_file", "kactivitymanage"}
-QUIET = {"SDL_AUDIODRIVER": "dummy", "PULSE_SERVER": "unix:/nonexistent", "PIPEWIRE_REMOTE": "none",
+QUIET = {"LG_QUIET": "1", "SDL_AUDIODRIVER": "dummy", "PULSE_SERVER": "unix:/nonexistent", "PIPEWIRE_REMOTE": "none",
          "ALSOFT_DRIVERS": "null", "AUDIODEV": "null", "DBUS_SESSION_BUS_ADDRESS": "unix:path=/run/user/1000/bus"}
 
 

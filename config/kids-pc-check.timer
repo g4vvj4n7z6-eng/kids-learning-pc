@@ -1,0 +1,10 @@
+[Unit]
+Description=Kids PC safety self-check after boot and daily
+
+[Timer]
+OnBootSec=5min
+OnCalendar=*-*-* 14:00
+Persistent=true
+
+[Install]
+WantedBy=timers.target

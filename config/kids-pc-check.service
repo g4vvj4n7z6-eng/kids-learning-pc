@@ -1,0 +1,7 @@
+[Unit]
+Description=Kids PC safety self-check (reports only)
+After=network-online.target
+
+[Service]
+Type=oneshot
+ExecStart=/usr/local/sbin/kids-pc-check

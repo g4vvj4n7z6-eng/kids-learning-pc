@@ -81,6 +81,36 @@ library and videos on the data disk.
 5. `bash quit_when_closed.sh /usr/share/applications/Zoom.desktop zoom Zoom zoom-client` for tray apps.
 6. Memory guard: `sudo apt install earlyoom`, copy `config/earlyoom` to `/etc/default/`, restart.
 
+### Extras (all advisory or background; nothing locks the children out)
+
+`bash install_extras.sh` (with `--undo` to remove them) installs six extras:
+- **Daily backup of the children's work**
+  - `kids_work_backup.sh`, run by `kids-work-backup.timer`.
+  - It copies the child's home to `/media/Media/Backups/kids-work/<date>` and keeps 14 days. Unchanged files are
+    hard links, so each extra day costs almost nothing.
+  - Downloaded content and caches are left out (`config/backup-exclude.txt`). On the reference build this was
+    1.3 GB in 23 s.
+  - Timeshift leaves `/home` out, so without this nothing the children make is backed up.
+- **Daily safety self-check**
+  - `kids_pc_check.py`, run by `kids-pc-check.timer`, 5 minutes after boot and then daily.
+  - It checks the family DNS, the hosts block, the Firefox lock and ad blocker, and that every launcher goes
+    through lg-run.
+  - It also checks the services and boot-time fixes, the power cap, temperature, free space and SMART, the age
+    of the last backup, the removed apps, and that SSH accepts keys only.
+  - Read it remotely with `cat /var/log/kids-pc-check.txt`.
+- **Ad-free learning sites:** uBlock Origin is force-installed through the Firefox policy
+  (`ExtensionSettings`). Firefox installs it on its next start while online.
+- **Break and bedtime reminders**
+  - `kids_reminders.py`, autostarted in the child's session; settings in `/etc/kids-pc/reminders.json`.
+  - After 45 min of continuous use it speaks and shows "Time for a short break!".
+  - It gives a "bedtime in 15 minutes" warning, a bedtime message, then a reminder every 30 min if someone is
+    still using the computer.
+  - It only reminds; nothing closes.
+- **Message to the screen:** `kids-say "Dinner in 5 minutes"` shows a big message and reads it aloud. Run it from
+  the support login; it switches to the child's session by itself.
+- **Spoken launch:** lg-run says "Opening <name>" through `kids-speak` (an Indian-English flite voice if
+  installed, otherwise speech-dispatcher). `LG_QUIET=1` silences it, and the hang test sets that.
+
 ## 6. Hang test (mandatory)
 
 `python3 hang_test.py OUT 3` opens and closes every menu entry and desktop tile:

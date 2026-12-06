@@ -1,0 +1,9 @@
+[Unit]
+Description=Back up the children's work (drawings, projects, game saves) to the data disk
+After=local-fs.target
+
+[Service]
+Type=oneshot
+ExecStart=/usr/local/sbin/kids-work-backup
+StandardOutput=append:/var/log/kids-work-backup.log
+StandardError=append:/var/log/kids-work-backup.log

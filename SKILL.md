@@ -40,7 +40,7 @@ Follow **references/build-phases.md** step by step. Each phase ends with a check
 | 2 | Learning menu: about 1,100 entries in 30 subject folders | `menu_data/build_menu_data.py`, `install_flatpaks.sh`, `learning_menus.py`, `kids.json`, `check_menus.py`, optional `content/*` packs |
 | 3 | Offline library and lessons | `library_setup.sh`, `library_open.py`, `verify_zims.py`, `lesson_page.py`, `diksha_dl.py` |
 | 4 | Safety: family DNS, game-chat block, apps removed | `family_filter.sh`, `block_game_chat.sh` |
-| 5 | Child-proofing: one game at a time, red dot, STOP, memory guard | `one_game.py` → `/usr/local/bin/lg-run`, `stop_button.py`, `guard_system_apps.py`, `quit_when_closed.sh`, config `earlyoom` |
+| 5 | Child-proofing: one game at a time, red dot, STOP, memory guard; extras: work backup, safety self-check, ad blocker, break/bedtime reminders, spoken messages | `one_game.py` → `/usr/local/bin/lg-run`, `stop_button.py`, `guard_system_apps.py`, `quit_when_closed.sh`, `install_extras.sh`, config `earlyoom` |
 | 6 | Hang test of every entry (hidden screens) | `hang_test.py`, `run_offscreen.sh` |
 | 7 | Desktop and menu look | `simple_desktop.py`, `light_menu.sh`, `wide_menu_patch.sh`, `screentime/` |
 | 8 | Hardware: heat, HDMI sound, power cuts | `config/*`, `heat_test.sh` |

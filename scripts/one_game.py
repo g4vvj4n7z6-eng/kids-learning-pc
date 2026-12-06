@@ -17,6 +17,7 @@ import fcntl
 import json
 import os
 import shlex
+import shutil
 import subprocess
 import sys
 import time
@@ -263,6 +264,13 @@ def watch_game(item: dict) -> None:
         time.sleep(WATCH_SECONDS)
 
 
+def speak(text: str) -> None:
+    """Say it aloud through kids-speak, without waiting (silent if it isn't installed or LG_QUIET=1)."""
+    if shutil.which("kids-speak"):
+        subprocess.Popen(["kids-speak", text], stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL,
+                         start_new_session=True)
+
+
 def tell(text: str) -> None:
     subprocess.Popen(["zenity", "--info", "--no-wrap", "--title=One game at a time", "--timeout=10",
                       f"--text=<span size='x-large'>{text}</span>"],
@@ -311,6 +319,8 @@ def start(path: Path, files: tuple[str, ...] = ()) -> None:
         os.setsid()  # the watcher lives in its own session, so it never counts as part of the game
         watch_game(started)
         os._exit(0)
+    if started is not None and not files:
+        speak(f"Opening {name}")  # a young child hears that she picked the right one
     if same is not None:
         raise_windows(same, table)
     elif busy is not None:

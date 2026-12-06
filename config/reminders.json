@@ -1,0 +1,8 @@
+{
+ "break_after_minutes": 45,
+ "idle_reset_minutes": 5,
+ "bedtime": "20:30",
+ "bedtime_warning_minutes": 15,
+ "after_bedtime_every_minutes": 30,
+ "quiet": false
+}
