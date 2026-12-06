@@ -1,0 +1,35 @@
+<?xml version="1.0"?>
+<!-- Kids PC: last safety net for a 36 C room. If the CPU still reaches 88 C, slow it
+     down (power limit first, then clock) instead of letting it hit the 100 C emergency throttle. -->
+<ThermalConfiguration>
+  <Platform>
+    <Name>Mac mini 2014 hot room</Name>
+    <ProductName>*</ProductName>
+    <Preference>PERFORMANCE</Preference>
+    <ThermalZones>
+      <ThermalZone>
+        <Type>x86_pkg_temp</Type>
+        <TripPoints>
+          <TripPoint>
+            <SensorType>x86_pkg_temp</SensorType>
+            <Temperature>88000</Temperature>
+            <type>passive</type>
+            <ControlType>SEQUENTIAL</ControlType>
+            <CoolingDevice>
+              <index>1</index>
+              <type>rapl_controller</type>
+              <influence>100</influence>
+              <SamplingPeriod>5</SamplingPeriod>
+            </CoolingDevice>
+            <CoolingDevice>
+              <index>2</index>
+              <type>intel_pstate</type>
+              <influence>50</influence>
+              <SamplingPeriod>5</SamplingPeriod>
+            </CoolingDevice>
+          </TripPoint>
+        </TripPoints>
+      </ThermalZone>
+    </ThermalZones>
+  </Platform>
+</ThermalConfiguration>

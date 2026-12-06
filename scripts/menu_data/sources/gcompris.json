@@ -1,0 +1,1388 @@
+[
+{
+"id": "adjacent_numbers",
+"title": "Find the adjacent numbers",
+"desc": "Find the missing adjacent numbers.",
+"section": "math numeration",
+"difficulty": 1
+},
+{
+"id": "advanced_colors",
+"title": "Advanced colors",
+"desc": "Select the butterfly of the correct color.",
+"section": "reading colors vocabulary",
+"difficulty": 6
+},
+{
+"id": "algebra_by",
+"title": "Multiplication of numbers",
+"desc": "Practice the multiplication operation.",
+"section": "math multiplication arithmetic",
+"difficulty": 3
+},
+{
+"id": "algebra_div",
+"title": "Division of numbers",
+"desc": "Practice the division operation.",
+"section": "math division arithmetic",
+"difficulty": 6
+},
+{
+"id": "algebra_minus",
+"title": "Subtraction of numbers",
+"desc": "Practice the subtraction operation.",
+"section": "math subtraction arithmetic",
+"difficulty": 4
+},
+{
+"id": "algebra_plus",
+"title": "Addition of numbers",
+"desc": "Practice the addition of numbers.",
+"section": "math addition arithmetic",
+"difficulty": 3
+},
+{
+"id": "algorithm",
+"title": "Logical associations",
+"desc": "Complete the arrangement of fruits.",
+"section": "discovery logic",
+"difficulty": 2
+},
+{
+"id": "align4",
+"title": "Align four (against Tux)",
+"desc": "Line up four tokens.",
+"section": "strategy",
+"difficulty": 2
+},
+{
+"id": "align4_2players",
+"title": "Align four (with a friend)",
+"desc": "Line up four tokens.",
+"section": "strategy",
+"difficulty": 2
+},
+{
+"id": "alphabet-sequence",
+"title": "Alphabet sequence",
+"desc": "Move the helicopter to catch the clouds following the order of the alphabet.",
+"section": "reading letters",
+"difficulty": 2
+},
+{
+"id": "analog_electricity",
+"title": "Analog electricity",
+"desc": "Create and simulate an analog electric schema.",
+"section": "sciences experiment",
+"difficulty": 6
+},
+{
+"id": "baby_keyboard",
+"title": "My first keyboard",
+"desc": "A simple activity to discover the keyboard.",
+"section": "computer keyboard letters numeration",
+"difficulty": 1
+},
+{
+"id": "baby_mouse",
+"title": "My first mouse",
+"desc": "Move the mouse or touch the screen and observe the result.",
+"section": "computer mouse",
+"difficulty": 1
+},
+{
+"id": "baby_tangram",
+"title": "Simple puzzle",
+"desc": "Match the objects with their shapes.",
+"section": "puzzle",
+"difficulty": 1
+},
+{
+"id": "baby_wordprocessor",
+"title": "My first word processor",
+"desc": "Write your first texts.",
+"section": "computer keyboard reading letters",
+"difficulty": 2
+},
+{
+"id": "babymatch",
+"title": "Matching items",
+"desc": "Drag and drop the items to match them.",
+"section": "reading vocabulary",
+"difficulty": 1
+},
+{
+"id": "babyshapes",
+"title": "Complete the puzzle",
+"desc": "Drag and drop the shapes on their respective targets.",
+"section": "computer",
+"difficulty": 1
+},
+{
+"id": "balancebox",
+"title": "Balance box",
+"desc": "Navigate the ball to the door by tilting the box.",
+"section": "mobile fun",
+"difficulty": 2
+},
+{
+"id": "ballcatch",
+"title": "Make the ball go to Tux",
+"desc": "Press the left and right arrow keys at the same time, to make the ball go in a straight line.",
+"section": "computer keyboard",
+"difficulty": 1
+},
+{
+"id": "bargame",
+"title": "Bargame (against Tux)",
+"desc": "Anticipate and force the other player to place a ball in the last hole.",
+"section": "strategy",
+"difficulty": 2
+},
+{
+"id": "bargame_2players",
+"title": "Bargame (with a friend)",
+"desc": "Anticipate and force the other player to place a ball in the last hole.",
+"section": "strategy",
+"difficulty": 2
+},
+{
+"id": "binary_bulb",
+"title": "Binary bulbs",
+"desc": "This activity helps you to learn the concept of conversion from decimal number system to binary number system.",
+"section": "sciences experiment",
+"difficulty": 3
+},
+{
+"id": "braille_alphabets",
+"title": "Discover the braille system",
+"desc": "Learn and memorize the braille system.",
+"section": "reading letters braille",
+"difficulty": 5
+},
+{
+"id": "braille_fun",
+"title": "Braille fun",
+"desc": "Practice braille letters.",
+"section": "reading braille letters",
+"difficulty": 6
+},
+{
+"id": "calcudoku",
+"title": "Calcudoku",
+"desc": "Solve the Calcudoku.",
+"section": "math arithmetic",
+"difficulty": 4
+},
+{
+"id": "calendar",
+"title": "Calendar",
+"desc": "Read the instructions and select the correct date on the calendar.",
+"section": "math measures",
+"difficulty": 4
+},
+{
+"id": "canal_lock",
+"title": "Operate a canal lock",
+"desc": "Tux is in trouble, and needs to take his boat through a lock. Help Tux and find out how a canal lock works.",
+"section": "sciences experiment",
+"difficulty": 2
+},
+{
+"id": "categorization",
+"title": "Categorization",
+"desc": "Categorize the items into correct and incorrect groups.",
+"section": "reading vocabulary",
+"difficulty": 4
+},
+{
+"id": "checkers",
+"title": "Play checkers (against Tux)",
+"desc": "Capture all your opponent's pieces before your opponent captures all of yours.",
+"section": "strategy",
+"difficulty": 4
+},
+{
+"id": "checkers_2players",
+"title": "Play checkers (with a friend)",
+"desc": "Capture all your opponent's pieces before your opponent captures all of yours.",
+"section": "strategy",
+"difficulty": 4
+},
+{
+"id": "chess",
+"title": "Play chess (against Tux)",
+"desc": "Discover and practice chess.",
+"section": "strategy",
+"difficulty": 6
+},
+{
+"id": "chess_2players",
+"title": "Play chess (with a friend)",
+"desc": "Discover and practice chess.",
+"section": "strategy",
+"difficulty": 6
+},
+{
+"id": "chess_partyend",
+"title": "End of chess game",
+"desc": "Play the end of a chess game against Tux.",
+"section": "strategy",
+"difficulty": 6
+},
+{
+"id": "chronos",
+"title": "Chronos",
+"desc": "Drag and Drop the items to organize the story.",
+"section": "sciences history",
+"difficulty": 1
+},
+{
+"id": "click_on_letter",
+"title": "Click on a lowercase letter",
+"desc": "Listen to a letter and click on it.",
+"section": "reading letters",
+"difficulty": 2
+},
+{
+"id": "click_on_letter_up",
+"title": "Click on an uppercase letter",
+"desc": "Listen to a letter and click on it.",
+"section": "reading letters",
+"difficulty": 2
+},
+{
+"id": "clickanddraw",
+"title": "Click and draw",
+"desc": "Draw the picture by clicking on the selected points.",
+"section": "computer mouse",
+"difficulty": 1
+},
+{
+"id": "clickgame",
+"title": "Click on me",
+"desc": "Catch all the swimming fish before they leave the fish tank.",
+"section": "computer mouse",
+"difficulty": 1
+},
+{
+"id": "clockgame",
+"title": "Learning clock",
+"desc": "Learn how to tell the time on an analog clock.",
+"section": "math measures",
+"difficulty": 2
+},
+{
+"id": "color_mix",
+"title": "Mixing paint colors",
+"desc": "Discover paint color mixing.",
+"section": "sciences experiment color",
+"difficulty": 4
+},
+{
+"id": "color_mix_light",
+"title": "Mixing light colors",
+"desc": "Discover light color mixing.",
+"section": "sciences experiment color",
+"difficulty": 4
+},
+{
+"id": "colors",
+"title": "Colors",
+"desc": "Click on the right color.",
+"section": "reading color vocabulary",
+"difficulty": 1
+},
+{
+"id": "comparator",
+"title": "Compare numbers",
+"desc": "Compare the numbers and choose the corresponding sign.",
+"section": "math numeration",
+"difficulty": 2
+},
+{
+"id": "crane",
+"title": "Build the same model",
+"desc": "Drive the crane and copy the model.",
+"section": "puzzle",
+"difficulty": 2
+},
+{
+"id": "details",
+"title": "Find the details",
+"desc": "Drag and Drop the shapes on their respective targets.",
+"section": "discovery arts",
+"difficulty": 1
+},
+{
+"id": "digital_electricity",
+"title": "Digital electricity",
+"desc": "Create and simulate a digital logic circuit.",
+"section": "sciences experiment",
+"difficulty": 6
+},
+{
+"id": "drawing_wheels",
+"title": "Drawing wheels",
+"desc": "Roll the gear in the cogwheel to draw.",
+"section": "discovery arts fun",
+"difficulty": 1
+},
+{
+"id": "drawletters",
+"title": "Draw letters",
+"desc": "Connect the dots to draw the letters.",
+"section": "reading letters",
+"difficulty": 1
+},
+{
+"id": "drawnumbers",
+"title": "Draw numbers",
+"desc": "Connect the dots to draw numbers from 0 to 9.",
+"section": "math numeration",
+"difficulty": 1
+},
+{
+"id": "enumerate",
+"title": "Count the items",
+"desc": "Place the items in the best way to count them.",
+"section": "math numeration",
+"difficulty": 2
+},
+{
+"id": "erase",
+"title": "Move the mouse or touch the screen",
+"desc": "Move the mouse or touch the screen to erase the blocks and discover the hidden picture.",
+"section": "computer mouse",
+"difficulty": 1
+},
+{
+"id": "erase_2clic",
+"title": "Double tap or double click",
+"desc": "Double tap or double click to erase the blocks and discover the hidden picture.",
+"section": "computer mouse",
+"difficulty": 2
+},
+{
+"id": "erase_clic",
+"title": "Click or tap",
+"desc": "Click or tap to erase the blocks and discover the hidden picture.",
+"section": "computer mouse",
+"difficulty": 1
+},
+{
+"id": "explore_farm_animals",
+"title": "Explore farm animals",
+"desc": "Learn about farm animals, what sounds they make, and interesting facts.",
+"section": "sciences experiment",
+"difficulty": 2
+},
+{
+"id": "explore_monuments",
+"title": "Explore monuments",
+"desc": "Explore monuments around the world.",
+"section": "sciences geography",
+"difficulty": 3
+},
+{
+"id": "explore_world_animals",
+"title": "Explore world animals",
+"desc": "Learn about world animals, interesting facts and their location on a map.",
+"section": "sciences experiment",
+"difficulty": 4
+},
+{
+"id": "explore_world_music",
+"title": "Explore world music",
+"desc": "Learn about the music of the world.",
+"section": "discovery music",
+"difficulty": 4
+},
+{
+"id": "family",
+"title": "Family",
+"desc": "Select the name you should call this family member.",
+"section": "sciences history",
+"difficulty": 2
+},
+{
+"id": "family_find_relative",
+"title": "Point the relatives",
+"desc": "Select two people which have the given relationship.",
+"section": "sciences history",
+"difficulty": 2
+},
+{
+"id": "fifteen",
+"title": "The fifteen puzzle",
+"desc": "Move each item to recreate the image.",
+"section": "discovery logic",
+"difficulty": 5
+},
+{
+"id": "find_the_day",
+"title": "Find the day",
+"desc": "Find the correct date and select it on the calendar.",
+"section": "math measures",
+"difficulty": 6
+},
+{
+"id": "followline",
+"title": "Control the hose-pipe",
+"desc": "The fireman needs to stop the fire, but the hose is blocked.",
+"section": "computer mouse",
+"difficulty": 1
+},
+{
+"id": "football",
+"title": "The football game",
+"desc": "Kick the ball into the goal.",
+"section": "fun",
+"difficulty": 1
+},
+{
+"id": "fractions_create",
+"title": "Create the fractions",
+"desc": "Select the appropriate number of parts to represent the given fraction.",
+"section": "math arithmetic",
+"difficulty": 5
+},
+{
+"id": "fractions_find",
+"title": "Find the fractions",
+"desc": "Find the correct numerator and denominator of the represented fraction.",
+"section": "math arithmetic",
+"difficulty": 5
+},
+{
+"id": "frieze",
+"title": "Frieze",
+"desc": "Reproduce and complete the frieze.",
+"section": "discovery logic",
+"difficulty": 1
+},
+{
+"id": "geo-country",
+"title": "Locate the region",
+"desc": "Place the regions on the country maps.",
+"section": "sciences geography",
+"difficulty": 2
+},
+{
+"id": "geography",
+"title": "Locate the countries",
+"desc": "Place the continents and countries on the world map.",
+"section": "sciences geography",
+"difficulty": 2
+},
+{
+"id": "gletters",
+"title": "Simple letters",
+"desc": "Type the falling letters before they reach the ground.",
+"section": "computer keyboard reading letters",
+"difficulty": 2
+},
+{
+"id": "gnumch-equality",
+"title": "Gnumch equality",
+"desc": "Guide the Number Muncher to the expressions that equal the number at the bottom of the screen.",
+"section": "math arithmetic",
+"difficulty": 3
+},
+{
+"id": "gnumch-factors",
+"title": "Gnumch factors",
+"desc": "Guide the Number Muncher to all the factors of the number at the bottom of the screen.",
+"section": "math arithmetic",
+"difficulty": 5
+},
+{
+"id": "gnumch-inequality",
+"title": "Gnumch inequality",
+"desc": "Guide the Number Muncher to all the expressions that do not equal the number at the bottom of the screen.",
+"section": "math arithmetic",
+"difficulty": 3
+},
+{
+"id": "gnumch-multiples",
+"title": "Gnumch multiples",
+"desc": "Guide the Number Muncher to all the multiples of the number at the bottom of the screen.",
+"section": "math arithmetic",
+"difficulty": 3
+},
+{
+"id": "gnumch-primes",
+"title": "Gnumch primes",
+"desc": "Guide the Number Muncher to all the prime numbers.",
+"section": "math arithmetic",
+"difficulty": 6
+},
+{
+"id": "graduated_line_read",
+"title": "Read a graduated line",
+"desc": "Read values on a graduated line.",
+"section": "math numeration",
+"difficulty": 1
+},
+{
+"id": "graduated_line_use",
+"title": "Use a graduated line",
+"desc": "Place values on a graduated line.",
+"section": "math numeration",
+"difficulty": 1
+},
+{
+"id": "grammar_analysis",
+"title": "Grammatical analysis",
+"desc": "Identify grammatical classes in the given sentences.",
+"section": "reading words",
+"difficulty": 3
+},
+{
+"id": "grammar_classes",
+"title": "Grammatical classes",
+"desc": "Identify grammatical classes in the given sentences.",
+"section": "reading words",
+"difficulty": 3
+},
+{
+"id": "graph-coloring",
+"title": "Graph coloring",
+"desc": "Color the graph so that no two adjacent nodes have the same color.",
+"section": "discovery logic",
+"difficulty": 2
+},
+{
+"id": "gravity",
+"title": "Gravity",
+"desc": "Introduction to the concept of gravity.",
+"section": "sciences experiment",
+"difficulty": 3
+},
+{
+"id": "guess24",
+"title": "Guess 24",
+"desc": "",
+"section": "math arithmetic",
+"difficulty": 4
+},
+{
+"id": "guesscount",
+"title": "Guesscount",
+"desc": "Find the operations to get the required result.",
+"section": "math arithmetic",
+"difficulty": 3
+},
+{
+"id": "guessnumber",
+"title": "Guess a number",
+"desc": "Help Tux escape the cave by finding the hidden number.",
+"section": "math numeration",
+"difficulty": 3
+},
+{
+"id": "hangman",
+"title": "The classic hangman game",
+"desc": "Guess the letters of the given word.",
+"section": "keyboard reading words",
+"difficulty": 5
+},
+{
+"id": "hanoi",
+"title": "Simplified Tower of Hanoi",
+"desc": "Copy the tower on the right-hand side onto the empty peg.",
+"section": "discovery logic",
+"difficulty": 2
+},
+{
+"id": "hanoi_real",
+"title": "The Tower of Hanoi",
+"desc": "Move the tower from the left-hand side onto the right-side peg.",
+"section": "discovery logic",
+"difficulty": 5
+},
+{
+"id": "hexagon",
+"title": "Hexagon",
+"desc": "Find the strawberry by clicking on the blue fields.",
+"section": "fun",
+"difficulty": 2
+},
+{
+"id": "imagename",
+"title": "Name the image",
+"desc": "Drag and Drop each item above its name.",
+"section": "reading words",
+"difficulty": 3
+},
+{
+"id": "instruments",
+"title": "Music instruments",
+"desc": "Click on the correct musical instruments.",
+"section": "discovery music",
+"difficulty": 4
+},
+{
+"id": "land_safe",
+"title": "Land safe",
+"desc": "Pilot the spaceship towards the green landing area.",
+"section": "sciences experiment",
+"difficulty": 4
+},
+{
+"id": "lang",
+"title": "Enrich your vocabulary",
+"desc": "Complete language learning activities.",
+"section": "reading vocabulary",
+"difficulty": 4
+},
+{
+"id": "learn_additions",
+"title": "Learn addition",
+"desc": "Learn addition with small numbers.",
+"section": "math arithmetic",
+"difficulty": 2
+},
+{
+"id": "learn_decimals",
+"title": "Learn decimal numbers",
+"desc": "Represent the given decimal numbers.",
+"section": "math numeration",
+"difficulty": 5
+},
+{
+"id": "learn_decimals_additions",
+"title": "Addition with decimal numbers",
+"desc": "Learn addition with decimal numbers.",
+"section": "math arithmetic",
+"difficulty": 5
+},
+{
+"id": "learn_decimals_subtractions",
+"title": "Subtraction with decimal numbers",
+"desc": "Learn subtraction with decimal numbers.",
+"section": "math arithmetic",
+"difficulty": 5
+},
+{
+"id": "learn_digits",
+"title": "Learn digits",
+"desc": "Represent the number corresponding to the given digit.",
+"section": "math numeration",
+"difficulty": 1
+},
+{
+"id": "learn_quantities",
+"title": "Learn quantities",
+"desc": "Learn to represent a quantity of objects.",
+"section": "math numeration",
+"difficulty": 1
+},
+{
+"id": "learn_subtractions",
+"title": "Learn subtraction",
+"desc": "Learn subtraction with small numbers.",
+"section": "math arithmetic",
+"difficulty": 2
+},
+{
+"id": "left_right_click",
+"title": "Mouse click training",
+"desc": "Move animals to their homes using a left click or right click on your mouse.",
+"section": "computer mouse",
+"difficulty": 1
+},
+{
+"id": "leftright",
+"title": "Find your left and right hands",
+"desc": "Determine if a hand is a right or a left hand.",
+"section": "puzzle",
+"difficulty": 2
+},
+{
+"id": "letter-in-word",
+"title": "Letter in which word",
+"desc": "Find the words with the given letter.",
+"section": "reading words",
+"difficulty": 2
+},
+{
+"id": "lightsoff",
+"title": "Lights off",
+"desc": "Turn off all the lights.",
+"section": "discovery logic",
+"difficulty": 6
+},
+{
+"id": "louis-braille",
+"title": "The history of Louis Braille",
+"desc": "Read about some key events in the life of the braille system inventor, and remember their chronological order.",
+"section": "sciences history",
+"difficulty": 4
+},
+{
+"id": "magic-hat-minus",
+"title": "The magician hat (subtraction)",
+"desc": "Calculate how many stars are under the magic hat.",
+"section": "math arithmetic",
+"difficulty": 2
+},
+{
+"id": "magic-hat-plus",
+"title": "The magician hat (addition)",
+"desc": "Count how many stars are under the magic hat.",
+"section": "math arithmetic",
+"difficulty": 2
+},
+{
+"id": "maze",
+"title": "Maze",
+"desc": "Help Tux get out of this maze.",
+"section": "fun maze",
+"difficulty": 1
+},
+{
+"id": "mazeinvisible",
+"title": "Invisible maze",
+"desc": "Guide Tux out of the invisible maze.",
+"section": "fun maze",
+"difficulty": 4
+},
+{
+"id": "mazerelative",
+"title": "Relative maze",
+"desc": "Help Tux get out of this maze (moves are relative).",
+"section": "fun maze",
+"difficulty": 3
+},
+{
+"id": "melody",
+"title": "Melody",
+"desc": "Reproduce a sound sequence.",
+"section": "discovery memory music",
+"difficulty": 2
+},
+{
+"id": "memory",
+"title": "Memory game with images",
+"desc": "Flip the cards to find the matching pairs.",
+"section": "fun memory",
+"difficulty": 1
+},
+{
+"id": "memory-case-association",
+"title": "Case association memory game",
+"desc": "Flip the cards to find the uppercase and lowercase of the same letter.",
+"section": "reading letters",
+"difficulty": 2
+},
+{
+"id": "memory-case-association-tux",
+"title": "Case association memory game against Tux",
+"desc": "Flip the cards to find the uppercase and lowercase of the same letter, playing against Tux.",
+"section": "reading letters",
+"difficulty": 2
+},
+{
+"id": "memory-enumerate",
+"title": "Enumeration memory game",
+"desc": "Flip the cards to match a number with a picture.",
+"section": "math numeration",
+"difficulty": 2
+},
+{
+"id": "memory-math-add",
+"title": "Addition memory game",
+"desc": "Flip the cards to match an addition with its result.",
+"section": "math memory arithmetic",
+"difficulty": 3
+},
+{
+"id": "memory-math-add-minus",
+"title": "Addition and subtraction memory game",
+"desc": "Flip the cards to match an addition or a subtraction with its result.",
+"section": "math memory arithmetic",
+"difficulty": 4
+},
+{
+"id": "memory-math-add-minus-mult-div",
+"title": "All operations memory game",
+"desc": "Flip the cards to match an operation with its result.",
+"section": "math memory arithmetic",
+"difficulty": 6
+},
+{
+"id": "memory-math-add-minus-mult-div-tux",
+"title": "All operations memory game against Tux",
+"desc": "Flip the cards to match an operation with its result, playing against Tux.",
+"section": "math memory arithmetic",
+"difficulty": 6
+},
+{
+"id": "memory-math-add-minus-tux",
+"title": "Addition and subtraction memory game against Tux",
+"desc": "Flip the cards to match an addition or a subtraction with its result, playing against Tux.",
+"section": "math memory arithmetic",
+"difficulty": 4
+},
+{
+"id": "memory-math-add-tux",
+"title": "Addition memory game against Tux",
+"desc": "Flip the cards to match an addition with its result, playing against Tux.",
+"section": "math memory arithmetic",
+"difficulty": 3
+},
+{
+"id": "memory-math-div",
+"title": "Division memory game",
+"desc": "Flip the cards to match a division with its result.",
+"section": "math memory arithmetic",
+"difficulty": 6
+},
+{
+"id": "memory-math-div-tux",
+"title": "Division memory game against Tux",
+"desc": "Flip the cards to match a division with its result, playing against Tux.",
+"section": "math memory arithmetic",
+"difficulty": 6
+},
+{
+"id": "memory-math-minus",
+"title": "Subtraction memory game",
+"desc": "Flip the cards to match a subtraction with its result.",
+"section": "math memory arithmetic",
+"difficulty": 4
+},
+{
+"id": "memory-math-minus-tux",
+"title": "Subtraction memory game against Tux",
+"desc": "Flip the cards to match a subtraction with its result, playing against Tux.",
+"section": "math memory arithmetic",
+"difficulty": 4
+},
+{
+"id": "memory-math-mult",
+"title": "Multiplication memory game",
+"desc": "Flip the cards to match a multiplication with its result.",
+"section": "math memory arithmetic",
+"difficulty": 5
+},
+{
+"id": "memory-math-mult-div",
+"title": "Multiplication and division memory game",
+"desc": "Flip the cards to match a multiplication or a division with its result.",
+"section": "math memory arithmetic",
+"difficulty": 6
+},
+{
+"id": "memory-math-mult-div-tux",
+"title": "Multiplication and division memory game against Tux",
+"desc": "Flip the cards to match a multiplication or a division with its result, playing against Tux.",
+"section": "math memory arithmetic",
+"difficulty": 6
+},
+{
+"id": "memory-math-mult-tux",
+"title": "Multiplication memory game against Tux",
+"desc": "Flip the cards to match a multiplication with its result, playing against Tux.",
+"section": "math memory arithmetic",
+"difficulty": 5
+},
+{
+"id": "memory-sound",
+"title": "Audio memory game",
+"desc": "Flip the cards to match the sound pairs.",
+"section": "discovery memory music",
+"difficulty": 2
+},
+{
+"id": "memory-sound-tux",
+"title": "Audio memory game against Tux",
+"desc": "Flip the cards to match the sound pairs, playing against Tux.",
+"section": "discovery memory music",
+"difficulty": 2
+},
+{
+"id": "memory-tux",
+"title": "Memory game with images against Tux",
+"desc": "Flip the cards to find the matching pairs, playing against Tux.",
+"section": "fun memory",
+"difficulty": 1
+},
+{
+"id": "memory-wordnumber",
+"title": "Wordnumber memory game",
+"desc": "Flip the cards to match a numeral with its number name.",
+"section": "math numeration",
+"difficulty": 3
+},
+{
+"id": "mining",
+"title": "Mining for gold",
+"desc": "Use the mousewheel to approach the rockwall and look for gold nuggets.",
+"section": "computer mouse",
+"difficulty": 1
+},
+{
+"id": "missing-letter",
+"title": "Missing letter",
+"desc": "Find the missing letter to complete the word.",
+"section": "reading words",
+"difficulty": 3
+},
+{
+"id": "money",
+"title": "Money",
+"desc": "Practice money usage.",
+"section": "math money measures",
+"difficulty": 2
+},
+{
+"id": "money_back",
+"title": "Give Tux his change",
+"desc": "Practice money usage by giving Tux his change.",
+"section": "math money measures",
+"difficulty": 3
+},
+{
+"id": "money_back_cents",
+"title": "Give Tux his change, including cents",
+"desc": "Practice money usage by giving Tux his change.",
+"section": "math money measures",
+"difficulty": 5
+},
+{
+"id": "money_cents",
+"title": "Money with cents",
+"desc": "Practice money usage including cents.",
+"section": "math money measures",
+"difficulty": 5
+},
+{
+"id": "morse_code",
+"title": "Discover the International Morse code",
+"desc": "Communicate with the International Morse code.",
+"section": "reading letters",
+"difficulty": 3
+},
+{
+"id": "mosaic",
+"title": "Rebuild the mosaic",
+"desc": "Put each item at the same place as in the given example.",
+"section": "puzzle",
+"difficulty": 1
+},
+{
+"id": "multiple_choice_questions",
+"title": "Multiple-choice questions",
+"desc": "A generic activity for multiple-choice questions.",
+"section": "computer",
+"difficulty": 1
+},
+{
+"id": "nine_men_morris",
+"title": "Nine men's morris (against Tux)",
+"desc": "Play the game Nine men's morris against Tux.",
+"section": "strategy",
+"difficulty": 3
+},
+{
+"id": "nine_men_morris_2players",
+"title": "Nine men's morris (with a friend)",
+"desc": "Play the game Nine men's morris with a friend.",
+"section": "strategy",
+"difficulty": 3
+},
+{
+"id": "note_names",
+"title": "Name that note",
+"desc": "Learn the names of the notes, in bass and treble clef.",
+"section": "discovery music",
+"difficulty": 4
+},
+{
+"id": "number_sequence",
+"title": "Number sequence",
+"desc": "Select the numbers one after the other according to the numerical sequence.",
+"section": "math numeration",
+"difficulty": 2
+},
+{
+"id": "numbers-odd-even",
+"title": "Even and odd numbers",
+"desc": "Move the helicopter to catch the clouds having even or odd numbers.",
+"section": "math numeration",
+"difficulty": 2
+},
+{
+"id": "ordering_alphabets",
+"title": "Ordering letters",
+"desc": "Arrange the given letters in alphabetical order or in reverse alphabetical order as requested.",
+"section": "reading letters",
+"difficulty": 2
+},
+{
+"id": "ordering_chronology",
+"title": "Ordering chronology",
+"desc": "Arrange the given events in their chronological order.",
+"section": "discovery logic",
+"difficulty": 2
+},
+{
+"id": "ordering_numbers",
+"title": "Ordering numbers",
+"desc": "Arrange the given numbers in ascending or descending order as requested.",
+"section": "math numeration",
+"difficulty": 2
+},
+{
+"id": "ordering_sentences",
+"title": "Ordering sentences",
+"desc": "Arrange the given words to form a meaningful sentence.",
+"section": "reading words",
+"difficulty": 2
+},
+{
+"id": "oware",
+"title": "Play oware (against Tux)",
+"desc": "Play the Oware strategy game against Tux.",
+"section": "strategy",
+"difficulty": 3
+},
+{
+"id": "oware_2players",
+"title": "Play oware (with a friend)",
+"desc": "Play the Oware strategy game with a friend.",
+"section": "strategy",
+"difficulty": 3
+},
+{
+"id": "paintings",
+"title": "Assemble the puzzle",
+"desc": "Drag and Drop the pieces to rebuild the original paintings.",
+"section": "discovery arts puzzle",
+"difficulty": 1
+},
+{
+"id": "path_decoding",
+"title": "Path decoding",
+"desc": "Follow the given directions to help Tux reach the target.",
+"section": "discovery logic",
+"difficulty": 1
+},
+{
+"id": "path_decoding_relative",
+"title": "Relative path decoding",
+"desc": "Follow the given directions to help Tux reach the target.",
+"section": "discovery logic",
+"difficulty": 1
+},
+{
+"id": "path_encoding",
+"title": "Path encoding",
+"desc": "Move Tux along the path to reach the target.",
+"section": "discovery logic",
+"difficulty": 1
+},
+{
+"id": "path_encoding_relative",
+"title": "Relative path encoding",
+"desc": "Move Tux along the path to reach the target.",
+"section": "discovery logic",
+"difficulty": 1
+},
+{
+"id": "penalty",
+"title": "Penalty kick",
+"desc": "Double click or double tap on any side of the goal in order to score.",
+"section": "computer mouse",
+"difficulty": 1
+},
+{
+"id": "photo_hunter",
+"title": "Photo hunter",
+"desc": "Find the differences between the two pictures.",
+"section": "fun",
+"difficulty": 2
+},
+{
+"id": "piano_composition",
+"title": "Piano composition",
+"desc": "Learn how the piano keyboard works, and how notes are written on a musical staff.",
+"section": "discovery music",
+"difficulty": 2
+},
+{
+"id": "planegame",
+"title": "Numerical order",
+"desc": "Move the helicopter to catch the clouds in the correct order.",
+"section": "math numeration",
+"difficulty": 2
+},
+{
+"id": "play_piano",
+"title": "Play piano",
+"desc": "Read the score, and then play it on the keyboard.",
+"section": "discovery music",
+"difficulty": 1
+},
+{
+"id": "play_rhythm",
+"title": "Play rhythm",
+"desc": "Follow the rhythm accurately.",
+"section": "discovery music",
+"difficulty": 1
+},
+{
+"id": "positions",
+"title": "Positions",
+"desc": "Find the boy's position in relation to the box.",
+"section": "discovery logic",
+"difficulty": 3
+},
+{
+"id": "programmingMaze",
+"title": "Program the path",
+"desc": "Program the path to help Tux catch the fish.",
+"section": "fun",
+"difficulty": 3
+},
+{
+"id": "railroad",
+"title": "Railroad",
+"desc": "Rebuild the train model at the top of the screen.",
+"section": "discovery logic",
+"difficulty": 2
+},
+{
+"id": "readingh",
+"title": "Horizontal reading practice",
+"desc": "Read a list of words and say if a given word is in it.",
+"section": "reading words",
+"difficulty": 3
+},
+{
+"id": "readingv",
+"title": "Vertical reading practice",
+"desc": "Read a vertical list of words and say if a given word is in it.",
+"section": "reading words",
+"difficulty": 3
+},
+{
+"id": "redraw",
+"title": "Redraw the given image",
+"desc": "Draw perfectly the given image on the empty grid.",
+"section": "puzzle",
+"difficulty": 3
+},
+{
+"id": "redraw_symmetrical",
+"title": "Mirror the given image",
+"desc": "Reproduce the image symmetrically on the empty grid.",
+"section": "puzzle",
+"difficulty": 4
+},
+{
+"id": "renewable_energy",
+"title": "Renewable energy",
+"desc": "Tux has come back from fishing on his boat. Bring the electrical system back up so he can have light in his home.",
+"section": "sciences experiment",
+"difficulty": 4
+},
+{
+"id": "reversecount",
+"title": "Count intervals",
+"desc": "Tux is hungry. Help him find fish by counting to the correct ice spot.",
+"section": "math numeration",
+"difficulty": 2
+},
+{
+"id": "roman_numerals",
+"title": "Roman numerals",
+"desc": "Learn to read and write Roman numerals.",
+"section": "sciences history",
+"difficulty": 4
+},
+{
+"id": "scalesboard",
+"title": "Balance the scales properly",
+"desc": "Drag and Drop some weights to balance the scales.",
+"section": "math measures",
+"difficulty": 2
+},
+{
+"id": "scalesboard_weight",
+"title": "Balance using the International System of Units",
+"desc": "Drag and Drop some masses to balance the scales and calculate the weight.",
+"section": "math measures",
+"difficulty": 4
+},
+{
+"id": "scalesboard_weight_avoirdupois",
+"title": "Balance using the imperial system of units",
+"desc": "Drag and Drop some masses to balance the scales and calculate the weight.",
+"section": "math measures",
+"difficulty": 4
+},
+{
+"id": "share",
+"title": "Share pieces of candy",
+"desc": "Try to split the pieces of candy between a given number of children.",
+"section": "math arithmetic",
+"difficulty": 2
+},
+{
+"id": "simplepaint",
+"title": "Draw in a grid",
+"desc": "Create your own drawing.",
+"section": "discovery arts fun",
+"difficulty": 1
+},
+{
+"id": "sketch",
+"title": "Sketch",
+"desc": "Use the various digital painting tools to draw images.",
+"section": "discovery arts fun",
+"difficulty": 1
+},
+{
+"id": "smallnumbers",
+"title": "Numbers with dice",
+"desc": "Count the number of dots on the dice before it reaches the ground.",
+"section": "computer keyboard math numeration",
+"difficulty": 2
+},
+{
+"id": "smallnumbers2",
+"title": "Numbers with dominoes",
+"desc": "Count the number of dots on the domino before it reaches the ground.",
+"section": "math numeration",
+"difficulty": 2
+},
+{
+"id": "solar_system",
+"title": "Solar system",
+"desc": "Learn about the solar system.",
+"section": "sciences experiment",
+"difficulty": 5
+},
+{
+"id": "submarine",
+"title": "Pilot a submarine",
+"desc": "Drive the submarine to the end point.",
+"section": "sciences experiment",
+"difficulty": 5
+},
+{
+"id": "sudoku",
+"title": "Sudoku",
+"desc": "Solve the Sudoku.",
+"section": "discovery logic",
+"difficulty": 4
+},
+{
+"id": "superbrain",
+"title": "Super brain",
+"desc": "Tux has hidden several items. Find them in the correct order.",
+"section": "discovery logic",
+"difficulty": 2
+},
+{
+"id": "tangram",
+"title": "The tangram puzzle game",
+"desc": "Move the objects to reproduce the given shape.",
+"section": "puzzle",
+"difficulty": 3
+},
+{
+"id": "target",
+"title": "Practice addition with a target game",
+"desc": "Throw darts at a target and count your score.",
+"section": "math addition arithmetic",
+"difficulty": 2
+},
+{
+"id": "tens_complement_calculate",
+"title": "Calculate with ten's complement",
+"desc": "Swap the numbers to create pairs equal to ten and input the answer of the final sum.",
+"section": "math arithmetic",
+"difficulty": 4
+},
+{
+"id": "tens_complement_find",
+"title": "Find ten's complement",
+"desc": "Find the ten's complement of each number.",
+"section": "math arithmetic",
+"difficulty": 4
+},
+{
+"id": "tens_complement_swap",
+"title": "Swap ten's complement",
+"desc": "Swap the numbers to create pairs equal to ten.",
+"section": "math arithmetic",
+"difficulty": 4
+},
+{
+"id": "tens_complement_use",
+"title": "Use ten's complement",
+"desc": "Use a ten's complement to simplify the operation.",
+"section": "math arithmetic",
+"difficulty": 4
+},
+{
+"id": "tic_tac_toe",
+"title": "Tic tac toe (against Tux)",
+"desc": "Place three marks in a row.",
+"section": "strategy",
+"difficulty": 1
+},
+{
+"id": "tic_tac_toe_2players",
+"title": "Tic tac toe (with a friend)",
+"desc": "Place three marks in a row.",
+"section": "strategy",
+"difficulty": 1
+},
+{
+"id": "traffic",
+"title": "A sliding-block puzzle game",
+"desc": "Remove the red car from the parking lot through the gate on the right.",
+"section": "discovery logic",
+"difficulty": 2
+},
+{
+"id": "vertical_addition",
+"title": "Vertical addition",
+"desc": "Solve the given addition.",
+"section": "math arithmetic",
+"difficulty": 4
+},
+{
+"id": "vertical_subtraction",
+"title": "Vertical subtraction",
+"desc": "Solve the given subtraction.",
+"section": "math arithmetic",
+"difficulty": 4
+},
+{
+"id": "vertical_subtraction_compensation",
+"title": "Vertical subtraction (compensation)",
+"desc": "Solve the given subtraction.",
+"section": "math arithmetic",
+"difficulty": 4
+},
+{
+"id": "watercycle",
+"title": "Watercycle",
+"desc": "Tux has come back from fishing on his boat. Bring the water system back up so he can take a shower.",
+"section": "sciences experiment",
+"difficulty": 3
+},
+{
+"id": "wordsgame",
+"title": "Falling words",
+"desc": "Type the falling words before they reach the ground.",
+"section": "computer keyboard reading words",
+"difficulty": 3
+}
+]

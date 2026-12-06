@@ -1,0 +1,7 @@
+{
+ "_how": "Copy to kids.json next to learning_menus.py and put your children's first names and ages. Y = younger child, O = older child, B = both. state = the school board's state as DIKSHA names it (fills {STATE} in lesson paths). Every menu entry's comment starts with this text.",
+ "Y": "For Asha (age 7)",
+ "O": "For Ravi (age 11)",
+ "B": "For both children",
+ "state": "Karnataka"
+}

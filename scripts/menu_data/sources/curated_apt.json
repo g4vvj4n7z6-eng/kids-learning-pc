@@ -1,0 +1,7067 @@
+[
+ {
+  "id": "2048",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "2048",
+  "what": "Slide and add puzzle game for text mode",
+  "reason": "text-mode/terminal only"
+ },
+ {
+  "id": "2048-qt",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "2048-qt",
+  "what": "mathematics based puzzle game",
+  "reason": "on Flathub"
+ },
+ {
+  "id": "3dchess",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "3dchess",
+  "what": "Play chess across 3 boards!",
+  "reason": "dated, kids won't enjoy"
+ },
+ {
+  "id": "7kaa",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "7kaa",
+  "what": "Seven Kingdoms: Ancient Adversaries - real-time strategy game",
+  "reason": "violent or war themed"
+ },
+ {
+  "id": "a7xpg",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "a7xpg",
+  "what": "chase action game",
+  "reason": "dated, kids won't enjoy"
+ },
+ {
+  "id": "abe",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "abe",
+  "what": "side-scrolling game named \"Abe's Amazing Adventure\"",
+  "reason": "on Flathub"
+ },
+ {
+  "id": "ace-of-penguins",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "ace-of-penguins",
+  "what": "penguin-themed solitaire games",
+  "reason": "duplicate of better pick"
+ },
+ {
+  "id": "acm",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "acm",
+  "what": "Multi-player classic air combat simulator",
+  "reason": "violent or war themed"
+ },
+ {
+  "id": "adarkroom",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "adarkroom",
+  "what": "web-based text adventure game",
+  "reason": "text-mode/terminal only"
+ },
+ {
+  "id": "adonthell",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "adonthell",
+  "what": "2D graphical roleplaying game",
+  "reason": "dated, kids won't enjoy"
+ },
+ {
+  "id": "airstrike",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "airstrike",
+  "what": "2d dogfight game in the tradition of 'Biplanes' and 'BIP'",
+  "reason": "violent or war themed"
+ },
+ {
+  "id": "aisleriot",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "aisleriot",
+  "what": "GNOME solitaire card game collection",
+  "reason": "on Flathub"
+ },
+ {
+  "id": "algobox",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "algobox",
+  "what": "algorithmics introduction - French UI",
+  "reason": "teacher/adult tool"
+ },
+ {
+  "id": "alienblaster",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "alienblaster",
+  "what": "Classic 2D shoot 'em up",
+  "reason": "violent or war themed"
+ },
+ {
+  "id": "allure",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "allure",
+  "what": "near-future Sci-Fi roguelike and tactical squad game",
+  "reason": "text-mode/terminal only"
+ },
+ {
+  "id": "amoebax",
+  "keep": true,
+  "category": "arcade",
+  "who": "B",
+  "name": "Amoebax",
+  "what": "Match falling coloured blobs in a cute Puyo Puyo game.",
+  "reason": ""
+ },
+ {
+  "id": "amphetamine",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "amphetamine",
+  "what": "jump'n run game with unique visual effects",
+  "reason": "mature or dark themes"
+ },
+ {
+  "id": "an",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "an",
+  "what": "very fast anagram generator",
+  "reason": "text-mode/terminal only"
+ },
+ {
+  "id": "angband",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "angband",
+  "what": "Single-player, text-based, dungeon simulation game",
+  "reason": "text-mode/terminal only"
+ },
+ {
+  "id": "angrydd",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "angrydd",
+  "what": "Angry Drunken Dwarves - falling blocks puzzle game",
+  "reason": "mature or dark themes"
+ },
+ {
+  "id": "animals",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "animals",
+  "what": "Traditional AI animal guessing engine using a binary tree DB",
+  "reason": "text-mode/terminal only"
+ },
+ {
+  "id": "antigravitaattori",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "antigravitaattori",
+  "what": "Multiplayer flying saucer racing game",
+  "reason": "dated, kids won't enjoy"
+ },
+ {
+  "id": "ardentryst",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "ardentryst",
+  "what": "Action/RPG sidescoller, focused on story and character development",
+  "reason": "dated, kids won't enjoy"
+ },
+ {
+  "id": "armagetronad",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "armagetronad",
+  "what": "3D Tron-like high speed game",
+  "reason": "online multiplayer/public chat"
+ },
+ {
+  "id": "artikulate",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "artikulate",
+  "what": "Language learning application",
+  "reason": "on Flathub"
+ },
+ {
+  "id": "asc",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "asc",
+  "what": "turn-based strategy game",
+  "reason": "on Flathub"
+ },
+ {
+  "id": "ascii-patrol",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "ascii-patrol",
+  "what": "ASCII game inspired by Moon Patrol",
+  "reason": "text-mode/terminal only"
+ },
+ {
+  "id": "asciijump",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "asciijump",
+  "what": "Small and funny ASCII-art game about ski jumping",
+  "reason": "text-mode/terminal only"
+ },
+ {
+  "id": "asylum",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "asylum",
+  "what": "surreal platform shooting game",
+  "reason": "mature or dark themes"
+ },
+ {
+  "id": "atanks",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "atanks",
+  "what": "tank-battling game",
+  "reason": "violent or war themed"
+ },
+ {
+  "id": "atom4",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "atom4",
+  "what": "Original two-player color puzzle game",
+  "reason": "dated, kids won't enjoy"
+ },
+ {
+  "id": "atomix",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "atomix",
+  "what": "puzzle game for building molecules out of separate atoms",
+  "reason": "installed"
+ },
+ {
+  "id": "auralquiz",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "auralquiz",
+  "what": "simple music quiz game using your own music files",
+  "reason": "dated, kids won't enjoy"
+ },
+ {
+  "id": "auto-multiple-choice",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "auto-multiple-choice",
+  "what": "Auto Multiple Choice - multiple choice papers management",
+  "reason": "teacher/adult tool"
+ },
+ {
+  "id": "ballerburg",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "ballerburg",
+  "what": "Classical castle combat game",
+  "reason": "violent or war themed"
+ },
+ {
+  "id": "ballz",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "ballz",
+  "what": "B.A.L.L.Z. - platform/puzzle game where you control a rolling ball",
+  "reason": "on Flathub"
+ },
+ {
+  "id": "bambam",
+  "keep": true,
+  "category": "little",
+  "who": "Y",
+  "name": "BamBam",
+  "what": "Press any key to see shapes, letters and hear sounds.",
+  "reason": ""
+ },
+ {
+  "id": "barrage",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "barrage",
+  "what": "Rather destructive action game",
+  "reason": "on Flathub"
+ },
+ {
+  "id": "bastet",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "bastet",
+  "what": "ncurses Tetris clone with a bastard algorithm",
+  "reason": "text-mode/terminal only"
+ },
+ {
+  "id": "bb",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "bb",
+  "what": "ASCII-art demo based on AAlib",
+  "reason": "text-mode/terminal only"
+ },
+ {
+  "id": "bear-factory",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "bear-factory",
+  "what": "Editors for Plee the Bear",
+  "reason": "not a launchable game"
+ },
+ {
+  "id": "beneath-a-steel-sky",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "beneath-a-steel-sky",
+  "what": "classic 2D point and click science fiction adventure game",
+  "reason": "emulator or game interpreter"
+ },
+ {
+  "id": "berusky",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "berusky",
+  "what": "Logic game based on Sokoban",
+  "reason": "duplicate of better pick"
+ },
+ {
+  "id": "berusky2",
+  "keep": true,
+  "category": "logic",
+  "who": "B",
+  "name": "Berusky 2",
+  "what": "Guide little bugs through 3D Sokoban-style rooms.",
+  "reason": ""
+ },
+ {
+  "id": "between",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "between",
+  "what": "game about consciousness and isolation",
+  "reason": "mature or dark themes"
+ },
+ {
+  "id": "billard-gl",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "billard-gl",
+  "what": "3D billiards game",
+  "reason": "on Flathub"
+ },
+ {
+  "id": "biloba",
+  "keep": true,
+  "category": "board",
+  "who": "O",
+  "name": "Biloba",
+  "what": "A clever board game for up to four players.",
+  "reason": ""
+ },
+ {
+  "id": "biniax2",
+  "keep": true,
+  "category": "logic",
+  "who": "B",
+  "name": "Biniax 2",
+  "what": "Pair up matching elements in a quick-thinking game.",
+  "reason": ""
+ },
+ {
+  "id": "black-box",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "black-box",
+  "what": "Find the crystals",
+  "reason": "on Flathub"
+ },
+ {
+  "id": "blastem",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "blastem",
+  "what": "Fast and accurate Genesis emulator",
+  "reason": "emulator or game interpreter"
+ },
+ {
+  "id": "blobandconquer",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "blobandconquer",
+  "what": "3D platform shooting game",
+  "reason": "violent or war themed"
+ },
+ {
+  "id": "blobby",
+  "keep": true,
+  "category": "racing",
+  "who": "B",
+  "name": "Blobby Volley",
+  "what": "Play silly blob volleyball with a friend or the PC.",
+  "reason": ""
+ },
+ {
+  "id": "bloboats",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "bloboats",
+  "what": "Boat racing game",
+  "reason": "dated, kids won't enjoy"
+ },
+ {
+  "id": "blobwars",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "blobwars",
+  "what": "platform shooting game",
+  "reason": "violent or war themed"
+ },
+ {
+  "id": "blockattack",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "blockattack",
+  "what": "puzzle game inspired by Tetris",
+  "reason": "on Flathub"
+ },
+ {
+  "id": "blockout2",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "blockout2",
+  "what": "Tetris like game (3D-tetris)",
+  "reason": "on Flathub"
+ },
+ {
+  "id": "blocks-of-the-undead",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "blocks-of-the-undead",
+  "what": "Tetris Attack clone with spooky undertones",
+  "reason": "mature or dark themes"
+ },
+ {
+  "id": "blupimania",
+  "keep": true,
+  "category": "logic",
+  "who": "B",
+  "name": "Blupimania",
+  "what": "Guide Blupi through tricky brain-twisting rooms.",
+  "reason": ""
+ },
+ {
+  "id": "bombardier",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "bombardier",
+  "what": "The GNU Bombing utility",
+  "reason": "text-mode/terminal only"
+ },
+ {
+  "id": "bomber",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "bomber",
+  "what": "arcade spaceship game",
+  "reason": "on Flathub"
+ },
+ {
+  "id": "bomberclone",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "bomberclone",
+  "what": "free Bomberman clone",
+  "reason": "duplicate of better pick"
+ },
+ {
+  "id": "boohu",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "boohu",
+  "what": "Break Out Of Hareka's Underground -- a roguelike game",
+  "reason": "text-mode/terminal only"
+ },
+ {
+  "id": "boswars",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "boswars",
+  "what": "futuristic real-time strategy game",
+  "reason": "violent or war themed"
+ },
+ {
+  "id": "bouncy",
+  "keep": true,
+  "category": "little",
+  "who": "Y",
+  "name": "Bouncy the Hungry Rabbit",
+  "what": "Help a bunny eat the yummy veggies in the garden.",
+  "reason": ""
+ },
+ {
+  "id": "bovo",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "bovo",
+  "what": "gomoku (five in line) board game",
+  "reason": "installed"
+ },
+ {
+  "id": "braillefont",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "braillefont",
+  "what": "Prints a bitmapped version of a text using Unicode Braille symbols",
+  "reason": "text-mode/terminal only"
+ },
+ {
+  "id": "brainparty",
+  "keep": true,
+  "category": "logic",
+  "who": "B",
+  "name": "Brain Party",
+  "what": "36 quick puzzle games to train your brain.",
+  "reason": ""
+ },
+ {
+  "id": "briquolo",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "briquolo",
+  "what": "fast paced 3d Breakout game",
+  "reason": "duplicate of better pick"
+ },
+ {
+  "id": "brutalchess",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "brutalchess",
+  "what": "3D chess game with reflection of the chessmen",
+  "reason": "duplicate of better pick"
+ },
+ {
+  "id": "bsdgames",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "bsdgames",
+  "what": "collection of classic textual unix games",
+  "reason": "text-mode/terminal only"
+ },
+ {
+  "id": "btanks",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "btanks",
+  "what": "fast 2D tank arcade game with multiplayer and split-screen modes",
+  "reason": "violent or war themed"
+ },
+ {
+  "id": "bucklespring",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "bucklespring",
+  "what": "Nostalgia bucklespring keyboard sound",
+  "reason": "not a launchable game"
+ },
+ {
+  "id": "bugsquish",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "bugsquish",
+  "what": "Bugs are trying to suck blood out of your arm!",
+  "reason": "mature or dark themes"
+ },
+ {
+  "id": "bumprace",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "bumprace",
+  "what": "1 or 2 players race through a multi-level maze",
+  "reason": "dated, kids won't enjoy"
+ },
+ {
+  "id": "burgerspace",
+  "keep": true,
+  "category": "arcade",
+  "who": "B",
+  "name": "BurgerSpace",
+  "what": "Build burgers while dodging walking food.",
+  "reason": ""
+ },
+ {
+  "id": "bve-train-br-class-323",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "bve-train-br-class-323",
+  "what": "British Rail Class 323 EMU train (for OpenBVE rail simulator)",
+  "reason": "not a launchable game"
+ },
+ {
+  "id": "bve-train-br-class-323-3dcab",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "bve-train-br-class-323-3dcab",
+  "what": "British Rail Class 323 EMU train 3D cab (for OpenBVE rail simulator)",
+  "reason": "not a launchable game"
+ },
+ {
+  "id": "bzflag",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "bzflag",
+  "what": "3D first person tank battle game",
+  "reason": "violent or war themed"
+ },
+ {
+  "id": "bzflag-client",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "bzflag-client",
+  "what": "3D first person tank battle game -- client",
+  "reason": "violent or war themed"
+ },
+ {
+  "id": "c-evo-dh-gtk2",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "c-evo-dh-gtk2",
+  "what": "Empire Building Game (GTK2), C-evo: Distant Horizon",
+  "reason": "on Flathub"
+ },
+ {
+  "id": "c-evo-dh-stdai",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "c-evo-dh-stdai",
+  "what": "Empire Building Game (AI module), C-evo: Distant Horizon",
+  "reason": "not a launchable game"
+ },
+ {
+  "id": "cappuccino",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "cappuccino",
+  "what": "utility to let your boss think that you're working hard",
+  "reason": "not a launchable game"
+ },
+ {
+  "id": "cataclysm-dda-curses",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "cataclysm-dda-curses",
+  "what": "post-apocalyptic roguelike game - curses interface",
+  "reason": "text-mode/terminal only"
+ },
+ {
+  "id": "cataclysm-dda-sdl",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "cataclysm-dda-sdl",
+  "what": "post-apocalyptic roguelike game - SDL interface",
+  "reason": "violent or war themed"
+ },
+ {
+  "id": "caveexpress",
+  "keep": true,
+  "category": "adventure",
+  "who": "B",
+  "name": "CaveExpress",
+  "what": "Fly a caveman's pedal copter to deliver packages.",
+  "reason": ""
+ },
+ {
+  "id": "cavepacker",
+  "keep": true,
+  "category": "logic",
+  "who": "B",
+  "name": "CavePacker",
+  "what": "Push boxes into place in this cave Sokoban game.",
+  "reason": ""
+ },
+ {
+  "id": "cavezofphear",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "cavezofphear",
+  "what": "ASCII Boulder Dash clone",
+  "reason": "text-mode/terminal only"
+ },
+ {
+  "id": "cbonsai",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "cbonsai",
+  "what": "terminal-based bonsai tree generator",
+  "reason": "text-mode/terminal only"
+ },
+ {
+  "id": "cdogs-sdl",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "cdogs-sdl",
+  "what": "classic overhead run-and-gun game",
+  "reason": "violent or war themed"
+ },
+ {
+  "id": "ceferino",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "ceferino",
+  "what": "action game similar to Super Pang",
+  "reason": "duplicate of better pick"
+ },
+ {
+  "id": "cgoban",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "cgoban",
+  "what": "complete Go board",
+  "reason": "duplicate of better pick"
+ },
+ {
+  "id": "chessx",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "chessx",
+  "what": "chess database",
+  "reason": "teacher/adult tool"
+ },
+ {
+  "id": "chocolate-doom",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "chocolate-doom",
+  "what": "Doom engines closely-compatible with Vanilla Doom",
+  "reason": "violent or war themed"
+ },
+ {
+  "id": "chroma",
+  "keep": true,
+  "category": "logic",
+  "who": "O",
+  "name": "Chroma",
+  "what": "Solve colourful abstract puzzles by moving pieces.",
+  "reason": ""
+ },
+ {
+  "id": "chroma-curses",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "chroma-curses",
+  "what": "Abstract puzzle game - terminal version",
+  "reason": "text-mode/terminal only"
+ },
+ {
+  "id": "chromium-bsu",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "chromium-bsu",
+  "what": "fast paced, arcade-style, scrolling space shooter",
+  "reason": "on Flathub"
+ },
+ {
+  "id": "chromono",
+  "keep": true,
+  "category": "shapes",
+  "who": "B",
+  "name": "Chro.mono",
+  "what": "Touch orbs together so each shows one solid colour.",
+  "reason": ""
+ },
+ {
+  "id": "circuslinux",
+  "keep": true,
+  "category": "arcade",
+  "who": "Y",
+  "name": "Circus Linux!",
+  "what": "Bounce clowns up to pop balloons at the circus.",
+  "reason": ""
+ },
+ {
+  "id": "colobot",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "colobot",
+  "what": "educational programming strategy game",
+  "reason": "installed"
+ },
+ {
+  "id": "colorcode",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "colorcode",
+  "what": "advanced clone of the MasterMind code-breaking game",
+  "reason": "duplicate of better pick"
+ },
+ {
+  "id": "colossal-cave-adventure",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "colossal-cave-adventure",
+  "what": "Colossal Cave Adventure game",
+  "reason": "text-mode/terminal only"
+ },
+ {
+  "id": "connectagram",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "connectagram",
+  "what": "word unscrambling game",
+  "reason": "on Flathub"
+ },
+ {
+  "id": "cookietool",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "cookietool",
+  "what": "suite of programs to help maintain a fortune database",
+  "reason": "not a launchable game"
+ },
+ {
+  "id": "cowsay",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "cowsay",
+  "what": "configurable talking cow",
+  "reason": "text-mode/terminal only"
+ },
+ {
+  "id": "cowsay-off",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "cowsay-off",
+  "what": "configurable talking cow (offensive cows)",
+  "reason": "text-mode/terminal only"
+ },
+ {
+  "id": "crack-attack",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "crack-attack",
+  "what": "multiplayer OpenGL puzzle game like \"Tetris Attack\"",
+  "reason": "duplicate of better pick"
+ },
+ {
+  "id": "crawl",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "crawl",
+  "what": "Dungeon Crawl, a text-based roguelike game",
+  "reason": "text-mode/terminal only"
+ },
+ {
+  "id": "crawl-tiles",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "crawl-tiles",
+  "what": "Dungeon Crawl, a roguelike game, tiles version",
+  "reason": "violent or war themed"
+ },
+ {
+  "id": "crazywa",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "crazywa",
+  "what": "AI engine for Wa Shogi and several other variants",
+  "reason": "not a launchable game"
+ },
+ {
+  "id": "crimson",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "crimson",
+  "what": "hex-based tactical game",
+  "reason": "on Flathub"
+ },
+ {
+  "id": "crispy-doom",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "crispy-doom",
+  "what": "Limit-raising medium-resolution Doom engine based on Chocolate Doom",
+  "reason": "violent or war themed"
+ },
+ {
+  "id": "criticalmass",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "criticalmass",
+  "what": "Shoot-em-up a la galaxian",
+  "reason": "dated, kids won't enjoy"
+ },
+ {
+  "id": "crossfire-client",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "crossfire-client",
+  "what": "Client for the multiplayer roguelike Crossfire",
+  "reason": "online multiplayer/public chat"
+ },
+ {
+  "id": "crossfire-client-images",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "crossfire-client-images",
+  "what": "Base crossfire-client images",
+  "reason": "not a launchable game"
+ },
+ {
+  "id": "crrcsim",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "crrcsim",
+  "what": "Model-Airplane Flight Simulator",
+  "reason": "dated, kids won't enjoy"
+ },
+ {
+  "id": "cube2",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "cube2",
+  "what": "3D first-person shooter game engine",
+  "reason": "violent or war themed"
+ },
+ {
+  "id": "cultivation",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "cultivation",
+  "what": "game about the interactions within a gardening community",
+  "reason": "dated, kids won't enjoy"
+ },
+ {
+  "id": "curseofwar",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "curseofwar",
+  "what": "Fast-paced  action  strategy  game for Linux based on ncurses",
+  "reason": "text-mode/terminal only"
+ },
+ {
+  "id": "cutemaze",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "cutemaze",
+  "what": "single player maze game",
+  "reason": "on Flathub"
+ },
+ {
+  "id": "cuyo",
+  "keep": true,
+  "category": "arcade",
+  "who": "B",
+  "name": "Cuyo",
+  "what": "Match falling blobs across many colourful themed levels.",
+  "reason": ""
+ },
+ {
+  "id": "dangen",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "dangen",
+  "what": "shoot 'em up game where accurate shooting matters",
+  "reason": "dated, kids won't enjoy"
+ },
+ {
+  "id": "darkplaces",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "darkplaces",
+  "what": "Game engine for Quake and similar 3D first person shooter games",
+  "reason": "violent or war themed"
+ },
+ {
+  "id": "davegnukem",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "davegnukem",
+  "what": "Retro-style 2D scrolling platform shooter",
+  "reason": "on Flathub"
+ },
+ {
+  "id": "ddnet",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "ddnet",
+  "what": "Teeworlds modification with a unique cooperative gameplay",
+  "reason": "online multiplayer/public chat"
+ },
+ {
+  "id": "deal",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "deal",
+  "what": "bridge hand generator",
+  "reason": "text-mode/terminal only"
+ },
+ {
+  "id": "dealer",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "dealer",
+  "what": "bridge hand generator",
+  "reason": "text-mode/terminal only"
+ },
+ {
+  "id": "desmume",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "desmume",
+  "what": "Nintendo DS emulator",
+  "reason": "emulator or game interpreter"
+ },
+ {
+  "id": "deutex",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "deutex",
+  "what": "composition tool for doom-style WAD files",
+  "reason": "not a launchable game"
+ },
+ {
+  "id": "dizzy",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "dizzy",
+  "what": "Graphics demo that makes you dizzy using rotating textures",
+  "reason": "not a launchable game"
+ },
+ {
+  "id": "dmagnetic",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "dmagnetic",
+  "what": "Interpreter to play textadventures from Magnetic Scrolls in glorious A",
+  "reason": "emulator or game interpreter"
+ },
+ {
+  "id": "dodgindiamond2",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "dodgindiamond2",
+  "what": "Little shoot-'em-up arcade game for one or two players",
+  "reason": "dated, kids won't enjoy"
+ },
+ {
+  "id": "domino-chain",
+  "keep": true,
+  "category": "shapes",
+  "who": "B",
+  "name": "Domino Chain",
+  "what": "Arrange dominoes so the whole chain falls.",
+  "reason": ""
+ },
+ {
+  "id": "doomsday",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "doomsday",
+  "what": "enhanced version of the legendary DOOM game",
+  "reason": "violent or war themed"
+ },
+ {
+  "id": "dopewars",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "dopewars",
+  "what": "drug-dealing game set in streets of New York City",
+  "reason": "mature or dark themes"
+ },
+ {
+  "id": "dossizola",
+  "keep": true,
+  "category": "board",
+  "who": "O",
+  "name": "Isola",
+  "what": "Trap your opponent on a shrinking board.",
+  "reason": ""
+ },
+ {
+  "id": "drascula",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "drascula",
+  "what": "classic 2D point and click adventure game -- English version",
+  "reason": "emulator or game interpreter"
+ },
+ {
+  "id": "drascula-french",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "drascula-french",
+  "what": "classic 2D point and click adventure game -- French version",
+  "reason": "emulator or game interpreter"
+ },
+ {
+  "id": "drascula-german",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "drascula-german",
+  "what": "classic 2D point and click adventure game -- German version",
+  "reason": "emulator or game interpreter"
+ },
+ {
+  "id": "drascula-italian",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "drascula-italian",
+  "what": "classic 2D point and click adventure game -- Italian version",
+  "reason": "emulator or game interpreter"
+ },
+ {
+  "id": "drascula-spanish",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "drascula-spanish",
+  "what": "classic 2D point and click adventure game -- Spanish version",
+  "reason": "emulator or game interpreter"
+ },
+ {
+  "id": "dreamchess",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "dreamchess",
+  "what": "3D chess game",
+  "reason": "duplicate of better pick"
+ },
+ {
+  "id": "dsda-doom",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "dsda-doom",
+  "what": "Doom source port with a focus on demo recording and speedrunning",
+  "reason": "violent or war themed"
+ },
+ {
+  "id": "dustracing2d",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "dustracing2d",
+  "what": "tile-based 2D racing game",
+  "reason": "on Flathub"
+ },
+ {
+  "id": "dvorak7min",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "dvorak7min",
+  "what": "typing tutor for Dvorak keyboards",
+  "reason": "text-mode/terminal only"
+ },
+ {
+  "id": "edgar",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "edgar",
+  "what": "Legend of Edgar platform game",
+  "reason": "on Flathub"
+ },
+ {
+  "id": "efp",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "efp",
+  "what": "Escape from Pong NES game",
+  "reason": "emulator or game interpreter"
+ },
+ {
+  "id": "einstein",
+  "keep": true,
+  "category": "logic",
+  "who": "O",
+  "name": "Einstein Puzzle",
+  "what": "Solve the famous who-lives-where logic grid.",
+  "reason": ""
+ },
+ {
+  "id": "el-ixir",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "el-ixir",
+  "what": "two-player board game with randomness",
+  "reason": "dated, kids won't enjoy"
+ },
+ {
+  "id": "empire",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "empire",
+  "what": "war game of the century",
+  "reason": "text-mode/terminal only"
+ },
+ {
+  "id": "empire-hub",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "empire-hub",
+  "what": "Empire protocol multiplexer",
+  "reason": "not a launchable game"
+ },
+ {
+  "id": "empire-lafe",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "empire-lafe",
+  "what": "Fast line-mode Empire client",
+  "reason": "text-mode/terminal only"
+ },
+ {
+  "id": "endless-sky",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "endless-sky",
+  "what": "space exploration, trading and combat game",
+  "reason": "installed"
+ },
+ {
+  "id": "endless-sky-high-dpi",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "endless-sky-high-dpi",
+  "what": "space exploration and combat game",
+  "reason": "installed"
+ },
+ {
+  "id": "enemylines3",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "enemylines3",
+  "what": "semi-abstract first person 3d-shooter game",
+  "reason": "violent or war themed"
+ },
+ {
+  "id": "enemylines7",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "enemylines7",
+  "what": "first person 3d-shooter game",
+  "reason": "violent or war themed"
+ },
+ {
+  "id": "enigma",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "enigma",
+  "what": "Game where you control a marble with the mouse",
+  "reason": "installed"
+ },
+ {
+  "id": "epiphany",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "epiphany",
+  "what": "clone of Boulder Dash game",
+  "reason": "duplicate of better pick"
+ },
+ {
+  "id": "ethereal-chess",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "ethereal-chess",
+  "what": "UCI-compliant chess engine",
+  "reason": "not a launchable game"
+ },
+ {
+  "id": "etw",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "etw",
+  "what": "arcade-style soccer game",
+  "reason": "duplicate of better pick"
+ },
+ {
+  "id": "excellent-bifurcation",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "excellent-bifurcation",
+  "what": "abstract vertical shooter with two sides to play on",
+  "reason": "dated, kids won't enjoy"
+ },
+ {
+  "id": "explosive-c4",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "explosive-c4",
+  "what": "Four in a row game",
+  "reason": "duplicate of better pick"
+ },
+ {
+  "id": "extremetuxracer",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "extremetuxracer",
+  "what": "3D racing game featuring Tux, the Linux penguin",
+  "reason": "installed"
+ },
+ {
+  "id": "ezquake",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "ezquake",
+  "what": "modern QuakeWorld client",
+  "reason": "violent or war themed"
+ },
+ {
+  "id": "fairy-stockfish",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "fairy-stockfish",
+  "what": "chess variant engine including support for Chess, Shogi and XiangQi va",
+  "reason": "not a launchable game"
+ },
+ {
+  "id": "fairymax",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "fairymax",
+  "what": "xboard compatible chess and chess-variant engine",
+  "reason": "not a launchable game"
+ },
+ {
+  "id": "fanwor",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "fanwor",
+  "what": "top-down action-adventure game similar to Zelda",
+  "reason": "dated, kids won't enjoy"
+ },
+ {
+  "id": "fathom",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "fathom",
+  "what": "Command-line for probing Syzygy tablebases",
+  "reason": "not a launchable game"
+ },
+ {
+  "id": "fceux",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "fceux",
+  "what": "all-in-one NES/Famicom Emulator",
+  "reason": "emulator or game interpreter"
+ },
+ {
+  "id": "filler",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "filler",
+  "what": "simple game where two players try to capture half the board",
+  "reason": "dated, kids won't enjoy"
+ },
+ {
+  "id": "fillets-ng",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "fillets-ng",
+  "what": "puzzle game about witty fish saving the world sokoban-style",
+  "reason": "installed"
+ },
+ {
+  "id": "filters",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "filters",
+  "what": "collected filters, including B1FF and the Swedish Chef",
+  "reason": "text-mode/terminal only"
+ },
+ {
+  "id": "five-or-more",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "five-or-more",
+  "what": "make color lines of five or more length",
+  "reason": "installed"
+ },
+ {
+  "id": "fizmo-console",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "fizmo-console",
+  "what": "Console-based Z-machine interpreter for Infocom/Inform games",
+  "reason": "emulator or game interpreter"
+ },
+ {
+  "id": "fizmo-ncursesw",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "fizmo-ncursesw",
+  "what": "Ncurses-based Z-machine interpreter for Infocom/Inform games",
+  "reason": "emulator or game interpreter"
+ },
+ {
+  "id": "fizmo-sdl2",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "fizmo-sdl2",
+  "what": "SDL2-based Z-machine interpreter for Infocom/Inform games",
+  "reason": "emulator or game interpreter"
+ },
+ {
+  "id": "flare",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "flare",
+  "what": "Meta package to deal with package name changes in Flare 0.19",
+  "reason": "not a launchable game"
+ },
+ {
+  "id": "flare-engine",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "flare-engine",
+  "what": "game engine for single-player 2D action role-playing games",
+  "reason": "not a launchable game"
+ },
+ {
+  "id": "flare-game",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "flare-game",
+  "what": "fantasy single-player 2D action role-playing game",
+  "reason": "violent or war themed"
+ },
+ {
+  "id": "flight-of-the-amazon-queen",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "flight-of-the-amazon-queen",
+  "what": "classic 2D point and click fantasy adventure game",
+  "reason": "emulator or game interpreter"
+ },
+ {
+  "id": "flightgear",
+  "keep": true,
+  "category": "build",
+  "who": "O",
+  "name": "FlightGear",
+  "what": "Fly real aircraft over real places in a simulator.",
+  "reason": ""
+ },
+ {
+  "id": "flobopuyo",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "flobopuyo",
+  "what": "Clone of the PuyoPuyo game",
+  "reason": "duplicate of better pick"
+ },
+ {
+  "id": "fltk1.3-games",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "fltk1.3-games",
+  "what": "Fast Light Toolkit - example games: checkers, sudoku",
+  "reason": "dated, kids won't enjoy"
+ },
+ {
+  "id": "foobillardplus",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "foobillardplus",
+  "what": "3D OpenGL Billiard Game",
+  "reason": "installed"
+ },
+ {
+  "id": "fortunate.app",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "fortunate.app",
+  "what": "Display a quotation (fortune) in a window for GNUstep",
+  "reason": "not a launchable game"
+ },
+ {
+  "id": "fortune-anarchism",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "fortune-anarchism",
+  "what": "anarchist quotes for fortune",
+  "reason": "not a launchable game"
+ },
+ {
+  "id": "fortune-mod",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "fortune-mod",
+  "what": "provides fortune cookies on demand",
+  "reason": "not a launchable game"
+ },
+ {
+  "id": "fortunes",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "fortunes",
+  "what": "Data files containing fortune cookies",
+  "reason": "not a launchable game"
+ },
+ {
+  "id": "fortunes-bg",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "fortunes-bg",
+  "what": "Bulgarian data files for fortune",
+  "reason": "not a launchable game"
+ },
+ {
+  "id": "fortunes-bofh-excuses",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "fortunes-bofh-excuses",
+  "what": "BOFH excuses for fortune",
+  "reason": "not a launchable game"
+ },
+ {
+  "id": "fortunes-br",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "fortunes-br",
+  "what": "Data files with fortune cookies in Portuguese",
+  "reason": "not a launchable game"
+ },
+ {
+  "id": "fortunes-cs",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "fortunes-cs",
+  "what": "Czech and Slovak data files for fortune",
+  "reason": "not a launchable game"
+ },
+ {
+  "id": "fortunes-de",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "fortunes-de",
+  "what": "German data files for fortune",
+  "reason": "not a launchable game"
+ },
+ {
+  "id": "fortunes-debian-hints",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "fortunes-debian-hints",
+  "what": "Debian Hints for fortune",
+  "reason": "not a launchable game"
+ },
+ {
+  "id": "fortunes-eo",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "fortunes-eo",
+  "what": "Collection of esperanto fortunes.",
+  "reason": "not a launchable game"
+ },
+ {
+  "id": "fortunes-eo-ascii",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "fortunes-eo-ascii",
+  "what": "Collection of esperanto fortunes (ascii encoding).",
+  "reason": "not a launchable game"
+ },
+ {
+  "id": "fortunes-eo-iso3",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "fortunes-eo-iso3",
+  "what": "Collection of esperanto fortunes (ISO3 encoding).",
+  "reason": "not a launchable game"
+ },
+ {
+  "id": "fortunes-es",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "fortunes-es",
+  "what": "Spanish fortune database",
+  "reason": "not a launchable game"
+ },
+ {
+  "id": "fortunes-ga",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "fortunes-ga",
+  "what": "Irish (Gaelige) data files for fortune",
+  "reason": "not a launchable game"
+ },
+ {
+  "id": "fortunes-it",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "fortunes-it",
+  "what": "Data files containing Italian fortune cookies",
+  "reason": "not a launchable game"
+ },
+ {
+  "id": "fortunes-it-brianza",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "fortunes-it-brianza",
+  "what": "Data files containing Brianza fortune cookies.",
+  "reason": "not a launchable game"
+ },
+ {
+  "id": "fortunes-it-off",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "fortunes-it-off",
+  "what": "Data files containing Italian fortune cookies, offensive section",
+  "reason": "not a launchable game"
+ },
+ {
+  "id": "fortunes-mario",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "fortunes-mario",
+  "what": "Fortunes files from Mario",
+  "reason": "not a launchable game"
+ },
+ {
+  "id": "fortunes-min",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "fortunes-min",
+  "what": "Data files containing selected fortune cookies",
+  "reason": "not a launchable game"
+ },
+ {
+  "id": "fortunes-pl",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "fortunes-pl",
+  "what": "Polish data files for fortune",
+  "reason": "not a launchable game"
+ },
+ {
+  "id": "fortunes-ru",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "fortunes-ru",
+  "what": "Russian data files for fortune",
+  "reason": "not a launchable game"
+ },
+ {
+  "id": "fortunes-scn",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "fortunes-scn",
+  "what": "Data files containing Sicilian fortune cookies",
+  "reason": "not a launchable game"
+ },
+ {
+  "id": "fortunes-scn-off",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "fortunes-scn-off",
+  "what": "Data files containing Sicilian fortune cookies, offensive section",
+  "reason": "not a launchable game"
+ },
+ {
+  "id": "fortunes-spam",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "fortunes-spam",
+  "what": "fortunes taken from SPAM messages",
+  "reason": "not a launchable game"
+ },
+ {
+  "id": "fortunes-zh",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "fortunes-zh",
+  "what": "Chinese Data files for fortune",
+  "reason": "not a launchable game"
+ },
+ {
+  "id": "four-in-a-row",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "four-in-a-row",
+  "what": "Four in a Row game for GNOME",
+  "reason": "installed"
+ },
+ {
+  "id": "freealchemist",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "freealchemist",
+  "what": "simpler figure block game",
+  "reason": "dated, kids won't enjoy"
+ },
+ {
+  "id": "freecell-solver-bin",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "freecell-solver-bin",
+  "what": "Library for solving Freecell games",
+  "reason": "not a launchable game"
+ },
+ {
+  "id": "freeciv",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "freeciv",
+  "what": "Civilization turn based strategy game",
+  "reason": "installed"
+ },
+ {
+  "id": "freeciv-client-gtk3",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "freeciv-client-gtk3",
+  "what": "Civilization turn based strategy game (GTK 3 client)",
+  "reason": "installed"
+ },
+ {
+  "id": "freeciv-client-qt",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "freeciv-client-qt",
+  "what": "Civilization turn based strategy game (Qt client)",
+  "reason": "installed"
+ },
+ {
+  "id": "freeciv-client-sdl",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "freeciv-client-sdl",
+  "what": "Civilization turn based strategy game (SDL client)",
+  "reason": "installed"
+ },
+ {
+  "id": "freecol",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "freecol",
+  "what": "open source remake of the old Colonization",
+  "reason": "mature or dark themes"
+ },
+ {
+  "id": "freedink",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "freedink",
+  "what": "humorous top-down adventure and role-playing game",
+  "reason": "violent or war themed"
+ },
+ {
+  "id": "freedink-dfarc",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "freedink-dfarc",
+  "what": "frontend and .dmod installer for GNU FreeDink",
+  "reason": "violent or war themed"
+ },
+ {
+  "id": "freedink-engine",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "freedink-engine",
+  "what": "humorous top-down adventure and role-playing game (engine)",
+  "reason": "violent or war themed"
+ },
+ {
+  "id": "freedm",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "freedm",
+  "what": "multiplayer deathmatch game for Doom-compatible engines",
+  "reason": "violent or war themed"
+ },
+ {
+  "id": "freedoom",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "freedoom",
+  "what": "two single player campaigns for Doom-compatible engines",
+  "reason": "violent or war themed"
+ },
+ {
+  "id": "freedroid",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "freedroid",
+  "what": "Clone of Paradroid - a strategic shoot-em up",
+  "reason": "violent or war themed"
+ },
+ {
+  "id": "freedroidrpg",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "freedroidrpg",
+  "what": "Isometric RPG influenced by Paradroid",
+  "reason": "violent or war themed"
+ },
+ {
+  "id": "freegish",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "freegish",
+  "what": "physics based arcade game",
+  "reason": "mature or dark themes"
+ },
+ {
+  "id": "freeorion",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "freeorion",
+  "what": "turn-based space empire and galactic conquest game",
+  "reason": "too complex for kids"
+ },
+ {
+  "id": "freesweep",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "freesweep",
+  "what": "text-based minesweeper",
+  "reason": "text-mode/terminal only"
+ },
+ {
+  "id": "fretsonfire-songs-muldjord",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "fretsonfire-songs-muldjord",
+  "what": "game of musical skill and fast fingers - Songs Package",
+  "reason": "not a launchable game"
+ },
+ {
+  "id": "fretsonfire-songs-sectoid",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "fretsonfire-songs-sectoid",
+  "what": "game of musical skill and fast fingers - Songs Package",
+  "reason": "not a launchable game"
+ },
+ {
+  "id": "frotz",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "frotz",
+  "what": "interpreter of Z-code story-files",
+  "reason": "emulator or game interpreter"
+ },
+ {
+  "id": "frozen-bubble",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "frozen-bubble",
+  "what": "cool game where you pop out the bubbles!",
+  "reason": "installed"
+ },
+ {
+  "id": "fruit",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "fruit",
+  "what": "chess engine, to calculate chess moves",
+  "reason": "not a launchable game"
+ },
+ {
+  "id": "funguloids",
+  "keep": true,
+  "category": "arcade",
+  "who": "B",
+  "name": "Funguloids",
+  "what": "Fly a little ship collecting mushrooms in space.",
+  "reason": ""
+ },
+ {
+  "id": "funnyboat",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "funnyboat",
+  "what": "side scrolling arcade shooter game on a steamboat",
+  "reason": "dated, kids won't enjoy"
+ },
+ {
+  "id": "galois",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "galois",
+  "what": "falling blocks game with blocks of various shapes and sizes",
+  "reason": "duplicate of better pick"
+ },
+ {
+  "id": "gamazons",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "gamazons",
+  "what": "Amazons boardgame for GNOME",
+  "reason": "dated, kids won't enjoy"
+ },
+ {
+  "id": "gamine",
+  "keep": true,
+  "category": "little",
+  "who": "Y",
+  "name": "Gamine",
+  "what": "Move the mouse to draw colourful lines and hear sounds.",
+  "reason": ""
+ },
+ {
+  "id": "garden-of-coloured-lights",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "garden-of-coloured-lights",
+  "what": "abstract vertical shooter with music elements",
+  "reason": "dated, kids won't enjoy"
+ },
+ {
+  "id": "gargoyle-free",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "gargoyle-free",
+  "what": "graphical player for Interactive Fiction games",
+  "reason": "emulator or game interpreter"
+ },
+ {
+  "id": "gav",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "gav",
+  "what": "GPL Arcade Volleyball",
+  "reason": "duplicate of better pick"
+ },
+ {
+  "id": "gbrainy",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "gbrainy",
+  "what": "brain teaser game and trainer to have fun and to keep your brain train",
+  "reason": "installed"
+ },
+ {
+  "id": "gcompris-qt",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "gcompris-qt",
+  "what": "educational games for small children",
+  "reason": "on Flathub"
+ },
+ {
+  "id": "gearhead",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "gearhead",
+  "what": "roguelike mecha role playing game, console version",
+  "reason": "text-mode/terminal only"
+ },
+ {
+  "id": "gearhead-sdl",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "gearhead-sdl",
+  "what": "roguelike mecha role playing game, SDL version",
+  "reason": "dated, kids won't enjoy"
+ },
+ {
+  "id": "gearhead2",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "gearhead2",
+  "what": "roguelike mecha role playing game in space",
+  "reason": "text-mode/terminal only"
+ },
+ {
+  "id": "gearhead2-sdl",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "gearhead2-sdl",
+  "what": "roguelike mecha role playing game in space",
+  "reason": "dated, kids won't enjoy"
+ },
+ {
+  "id": "geekcode",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "geekcode",
+  "what": "Program for generating geekcode",
+  "reason": "text-mode/terminal only"
+ },
+ {
+  "id": "geki2",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "geki2",
+  "what": "Xenon-like vertical shoot'em-up",
+  "reason": "dated, kids won't enjoy"
+ },
+ {
+  "id": "geki3",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "geki3",
+  "what": "R-Type-like horizontal shoot'em-up",
+  "reason": "dated, kids won't enjoy"
+ },
+ {
+  "id": "gemdropx",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "gemdropx",
+  "what": "Gem Drop X is an interesting one-player puzzle game for X11",
+  "reason": "dated, kids won't enjoy"
+ },
+ {
+  "id": "gfpoken",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "gfpoken",
+  "what": "Recreate a grid of mirrors from clues given by tests",
+  "reason": "dated, kids won't enjoy"
+ },
+ {
+  "id": "ghextris",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "ghextris",
+  "what": "Tetris-like game on a hexagonal grid",
+  "reason": "duplicate of better pick"
+ },
+ {
+  "id": "gigalomania",
+  "keep": true,
+  "category": "history",
+  "who": "O",
+  "name": "Gigalomania",
+  "what": "Lead your tribe through the ages, caves to space.",
+  "reason": ""
+ },
+ {
+  "id": "gl-117",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "gl-117",
+  "what": "action flight simulator",
+  "reason": "violent or war themed"
+ },
+ {
+  "id": "glaurung",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "glaurung",
+  "what": "free UCI chess engine, to calculate chess moves",
+  "reason": "not a launchable game"
+ },
+ {
+  "id": "glhack",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "glhack",
+  "what": "Fullscreen SDL/OpenGL version of NetHack",
+  "reason": "dated, kids won't enjoy"
+ },
+ {
+  "id": "glob2",
+  "keep": true,
+  "category": "strategy",
+  "who": "O",
+  "name": "Globulation 2",
+  "what": "Guide busy little workers to grow a colony.",
+  "reason": ""
+ },
+ {
+  "id": "glpeces",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "glpeces",
+  "what": "Tangram (puzzle) game clone",
+  "reason": "duplicate of better pick"
+ },
+ {
+  "id": "gltron",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "gltron",
+  "what": "3D lightcycle game",
+  "reason": "duplicate of better pick"
+ },
+ {
+  "id": "glulxe",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "glulxe",
+  "what": "Interpreter for glulx interactive fiction",
+  "reason": "emulator or game interpreter"
+ },
+ {
+  "id": "gm-assistant",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "gm-assistant",
+  "what": "Game Master assistant for role-playing games",
+  "reason": "not a launchable game"
+ },
+ {
+  "id": "gmult",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "gmult",
+  "what": "figure out which letters are which numbers",
+  "reason": "on Flathub"
+ },
+ {
+  "id": "gnome-2048",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "gnome-2048",
+  "what": "sliding tile puzzle game",
+  "reason": "installed"
+ },
+ {
+  "id": "gnome-breakout",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "gnome-breakout",
+  "what": "Clone of the classic game Breakout, written for GNOME",
+  "reason": "duplicate of better pick"
+ },
+ {
+  "id": "gnome-chess",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "gnome-chess",
+  "what": "simple chess game",
+  "reason": "installed"
+ },
+ {
+  "id": "gnome-klotski",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "gnome-klotski",
+  "what": "Klotski puzzle game for GNOME",
+  "reason": "installed"
+ },
+ {
+  "id": "gnome-mahjongg",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "gnome-mahjongg",
+  "what": "classic Eastern tile game for GNOME",
+  "reason": "installed"
+ },
+ {
+  "id": "gnome-mastermind",
+  "keep": true,
+  "category": "logic",
+  "who": "B",
+  "name": "Mastermind",
+  "what": "Crack the secret colour code in few guesses.",
+  "reason": ""
+ },
+ {
+  "id": "gnome-mines",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "gnome-mines",
+  "what": "popular minesweeper puzzle game for GNOME",
+  "reason": "installed"
+ },
+ {
+  "id": "gnome-nibbles",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "gnome-nibbles",
+  "what": "snake game, up to four players",
+  "reason": "installed"
+ },
+ {
+  "id": "gnome-robots",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "gnome-robots",
+  "what": "improved old BSD robots game",
+  "reason": "installed"
+ },
+ {
+  "id": "gnome-sudoku",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "gnome-sudoku",
+  "what": "Sudoku puzzle game for GNOME",
+  "reason": "installed"
+ },
+ {
+  "id": "gnome-tetravex",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "gnome-tetravex",
+  "what": "put tiles on a board and match their edges together",
+  "reason": "installed"
+ },
+ {
+  "id": "gnubg",
+  "keep": true,
+  "category": "board",
+  "who": "O",
+  "name": "Backgammon",
+  "what": "Play backgammon against a strong computer.",
+  "reason": ""
+ },
+ {
+  "id": "gnuchess-book",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "gnuchess-book",
+  "what": "Opening book for gnuchess",
+  "reason": "not a launchable game"
+ },
+ {
+  "id": "gnugo",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "gnugo",
+  "what": "play the game of Go",
+  "reason": "not a launchable game"
+ },
+ {
+  "id": "gnujump",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "gnujump",
+  "what": "platform game where you have to jump up to survive",
+  "reason": "duplicate of better pick"
+ },
+ {
+  "id": "gnuminishogi",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "gnuminishogi",
+  "what": "program to play minishogi, a shogi variant on a 5x5 board",
+  "reason": "not a launchable game"
+ },
+ {
+  "id": "gnurobbo",
+  "keep": true,
+  "category": "logic",
+  "who": "B",
+  "name": "GNU Robbo",
+  "what": "Guide a little robot through maze puzzles.",
+  "reason": ""
+ },
+ {
+  "id": "gnushogi",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "gnushogi",
+  "what": "program to play shogi, the Japanese version of chess",
+  "reason": "not a launchable game"
+ },
+ {
+  "id": "golly",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "golly",
+  "what": "Game of Life simulator using hashlife algorithm",
+  "reason": "on Flathub"
+ },
+ {
+  "id": "gomoku.app",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "gomoku.app",
+  "what": "Extended TicTacToe game for GNUstep",
+  "reason": "duplicate of better pick"
+ },
+ {
+  "id": "goverlay",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "goverlay",
+  "what": "Graphical UI to help manage Vulkan / OpenGL overlays",
+  "reason": "not a launchable game"
+ },
+ {
+  "id": "gplanarity",
+  "keep": true,
+  "category": "logic",
+  "who": "O",
+  "name": "gPlanarity",
+  "what": "Untangle a web of lines so none of them cross.",
+  "reason": ""
+ },
+ {
+  "id": "gpsshogi",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "gpsshogi",
+  "what": "Shogi playing program based on OpenShogiLib",
+  "reason": "not a launchable game"
+ },
+ {
+  "id": "gpsshogi-viewer",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "gpsshogi-viewer",
+  "what": "Shogi studying GUI based on OpenShogiLib",
+  "reason": "not a launchable game"
+ },
+ {
+  "id": "gradebook",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "gradebook",
+  "what": "Keep track of your grades",
+  "reason": "teacher/adult tool"
+ },
+ {
+  "id": "granatier",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "granatier",
+  "what": "Bomberman clone",
+  "reason": "on Flathub"
+ },
+ {
+  "id": "granule",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "granule",
+  "what": "flashcard program for learning new words",
+  "reason": "teacher/adult tool"
+ },
+ {
+  "id": "gravitation",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "gravitation",
+  "what": "game about mania, melancholia, and the creative process",
+  "reason": "mature or dark themes"
+ },
+ {
+  "id": "gravitywars",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "gravitywars",
+  "what": "clone of Gravity Force",
+  "reason": "dated, kids won't enjoy"
+ },
+ {
+  "id": "greed",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "greed",
+  "what": "curses-based clone of the DOS free-ware game Greed",
+  "reason": "text-mode/terminal only"
+ },
+ {
+  "id": "grhino",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "grhino",
+  "what": "othello/reversi boardgame",
+  "reason": "duplicate of better pick"
+ },
+ {
+  "id": "gridlock.app",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "gridlock.app",
+  "what": "Collection of grid-based board games for GNUstep",
+  "reason": "dated, kids won't enjoy"
+ },
+ {
+  "id": "groundhog",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "groundhog",
+  "what": "simple logic game",
+  "reason": "dated, kids won't enjoy"
+ },
+ {
+  "id": "gsalliere",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "gsalliere",
+  "what": "Bridge duplicate scorer (GUI frontend)",
+  "reason": "teacher/adult tool"
+ },
+ {
+  "id": "gtans",
+  "keep": true,
+  "category": "shapes",
+  "who": "B",
+  "name": "Tangram",
+  "what": "Make pictures from the seven tangram pieces.",
+  "reason": ""
+ },
+ {
+  "id": "gtetrinet",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "gtetrinet",
+  "what": "multiplayer tetris-like game",
+  "reason": "online multiplayer/public chat"
+ },
+ {
+  "id": "gtkballs",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "gtkballs",
+  "what": "simple logic game",
+  "reason": "duplicate of better pick"
+ },
+ {
+  "id": "gunroar",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "gunroar",
+  "what": "360-degree gunboat shooter",
+  "reason": "dated, kids won't enjoy"
+ },
+ {
+  "id": "gweled",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "gweled",
+  "what": "\"Diamond Mine\"-style puzzle game",
+  "reason": "installed"
+ },
+ {
+  "id": "hachu",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "hachu",
+  "what": "AI engine for many Shogi and Chess variants, including Chu, Sho, and D",
+  "reason": "not a launchable game"
+ },
+ {
+  "id": "hannah",
+  "keep": true,
+  "category": "arcade",
+  "who": "Y",
+  "name": "Help Hannah's Horse",
+  "what": "Eat pills and dodge ghosts in a kid-friendly maze.",
+  "reason": ""
+ },
+ {
+  "id": "hearse",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "hearse",
+  "what": "exchange Nethack bones files with other players",
+  "reason": "not a launchable game"
+ },
+ {
+  "id": "hedgewars",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "hedgewars",
+  "what": "Funny turn-based artillery game, featuring fighting hedgehogs!",
+  "reason": "online multiplayer/public chat"
+ },
+ {
+  "id": "heroes",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "heroes",
+  "what": "Collect powerups and avoid your opponents' trails",
+  "reason": "dated, kids won't enjoy"
+ },
+ {
+  "id": "hex-a-hop",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "hex-a-hop",
+  "what": "puzzle game based on hexagonal tiles",
+  "reason": "installed"
+ },
+ {
+  "id": "hexalate",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "hexalate",
+  "what": "Color matching puzzle",
+  "reason": "installed"
+ },
+ {
+  "id": "hitori",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "hitori",
+  "what": "logic puzzle game similar to sudoku",
+  "reason": "installed"
+ },
+ {
+  "id": "hoichess",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "hoichess",
+  "what": "xboard compatible chess engine to play chess with",
+  "reason": "not a launchable game"
+ },
+ {
+  "id": "holotz-castle",
+  "keep": true,
+  "category": "adventure",
+  "who": "B",
+  "name": "Holotz's Castle",
+  "what": "Explore a mysterious castle in a gentle platformer.",
+  "reason": ""
+ },
+ {
+  "id": "holotz-castle-editor",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "holotz-castle-editor",
+  "what": "platform game with high doses of mystery - level editor",
+  "reason": "not a launchable game"
+ },
+ {
+  "id": "hyperrogue",
+  "keep": true,
+  "category": "adventure",
+  "who": "O",
+  "name": "HyperRogue",
+  "what": "Explore a strange curved world collecting treasure.",
+  "reason": ""
+ },
+ {
+  "id": "iagno",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "iagno",
+  "what": "popular Othello game for GNOME",
+  "reason": "installed"
+ },
+ {
+  "id": "icebreaker",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "icebreaker",
+  "what": "Break the iceberg",
+  "reason": "on Flathub"
+ },
+ {
+  "id": "ii-esu",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "ii-esu",
+  "what": "shooter game",
+  "reason": "dated, kids won't enjoy"
+ },
+ {
+  "id": "instead",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "instead",
+  "what": "Simple text adventures/visual novels engine",
+  "reason": "not a launchable game"
+ },
+ {
+  "id": "ioquake3",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "ioquake3",
+  "what": "Game engine for 3D first person shooter games",
+  "reason": "violent or war themed"
+ },
+ {
+  "id": "ironseed",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "ironseed",
+  "what": "science-fiction exploration/strategy adventure game in space",
+  "reason": "dated, kids won't enjoy"
+ },
+ {
+  "id": "jag",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "jag",
+  "what": "arcade and puzzle 2D game",
+  "reason": "on Flathub"
+ },
+ {
+  "id": "jester",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "jester",
+  "what": "board game similar to Othello",
+  "reason": "duplicate of better pick"
+ },
+ {
+  "id": "jigsaw-generator",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "jigsaw-generator",
+  "what": "Generate jigsaw and card sort activities for classroom use",
+  "reason": "teacher/adult tool"
+ },
+ {
+  "id": "jigzo",
+  "keep": true,
+  "category": "shapes",
+  "who": "Y",
+  "name": "Jigzo",
+  "what": "Put together simple picture jigsaws.",
+  "reason": ""
+ },
+ {
+  "id": "jumpnbump",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "jumpnbump",
+  "what": "cute multiplayer platform game with bunnies",
+  "reason": "violent or war themed"
+ },
+ {
+  "id": "junior-education",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "junior-education",
+  "what": "Debian Jr. education applications",
+  "reason": "not a launchable game"
+ },
+ {
+  "id": "jzip",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "jzip",
+  "what": "Text mode interpreter for Z-Code adventures",
+  "reason": "emulator or game interpreter"
+ },
+ {
+  "id": "kajongg",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "kajongg",
+  "what": "classical Mah Jongg game",
+  "reason": "too complex for kids"
+ },
+ {
+  "id": "kanagram",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "kanagram",
+  "what": "jumble word puzzle",
+  "reason": "installed"
+ },
+ {
+  "id": "kanatest",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "kanatest",
+  "what": "beginner's drill game to learn Japanese kana characters",
+  "reason": "on Flathub"
+ },
+ {
+  "id": "kapman",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "kapman",
+  "what": "Pac-Man clone",
+  "reason": "installed"
+ },
+ {
+  "id": "katomic",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "katomic",
+  "what": "atomix puzzle game",
+  "reason": "installed"
+ },
+ {
+  "id": "kawari8",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "kawari8",
+  "what": "Pseudo AI Shiori module used to create ghosts for Ukagaka",
+  "reason": "not a launchable game"
+ },
+ {
+  "id": "kball",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "kball",
+  "what": "game of skill and reflexes for all the family",
+  "reason": "duplicate of better pick"
+ },
+ {
+  "id": "kblackbox",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "kblackbox",
+  "what": "Black Box puzzle game",
+  "reason": "on Flathub"
+ },
+ {
+  "id": "kblocks",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "kblocks",
+  "what": "falling blocks game",
+  "reason": "installed"
+ },
+ {
+  "id": "kbounce",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "kbounce",
+  "what": "Jezzball arcade game",
+  "reason": "installed"
+ },
+ {
+  "id": "kbreakout",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "kbreakout",
+  "what": "ball and paddle game",
+  "reason": "installed"
+ },
+ {
+  "id": "kcheckers",
+  "keep": true,
+  "category": "board",
+  "who": "B",
+  "name": "Checkers",
+  "what": "Play draughts against the computer.",
+  "reason": ""
+ },
+ {
+  "id": "kdiamond",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "kdiamond",
+  "what": "three-in-a-row game",
+  "reason": "installed"
+ },
+ {
+  "id": "ketm",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "ketm",
+  "what": "old school 2D-scrolling shooter",
+  "reason": "dated, kids won't enjoy"
+ },
+ {
+  "id": "kfourinline",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "kfourinline",
+  "what": "Connect Four game",
+  "reason": "installed"
+ },
+ {
+  "id": "kgames",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "kgames",
+  "what": "Venerable selection of Xaw-based games",
+  "reason": "dated, kids won't enjoy"
+ },
+ {
+  "id": "kgoldrunner",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "kgoldrunner",
+  "what": "Lode Runner arcade game",
+  "reason": "installed"
+ },
+ {
+  "id": "khangman",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "khangman",
+  "what": "Hangman word puzzle",
+  "reason": "installed"
+ },
+ {
+  "id": "kigo",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "kigo",
+  "what": "go game",
+  "reason": "installed"
+ },
+ {
+  "id": "kildclient",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "kildclient",
+  "what": "powerful MUD client with a built-in Perl interpreter",
+  "reason": "online multiplayer/public chat"
+ },
+ {
+  "id": "killbots",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "killbots",
+  "what": "port of the classic BSD console game robots",
+  "reason": "on Flathub"
+ },
+ {
+  "id": "kiriki",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "kiriki",
+  "what": "Yahtzee dice game",
+  "reason": "on Flathub"
+ },
+ {
+  "id": "kjumpingcube",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "kjumpingcube",
+  "what": "simple tactical game",
+  "reason": "installed"
+ },
+ {
+  "id": "klickety",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "klickety",
+  "what": "SameGame puzzle game",
+  "reason": "on Flathub"
+ },
+ {
+  "id": "klines",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "klines",
+  "what": "color lines game",
+  "reason": "installed"
+ },
+ {
+  "id": "kmahjongg",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "kmahjongg",
+  "what": "mahjongg solitaire game",
+  "reason": "on Flathub"
+ },
+ {
+  "id": "kmines",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "kmines",
+  "what": "minesweeper game",
+  "reason": "on Flathub"
+ },
+ {
+  "id": "knavalbattle",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "knavalbattle",
+  "what": "battleship board game",
+  "reason": "installed"
+ },
+ {
+  "id": "knetwalk",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "knetwalk",
+  "what": "wire puzzle game",
+  "reason": "installed"
+ },
+ {
+  "id": "knights",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "knights",
+  "what": "chess interface for the KDE Platform",
+  "reason": "on Flathub"
+ },
+ {
+  "id": "kobodeluxe",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "kobodeluxe",
+  "what": "game of space battle",
+  "reason": "on Flathub"
+ },
+ {
+  "id": "kodi-game-libretro-bsnes-mercury-accuracy",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "kodi-game-libretro-bsnes-mer",
+  "what": "Kodi integration for bsnes-mercury accuracy core",
+  "reason": "emulator or game interpreter"
+ },
+ {
+  "id": "kodi-game-libretro-bsnes-mercury-balanced",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "kodi-game-libretro-bsnes-mer",
+  "what": "Kodi integration for bsnes-mercury balanced core",
+  "reason": "emulator or game interpreter"
+ },
+ {
+  "id": "kodi-game-libretro-bsnes-mercury-performance",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "kodi-game-libretro-bsnes-mer",
+  "what": "Kodi integration for bsnes-mercury performance core",
+  "reason": "emulator or game interpreter"
+ },
+ {
+  "id": "kolf",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "kolf",
+  "what": "miniature golf game",
+  "reason": "installed"
+ },
+ {
+  "id": "kollision",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "kollision",
+  "what": "simple ball dodging game",
+  "reason": "installed"
+ },
+ {
+  "id": "komi",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "komi",
+  "what": "Single player arcade game with Komi the Space Frog!",
+  "reason": "dated, kids won't enjoy"
+ },
+ {
+  "id": "konquest",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "konquest",
+  "what": "simple turn-based strategy game",
+  "reason": "on Flathub"
+ },
+ {
+  "id": "koules",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "koules",
+  "what": "abstract space action game",
+  "reason": "dated, kids won't enjoy"
+ },
+ {
+  "id": "kpat",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "kpat",
+  "what": "solitaire card games",
+  "reason": "on Flathub"
+ },
+ {
+  "id": "kraptor",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "kraptor",
+  "what": "Classic shoot 'em up scroller game",
+  "reason": "dated, kids won't enjoy"
+ },
+ {
+  "id": "kreversi",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "kreversi",
+  "what": "reversi board game",
+  "reason": "installed"
+ },
+ {
+  "id": "kshisen",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "kshisen",
+  "what": "Shisen-Sho solitaire game",
+  "reason": "installed"
+ },
+ {
+  "id": "ksirk",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "ksirk",
+  "what": "Risk strategy game",
+  "reason": "on Flathub"
+ },
+ {
+  "id": "ksnakeduel",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "ksnakeduel",
+  "what": "snake race game",
+  "reason": "on Flathub"
+ },
+ {
+  "id": "kspaceduel",
+  "keep": true,
+  "category": "arcade",
+  "who": "O",
+  "name": "KSpaceDuel",
+  "what": "Two spaceships duel while orbiting a sun.",
+  "reason": ""
+ },
+ {
+  "id": "ksquares",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "ksquares",
+  "what": "Dots and Boxes game",
+  "reason": "installed"
+ },
+ {
+  "id": "ksudoku",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "ksudoku",
+  "what": "Sudoku puzzle game and solver",
+  "reason": "installed"
+ },
+ {
+  "id": "ktuberling",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "ktuberling",
+  "what": "stamp drawing toy",
+  "reason": "installed"
+ },
+ {
+  "id": "ktx",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "ktx",
+  "what": "QuakeWorld mod \"Kombat Teams eXtreme\"",
+  "reason": "violent or war themed"
+ },
+ {
+  "id": "kubrick",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "kubrick",
+  "what": "game based on Rubik's Cube",
+  "reason": "installed"
+ },
+ {
+  "id": "laby",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "laby",
+  "what": "Learn how to program with ants and spider webs",
+  "reason": "installed"
+ },
+ {
+  "id": "lambdahack",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "lambdahack",
+  "what": "tactical squad ASCII roguelike dungeon crawler game engine",
+  "reason": "not a launchable game"
+ },
+ {
+  "id": "late",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "late",
+  "what": "simple game of capturing balls",
+  "reason": "dated, kids won't enjoy"
+ },
+ {
+  "id": "lbreakout2",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "lbreakout2",
+  "what": "ball-and-paddle game - transitional package",
+  "reason": "installed"
+ },
+ {
+  "id": "lbreakouthd",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "lbreakouthd",
+  "what": "ball-and-paddle game",
+  "reason": "on Flathub"
+ },
+ {
+  "id": "leela-zero",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "leela-zero",
+  "what": "Go engine with no human-provided knowledge, modeled after the AlphaGo ",
+  "reason": "not a launchable game"
+ },
+ {
+  "id": "lgc-pg",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "lgc-pg",
+  "what": "LGeneral converter for Panzer General game data",
+  "reason": "not a launchable game"
+ },
+ {
+  "id": "lierolibre",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "lierolibre",
+  "what": "old-school earthworm action game",
+  "reason": "violent or war themed"
+ },
+ {
+  "id": "lightsoff",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "lightsoff",
+  "what": "Light puzzle game",
+  "reason": "installed"
+ },
+ {
+  "id": "lightyears",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "lightyears",
+  "what": "single player real-time strategy game with steampunk sci-fi",
+  "reason": "dated, kids won't enjoy"
+ },
+ {
+  "id": "lincity",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "lincity",
+  "what": "build & maintain a city/country",
+  "reason": "duplicate of better pick"
+ },
+ {
+  "id": "lincity-ng",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "lincity-ng",
+  "what": "City simulator game with polished graphics",
+  "reason": "installed"
+ },
+ {
+  "id": "liquidwar",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "liquidwar",
+  "what": "truly original multiplayer wargame",
+  "reason": "on Flathub"
+ },
+ {
+  "id": "littlewizard",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "littlewizard",
+  "what": "development environment for children",
+  "reason": "dated, kids won't enjoy"
+ },
+ {
+  "id": "lmarbles",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "lmarbles",
+  "what": "game where you build figures out of colored marbles",
+  "reason": "on Flathub"
+ },
+ {
+  "id": "lmemory",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "lmemory",
+  "what": "Children's game based on the \"memory\" card game",
+  "reason": "installed"
+ },
+ {
+  "id": "lolcat",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "lolcat",
+  "what": "colorful `cat`",
+  "reason": "text-mode/terminal only"
+ },
+ {
+  "id": "lordsawar",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "lordsawar",
+  "what": "Clone of the popular SSG game Warlords II",
+  "reason": "violent or war themed"
+ },
+ {
+  "id": "love",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "love",
+  "what": "2D game development framework based on Lua and OpenGL",
+  "reason": "not a launchable game"
+ },
+ {
+  "id": "lskat",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "lskat",
+  "what": "Lieutnant Skat card game",
+  "reason": "on Flathub"
+ },
+ {
+  "id": "ltris",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "ltris",
+  "what": "very polished Tetris clone with CPU opponents",
+  "reason": "on Flathub"
+ },
+ {
+  "id": "lugaru",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "lugaru",
+  "what": "third person ninja rabbit fighting game",
+  "reason": "violent or war themed"
+ },
+ {
+  "id": "luola",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "luola",
+  "what": "multiplayer cave-flying game",
+  "reason": "dated, kids won't enjoy"
+ },
+ {
+  "id": "luola-nostalgy",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "luola-nostalgy",
+  "what": "nostalgy level files for luola",
+  "reason": "not a launchable game"
+ },
+ {
+  "id": "lure-of-the-temptress",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "lure-of-the-temptress",
+  "what": "classic 2D point and click fantasy adventure game",
+  "reason": "emulator or game interpreter"
+ },
+ {
+  "id": "macopix",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "macopix",
+  "what": "Mascot Constructive Pilot for X",
+  "reason": "not a launchable game"
+ },
+ {
+  "id": "madbomber",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "madbomber",
+  "what": "Kaboom! clone",
+  "reason": "dated, kids won't enjoy"
+ },
+ {
+  "id": "maelstrom",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "maelstrom",
+  "what": "Arcade-style game resembling Asteroids",
+  "reason": "on Flathub"
+ },
+ {
+  "id": "magicmaze",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "magicmaze",
+  "what": "rescue the maiden while avoiding the monsters",
+  "reason": "dated, kids won't enjoy"
+ },
+ {
+  "id": "mah-jong",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "mah-jong",
+  "what": "Original Mah-Jong game",
+  "reason": "gambling or card betting"
+ },
+ {
+  "id": "mame",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "mame",
+  "what": "Multiple Arcade Machine Emulator (MAME)",
+  "reason": "emulator or game interpreter"
+ },
+ {
+  "id": "manaplus",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "manaplus",
+  "what": "Extended client for Evol Online and The Mana World",
+  "reason": "online multiplayer/public chat"
+ },
+ {
+  "id": "mancala",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "mancala",
+  "what": "Implementation of the simple board game called Mancala",
+  "reason": "dated, kids won't enjoy"
+ },
+ {
+  "id": "marsshooter",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "marsshooter",
+  "what": "ridiculous space shooter governed by the laws of gravity",
+  "reason": "on Flathub"
+ },
+ {
+  "id": "matanza",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "matanza",
+  "what": "Space ascii war game",
+  "reason": "text-mode/terminal only"
+ },
+ {
+  "id": "mazeofgalious",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "mazeofgalious",
+  "what": "The Maze of Galious",
+  "reason": "dated, kids won't enjoy"
+ },
+ {
+  "id": "mednafen",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "mednafen",
+  "what": "multi-platform emulator, including NES, GB/A, Lynx, PC Engine",
+  "reason": "emulator or game interpreter"
+ },
+ {
+  "id": "mednaffe",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "mednaffe",
+  "what": "front-end for the Mednafen multi-system emulator",
+  "reason": "emulator or game interpreter"
+ },
+ {
+  "id": "megaglest",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "megaglest",
+  "what": "3D multi-player real time strategy game",
+  "reason": "violent or war themed"
+ },
+ {
+  "id": "meritous",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "meritous",
+  "what": "action-adventure dungeon crawl game",
+  "reason": "mature or dark themes"
+ },
+ {
+  "id": "mgba-qt",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "mgba-qt",
+  "what": "Game Boy Advance emulator (Qt frontend for mGBA)",
+  "reason": "emulator or game interpreter"
+ },
+ {
+  "id": "mgba-sdl",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "mgba-sdl",
+  "what": "Game Boy Advance emulator (SDL frontend for mGBA)",
+  "reason": "emulator or game interpreter"
+ },
+ {
+  "id": "mgt",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "mgt",
+  "what": "game record display/editor for the oriental game of go",
+  "reason": "not a launchable game"
+ },
+ {
+  "id": "miceamaze",
+  "keep": true,
+  "category": "logic",
+  "who": "B",
+  "name": "MiceAmaze",
+  "what": "Place arrows to guide mice safely home.",
+  "reason": ""
+ },
+ {
+  "id": "micropolis",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "micropolis",
+  "what": "real-time city management simulator",
+  "reason": "on Flathub"
+ },
+ {
+  "id": "minetest",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "minetest",
+  "what": "Multiplayer infinite-world block sandbox",
+  "reason": "online multiplayer/public chat"
+ },
+ {
+  "id": "minetestmapper",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "minetestmapper",
+  "what": "map generator from minetest worlds",
+  "reason": "not a launchable game"
+ },
+ {
+  "id": "minigalaxy",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "minigalaxy",
+  "what": "Simple GOG Linux client",
+  "reason": "not a launchable game"
+ },
+ {
+  "id": "mirrormagic",
+  "keep": true,
+  "category": "logic",
+  "who": "B",
+  "name": "Mirror Magic",
+  "what": "Turn mirrors to steer a laser beam to its goal.",
+  "reason": ""
+ },
+ {
+  "id": "mokomaze",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "mokomaze",
+  "what": "Ball in labyrinth game for the OpenMoko FreeRunner",
+  "reason": "dated, kids won't enjoy"
+ },
+ {
+  "id": "monopd",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "monopd",
+  "what": "Monopoly game network server",
+  "reason": "not a launchable game"
+ },
+ {
+  "id": "monsterz",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "monsterz",
+  "what": "arcade puzzle game",
+  "reason": "duplicate of better pick"
+ },
+ {
+  "id": "moon-buggy",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "moon-buggy",
+  "what": "Drive a car across the moon",
+  "reason": "text-mode/terminal only"
+ },
+ {
+  "id": "moon-lander",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "moon-lander",
+  "what": "game based on the classic moon lander",
+  "reason": "on Flathub"
+ },
+ {
+  "id": "moria",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "moria",
+  "what": "Rogue-like game with an infinite dungeon, also known as umoria",
+  "reason": "text-mode/terminal only"
+ },
+ {
+  "id": "morris",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "morris",
+  "what": "Nine men's morris game",
+  "reason": "on Flathub"
+ },
+ {
+  "id": "mousetrap",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "mousetrap",
+  "what": "Simple game of ball chasing",
+  "reason": "dated, kids won't enjoy"
+ },
+ {
+  "id": "mrboom",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "mrboom",
+  "what": "8 player Bomberman",
+  "reason": "duplicate of better pick"
+ },
+ {
+  "id": "mrrescue",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "mrrescue",
+  "what": "Mr Rescue is an arcade 2d action game",
+  "reason": "on Flathub"
+ },
+ {
+  "id": "mu-cade",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "mu-cade",
+  "what": "physics centipede invasion, smashup waggly shmup",
+  "reason": "dated, kids won't enjoy"
+ },
+ {
+  "id": "mupen64plus-audio-all",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "mupen64plus-audio-all",
+  "what": "plugin-based Nintendo 64 emulator, audio plugins",
+  "reason": "emulator or game interpreter"
+ },
+ {
+  "id": "mupen64plus-audio-sdl",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "mupen64plus-audio-sdl",
+  "what": "sdl audio output plugin for mupen64plus",
+  "reason": "emulator or game interpreter"
+ },
+ {
+  "id": "mupen64plus-input-all",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "mupen64plus-input-all",
+  "what": "plugin-based Nintendo 64 emulator, input plugins",
+  "reason": "emulator or game interpreter"
+ },
+ {
+  "id": "mupen64plus-input-sdl",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "mupen64plus-input-sdl",
+  "what": "sdl input device plugin for mupen64plus",
+  "reason": "emulator or game interpreter"
+ },
+ {
+  "id": "mupen64plus-qt",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "mupen64plus-qt",
+  "what": "customizable launcher for Mupen64Plus",
+  "reason": "emulator or game interpreter"
+ },
+ {
+  "id": "mupen64plus-rsp-all",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "mupen64plus-rsp-all",
+  "what": "plugin-based Nintendo 64 emulator, rsp plugins",
+  "reason": "emulator or game interpreter"
+ },
+ {
+  "id": "mupen64plus-rsp-hle",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "mupen64plus-rsp-hle",
+  "what": "high-level rsp emulation for mupen64plus",
+  "reason": "emulator or game interpreter"
+ },
+ {
+  "id": "mupen64plus-rsp-z64",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "mupen64plus-rsp-z64",
+  "what": "low-level rsp emulation for mupen64plus",
+  "reason": "emulator or game interpreter"
+ },
+ {
+  "id": "mupen64plus-ui-console",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "mupen64plus-ui-console",
+  "what": "console frontend for mupen64plus",
+  "reason": "emulator or game interpreter"
+ },
+ {
+  "id": "mupen64plus-video-all",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "mupen64plus-video-all",
+  "what": "plugin-based Nintendo 64 emulator, video plugins",
+  "reason": "emulator or game interpreter"
+ },
+ {
+  "id": "mupen64plus-video-arachnoid",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "mupen64plus-video-arachnoid",
+  "what": "Arachnoid high-level graphics emulation for mupen64plus",
+  "reason": "emulator or game interpreter"
+ },
+ {
+  "id": "mupen64plus-video-glide64",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "mupen64plus-video-glide64",
+  "what": "Glide64 high-level graphics emulation for mupen64plus",
+  "reason": "emulator or game interpreter"
+ },
+ {
+  "id": "mupen64plus-video-glide64mk2",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "mupen64plus-video-glide64mk2",
+  "what": "Glide64Mk2 high-level graphics emulation for mupen64plus",
+  "reason": "emulator or game interpreter"
+ },
+ {
+  "id": "mupen64plus-video-rice",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "mupen64plus-video-rice",
+  "what": "Rice's high-level graphics emulation for mupen64plus",
+  "reason": "emulator or game interpreter"
+ },
+ {
+  "id": "mupen64plus-video-z64",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "mupen64plus-video-z64",
+  "what": "low-level rdp emulation for mupen64plus",
+  "reason": "emulator or game interpreter"
+ },
+ {
+  "id": "mvdsv",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "mvdsv",
+  "what": "QuakeWorld-compatible dedicated server",
+  "reason": "not a launchable game"
+ },
+ {
+  "id": "naev",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "naev",
+  "what": "2D action/rpg space game",
+  "reason": "mature or dark themes"
+ },
+ {
+  "id": "nbsdgames",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "nbsdgames",
+  "what": "text based mini games for your terminal",
+  "reason": "text-mode/terminal only"
+ },
+ {
+  "id": "nestopia",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "nestopia",
+  "what": "Nintendo Entertainment System/Famicom emulator",
+  "reason": "emulator or game interpreter"
+ },
+ {
+  "id": "nethack-console",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "nethack-console",
+  "what": "dungeon crawl game - text-based interface",
+  "reason": "text-mode/terminal only"
+ },
+ {
+  "id": "nethack-qt",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "nethack-qt",
+  "what": "dungeon crawl game - Qt interface",
+  "reason": "dated, kids won't enjoy"
+ },
+ {
+  "id": "nethack-x11",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "nethack-x11",
+  "what": "dungeon crawl game - X11 interface",
+  "reason": "dated, kids won't enjoy"
+ },
+ {
+  "id": "netmaze",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "netmaze",
+  "what": "3-D Multiplayer Combat Game",
+  "reason": "violent or war themed"
+ },
+ {
+  "id": "netpanzer",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "netpanzer",
+  "what": "online multiplayer tactical warfare game",
+  "reason": "violent or war themed"
+ },
+ {
+  "id": "netris",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "netris",
+  "what": "free, networked version of T*tris",
+  "reason": "text-mode/terminal only"
+ },
+ {
+  "id": "nettoe",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "nettoe",
+  "what": "networked version of Tic Tac Toe (3x3 Grid) for the console",
+  "reason": "text-mode/terminal only"
+ },
+ {
+  "id": "neverball",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "neverball",
+  "what": "3D floor-tilting game",
+  "reason": "installed"
+ },
+ {
+  "id": "neverputt",
+  "keep": true,
+  "category": "racing",
+  "who": "B",
+  "name": "Neverputt",
+  "what": "Play 3D mini golf on fun courses.",
+  "reason": ""
+ },
+ {
+  "id": "nexuiz",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "nexuiz",
+  "what": "Fast-paced 3D first-person shooter",
+  "reason": "violent or war themed"
+ },
+ {
+  "id": "nikwi",
+  "keep": true,
+  "category": "adventure",
+  "who": "Y",
+  "name": "Nikwi",
+  "what": "Hop around collecting candies in a cute platformer.",
+  "reason": ""
+ },
+ {
+  "id": "ninix-aya",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "ninix-aya",
+  "what": "Interactive fake-AI Ukagaka-compatible desktop mascot program",
+  "reason": "not a launchable game"
+ },
+ {
+  "id": "ninvaders",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "ninvaders",
+  "what": "A space invaders-like game using ncurses",
+  "reason": "text-mode/terminal only"
+ },
+ {
+  "id": "njam",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "njam",
+  "what": "pacman-like game with multiplayer support",
+  "reason": "duplicate of better pick"
+ },
+ {
+  "id": "noiz2sa",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "noiz2sa",
+  "what": "abstract arcade shooter",
+  "reason": "on Flathub"
+ },
+ {
+  "id": "nsnake",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "nsnake",
+  "what": "classic snake game on the terminal",
+  "reason": "text-mode/terminal only"
+ },
+ {
+  "id": "nudoku",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "nudoku",
+  "what": "ncurses based sudoku games",
+  "reason": "text-mode/terminal only"
+ },
+ {
+  "id": "numptyphysics",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "numptyphysics",
+  "what": "crayon based physics puzzle game",
+  "reason": "installed"
+ },
+ {
+  "id": "ogamesim",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "ogamesim",
+  "what": "Console Ogame Simulator",
+  "reason": "not a launchable game"
+ },
+ {
+  "id": "ogamesim-www",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "ogamesim-www",
+  "what": "WWW GUI for ogamesim",
+  "reason": "not a launchable game"
+ },
+ {
+  "id": "omega-rpg",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "omega-rpg",
+  "what": "text-based roguelike game",
+  "reason": "text-mode/terminal only"
+ },
+ {
+  "id": "oneisenough",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "oneisenough",
+  "what": "2D platform game about the epic struggle of balls",
+  "reason": "dated, kids won't enjoy"
+ },
+ {
+  "id": "oneko",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "oneko",
+  "what": "cat chases the cursor (now a mouse) around the screen",
+  "reason": "not a launchable game"
+ },
+ {
+  "id": "onscripter",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "onscripter",
+  "what": "Visual novel games engine compatible to NScripter",
+  "reason": "emulator or game interpreter"
+ },
+ {
+  "id": "open-adventure",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "open-adventure",
+  "what": "colossal cave adventure, the 1995 430-point version",
+  "reason": "text-mode/terminal only"
+ },
+ {
+  "id": "open-invaders",
+  "keep": true,
+  "category": "arcade",
+  "who": "B",
+  "name": "Open Invaders",
+  "what": "Shoot down waves of cartoon space invaders.",
+  "reason": ""
+ },
+ {
+  "id": "openarena",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "openarena",
+  "what": "fast-paced 3D first-person shooter",
+  "reason": "violent or war themed"
+ },
+ {
+  "id": "openarena-081-misc",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "openarena-081-misc",
+  "what": "OpenArena game data - miscellaneous files from 0.8.1",
+  "reason": "not a launchable game"
+ },
+ {
+  "id": "openarena-081-players",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "openarena-081-players",
+  "what": "OpenArena game data - player graphics from 0.8.1",
+  "reason": "not a launchable game"
+ },
+ {
+  "id": "openarena-081-players-mature",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "openarena-081-players-mature",
+  "what": "OpenArena game data - \"mature\" player graphics from 0.8.1",
+  "reason": "not a launchable game"
+ },
+ {
+  "id": "openarena-oacmp1",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "openarena-oacmp1",
+  "what": "OpenArena Community Map Pack 1",
+  "reason": "not a launchable game"
+ },
+ {
+  "id": "opencity",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "opencity",
+  "what": "3D city simulator game",
+  "reason": "duplicate of better pick"
+ },
+ {
+  "id": "openclonk",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "openclonk",
+  "what": "multiplayer game of strategy, action and skill",
+  "reason": "installed"
+ },
+ {
+  "id": "openmrac",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "openmrac",
+  "what": "split-screen multiplayer 3D racing game",
+  "reason": "duplicate of better pick"
+ },
+ {
+  "id": "openpref",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "openpref",
+  "what": "card game against two virtual players",
+  "reason": "gambling or card betting"
+ },
+ {
+  "id": "openssn",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "openssn",
+  "what": "modern submarine tactical simulator",
+  "reason": "violent or war themed"
+ },
+ {
+  "id": "openttd",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "openttd",
+  "what": "reimplementation of Transport Tycoon Deluxe with enhancements",
+  "reason": "installed"
+ },
+ {
+  "id": "openttd-opengfx",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "openttd-opengfx",
+  "what": "free graphics set for use with the OpenTTD game",
+  "reason": "installed"
+ },
+ {
+  "id": "openttd-openmsx",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "openttd-openmsx",
+  "what": "free music set for use with the OpenTTD game",
+  "reason": "installed"
+ },
+ {
+  "id": "openyahtzee",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "openyahtzee",
+  "what": "classic dice game of Yahtzee",
+  "reason": "duplicate of better pick"
+ },
+ {
+  "id": "orbital-eunuchs-sniper",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "orbital-eunuchs-sniper",
+  "what": "anti-terrorist, pro-Eunuchs, satellite sniping game",
+  "reason": "violent or war themed"
+ },
+ {
+  "id": "osmose-emulator",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "osmose-emulator",
+  "what": "Sega Master System and Game Gear console emulator",
+  "reason": "emulator or game interpreter"
+ },
+ {
+  "id": "overgod",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "overgod",
+  "what": "bi-directional scrolling arcade game",
+  "reason": "dated, kids won't enjoy"
+ },
+ {
+  "id": "pachi",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "pachi",
+  "what": "Platform game featuring Pachi el marciano",
+  "reason": "dated, kids won't enjoy"
+ },
+ {
+  "id": "pacman",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "pacman",
+  "what": "Chase Monsters in a Labyrinth",
+  "reason": "duplicate of better pick"
+ },
+ {
+  "id": "pacman4console",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "pacman4console",
+  "what": "ncurses-based pacman game",
+  "reason": "text-mode/terminal only"
+ },
+ {
+  "id": "pacvim",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "pacvim",
+  "what": "pacman game concept with vim command",
+  "reason": "text-mode/terminal only"
+ },
+ {
+  "id": "palapeli",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "palapeli",
+  "what": "jigsaw puzzle game",
+  "reason": "installed"
+ },
+ {
+  "id": "pangzero",
+  "keep": true,
+  "category": "arcade",
+  "who": "B",
+  "name": "Pang Zero",
+  "what": "Pop bouncing balloons with a harpoon.",
+  "reason": ""
+ },
+ {
+  "id": "parolottero",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "parolottero",
+  "what": "Compose words using a 4x4 grid of letters",
+  "reason": "duplicate of better pick"
+ },
+ {
+  "id": "parsec47",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "parsec47",
+  "what": "retromodern hispeed shmup",
+  "reason": "dated, kids won't enjoy"
+ },
+ {
+  "id": "passage",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "passage",
+  "what": "game about the passage through life",
+  "reason": "mature or dark themes"
+ },
+ {
+  "id": "pathogen",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "pathogen",
+  "what": "Puzzle game about matching 3D model structures",
+  "reason": "dated, kids won't enjoy"
+ },
+ {
+  "id": "pathological",
+  "keep": true,
+  "category": "logic",
+  "who": "B",
+  "name": "Pathological",
+  "what": "Route marbles along paths to fill the wheels.",
+  "reason": ""
+ },
+ {
+  "id": "pax-britannica",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "pax-britannica",
+  "what": "one-button multi-player real-time strategy game",
+  "reason": "dated, kids won't enjoy"
+ },
+ {
+  "id": "pcsxr",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "pcsxr",
+  "what": "Sony PlayStation emulator",
+  "reason": "emulator or game interpreter"
+ },
+ {
+  "id": "peg-e",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "peg-e",
+  "what": "peg elimination solitaire game",
+  "reason": "on Flathub"
+ },
+ {
+  "id": "peg-solitaire",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "peg-solitaire",
+  "what": "Board game for one player with pegs",
+  "reason": "duplicate of better pick"
+ },
+ {
+  "id": "pegsolitaire",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "pegsolitaire",
+  "what": "education game similar to Hi-Q",
+  "reason": "duplicate of better pick"
+ },
+ {
+  "id": "pekka-kana-2",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "pekka-kana-2",
+  "what": "2D Oldschool platform game where you control a rooster",
+  "reason": "on Flathub"
+ },
+ {
+  "id": "penguin-command",
+  "keep": true,
+  "category": "arcade",
+  "who": "B",
+  "name": "Penguin Command",
+  "what": "Protect penguin cities from falling missiles.",
+  "reason": ""
+ },
+ {
+  "id": "pente",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "pente",
+  "what": "five in a row game for X and the console",
+  "reason": "dated, kids won't enjoy"
+ },
+ {
+  "id": "pentobi",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "pentobi",
+  "what": "clone of the strategy board game Blokus",
+  "reason": "installed"
+ },
+ {
+  "id": "performous",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "performous",
+  "what": "karaoke game that allows user supplied songs",
+  "reason": "duplicate of better pick"
+ },
+ {
+  "id": "pescetti",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "pescetti",
+  "what": "Bridge Pseudo-duplimate generator",
+  "reason": "teacher/adult tool"
+ },
+ {
+  "id": "petris",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "petris",
+  "what": "Peter's Tetris - a Tetris(TM) clone",
+  "reason": "duplicate of better pick"
+ },
+ {
+  "id": "phalanx",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "phalanx",
+  "what": "Chess playing program",
+  "reason": "not a launchable game"
+ },
+ {
+  "id": "phlipple",
+  "keep": true,
+  "category": "shapes",
+  "who": "B",
+  "name": "Phlipple",
+  "what": "Fold a 3D shape down to a single square.",
+  "reason": ""
+ },
+ {
+  "id": "pianobooster",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "pianobooster",
+  "what": "Learn the piano just by playing a game",
+  "reason": "installed"
+ },
+ {
+  "id": "picmi",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "picmi",
+  "what": "Number logic game",
+  "reason": "installed"
+ },
+ {
+  "id": "pinball",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "pinball",
+  "what": "Emilia Pinball Emulator",
+  "reason": "duplicate of better pick"
+ },
+ {
+  "id": "pinball-table-gnu",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "pinball-table-gnu",
+  "what": "GNU Pinball table for emilia pinball",
+  "reason": "not a launchable game"
+ },
+ {
+  "id": "pinball-table-hurd",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "pinball-table-hurd",
+  "what": "HURD Pinball table for emilia pinball",
+  "reason": "not a launchable game"
+ },
+ {
+  "id": "pingus",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "pingus",
+  "what": "Free Lemmings(TM) clone",
+  "reason": "installed"
+ },
+ {
+  "id": "pink-pony",
+  "keep": true,
+  "category": "racing",
+  "who": "Y",
+  "name": "Pink Pony",
+  "what": "Race ponies that leave trails; don't bump them.",
+  "reason": ""
+ },
+ {
+  "id": "pioneers",
+  "keep": true,
+  "category": "board",
+  "who": "O",
+  "name": "Pioneers (Settlers)",
+  "what": "Trade and build settlements like Settlers of Catan.",
+  "reason": ""
+ },
+ {
+  "id": "pioneers-console",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "pioneers-console",
+  "what": "Settlers of Catan board game - console parts",
+  "reason": "not a launchable game"
+ },
+ {
+  "id": "pioneers-metaserver",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "pioneers-metaserver",
+  "what": "Settlers of Catan board game - metaserver",
+  "reason": "not a launchable game"
+ },
+ {
+  "id": "pipenightdreams",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "pipenightdreams",
+  "what": "connect pipes to get the water flowing from inlet to outlet",
+  "reason": "duplicate of better pick"
+ },
+ {
+  "id": "pipes-sh",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "pipes-sh",
+  "what": "Animated pipes terminal screensaver",
+  "reason": "text-mode/terminal only"
+ },
+ {
+  "id": "pipewalker",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "pipewalker",
+  "what": "combination puzzle game",
+  "reason": "installed"
+ },
+ {
+  "id": "piu-piu",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "piu-piu",
+  "what": "Horizontal scroller game in bash for cli.",
+  "reason": "text-mode/terminal only"
+ },
+ {
+  "id": "planarity",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "planarity",
+  "what": "Program for planarity-related graph algorithms",
+  "reason": "not a launchable game"
+ },
+ {
+  "id": "planetblupi",
+  "keep": true,
+  "category": "adventure",
+  "who": "B",
+  "name": "Planet Blupi",
+  "what": "Build, farm and solve puzzles with little Blupi.",
+  "reason": ""
+ },
+ {
+  "id": "plee-the-bear",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "plee-the-bear",
+  "what": "2D platform game",
+  "reason": "dated, kids won't enjoy"
+ },
+ {
+  "id": "pmars",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "pmars",
+  "what": "Portable MARS, Core War simulator",
+  "reason": "not a launchable game"
+ },
+ {
+  "id": "pokerth",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "pokerth",
+  "what": "Texas hold'em game",
+  "reason": "gambling or card betting"
+ },
+ {
+  "id": "polygen",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "polygen",
+  "what": "generator of random sentences from grammar definitions",
+  "reason": "not a launchable game"
+ },
+ {
+  "id": "polyglot",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "polyglot",
+  "what": "chess engine protocol adaptor, connects UCI engines to xboard",
+  "reason": "not a launchable game"
+ },
+ {
+  "id": "pong2",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "pong2",
+  "what": "Remake of old arcade classic in OpenGL",
+  "reason": "dated, kids won't enjoy"
+ },
+ {
+  "id": "powermanga",
+  "keep": true,
+  "category": "arcade",
+  "who": "O",
+  "name": "Powermanga",
+  "what": "Fly a spaceship and blast colourful alien waves.",
+  "reason": ""
+ },
+ {
+  "id": "prboom-plus",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "prboom-plus",
+  "what": "transitional dummy package (prboom-plus -> dsda-doom)",
+  "reason": "not a launchable game"
+ },
+ {
+  "id": "primrose",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "primrose",
+  "what": "compelling tile-placement puzzle game",
+  "reason": "dated, kids won't enjoy"
+ },
+ {
+  "id": "progvis",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "progvis",
+  "what": "Program visualization tool for C/C++ (and others)",
+  "reason": "teacher/adult tool"
+ },
+ {
+  "id": "progvis-examples",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "progvis-examples",
+  "what": "Set of example programs for progvis",
+  "reason": "teacher/adult tool"
+ },
+ {
+  "id": "projectl",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "projectl",
+  "what": "sword action shooting",
+  "reason": "dated, kids won't enjoy"
+ },
+ {
+  "id": "purity",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "purity",
+  "what": "automated purity testing software",
+  "reason": "mature or dark themes"
+ },
+ {
+  "id": "purity-off",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "purity-off",
+  "what": "Sex related purity tests",
+  "reason": "mature or dark themes"
+ },
+ {
+  "id": "pushover",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "pushover",
+  "what": "transitional package",
+  "reason": "not a launchable game"
+ },
+ {
+  "id": "puzzle-jigsaw",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "puzzle-jigsaw",
+  "what": "tile puzzle game",
+  "reason": "duplicate of better pick"
+ },
+ {
+  "id": "pybik",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "pybik",
+  "what": "Rubik's cube game",
+  "reason": "duplicate of better pick"
+ },
+ {
+  "id": "pybik-bin",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "pybik-bin",
+  "what": "Rubik's cube game - architecture dependent files",
+  "reason": "not a launchable game"
+ },
+ {
+  "id": "pycode-browser",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "pycode-browser",
+  "what": "environment to teach with Python code snippets",
+  "reason": "teacher/adult tool"
+ },
+ {
+  "id": "pyracerz",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "pyracerz",
+  "what": "multiplayer top view 2D racing game",
+  "reason": "dated, kids won't enjoy"
+ },
+ {
+  "id": "pysiogame",
+  "keep": true,
+  "category": "little",
+  "who": "Y",
+  "name": "Pysiogame",
+  "what": "Lots of first maths, letters and colour activities.",
+  "reason": ""
+ },
+ {
+  "id": "pysolfc",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "pysolfc",
+  "what": "collection of more than 1000 solitaire card games",
+  "reason": "on Flathub"
+ },
+ {
+  "id": "pysolfc-cardsets",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "pysolfc-cardsets",
+  "what": "additional card graphics for PysolFC",
+  "reason": "not a launchable game"
+ },
+ {
+  "id": "python3-minecraftpi",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "python3-minecraftpi",
+  "what": "Raspberry PI Minecraft API Python client library",
+  "reason": "not a launchable game"
+ },
+ {
+  "id": "qabcs",
+  "keep": true,
+  "category": "reading",
+  "who": "Y",
+  "name": "qABCs",
+  "what": "Learn the alphabet with pictures and sounds.",
+  "reason": ""
+ },
+ {
+  "id": "qgo",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "qgo",
+  "what": "Go client and full featured SGF editor",
+  "reason": "duplicate of better pick"
+ },
+ {
+  "id": "qonk",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "qonk",
+  "what": "Small build-and-conquer strategy game with very simple rules",
+  "reason": "duplicate of better pick"
+ },
+ {
+  "id": "qstat",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "qstat",
+  "what": "Command-line tool for querying quake (and other) servers",
+  "reason": "not a launchable game"
+ },
+ {
+  "id": "qtads",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "qtads",
+  "what": "Qt HTML interpreter for TADS",
+  "reason": "emulator or game interpreter"
+ },
+ {
+  "id": "quadrapassel",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "quadrapassel",
+  "what": "popular Russian game, similar to Tetris",
+  "reason": "installed"
+ },
+ {
+  "id": "quakespasm",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "quakespasm",
+  "what": "engine for iD software's Quake",
+  "reason": "violent or war themed"
+ },
+ {
+  "id": "qxw",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "qxw",
+  "what": "advanced crossword construction tool",
+  "reason": "teacher/adult tool"
+ },
+ {
+  "id": "rafkill",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "rafkill",
+  "what": "vertical shoot'em-up similar to Raptor: Call of the Shadows",
+  "reason": "dated, kids won't enjoy"
+ },
+ {
+  "id": "raincat",
+  "keep": true,
+  "category": "adventure",
+  "who": "B",
+  "name": "Raincat",
+  "what": "Help a fuzzy cat find its way through the rain.",
+  "reason": ""
+ },
+ {
+  "id": "randtype",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "randtype",
+  "what": "semi-random text typer",
+  "reason": "text-mode/terminal only"
+ },
+ {
+  "id": "rbdoom3bfg",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "rbdoom3bfg",
+  "what": "Doom3 BFG edition game engine",
+  "reason": "violent or war themed"
+ },
+ {
+  "id": "redeclipse",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "redeclipse",
+  "what": "free, casual arena shooter",
+  "reason": "violent or war themed"
+ },
+ {
+  "id": "renpy",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "renpy",
+  "what": "framework for developing visual-novel type games",
+  "reason": "not a launchable game"
+ },
+ {
+  "id": "renpy-demo",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "renpy-demo",
+  "what": "framework for developing visual-novel type games - demo",
+  "reason": "not a launchable game"
+ },
+ {
+  "id": "renpy-thequestion",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "renpy-thequestion",
+  "what": "simple and complete Ren'Py game",
+  "reason": "not a launchable game"
+ },
+ {
+  "id": "ri-li",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "ri-li",
+  "what": "toy train simulation game",
+  "reason": "installed"
+ },
+ {
+  "id": "ricochet",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "ricochet",
+  "what": "multi-user networked version of the Ricochet Robots game",
+  "reason": "online multiplayer/public chat"
+ },
+ {
+  "id": "rlvm",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "rlvm",
+  "what": "RealLive virtual machine clone",
+  "reason": "emulator or game interpreter"
+ },
+ {
+  "id": "robocode",
+  "keep": true,
+  "category": "coding",
+  "who": "O",
+  "name": "Robocode",
+  "what": "Program robot tanks in Java and watch them compete.",
+  "reason": ""
+ },
+ {
+  "id": "robotfindskitten",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "robotfindskitten",
+  "what": "Zen Simulation of robot finding kitten",
+  "reason": "text-mode/terminal only"
+ },
+ {
+  "id": "rockdodger",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "rockdodger",
+  "what": "Fly through an asteroid field avoiding rocks and greeblies",
+  "reason": "dated, kids won't enjoy"
+ },
+ {
+  "id": "rolldice",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "rolldice",
+  "what": "virtual dice roller",
+  "reason": "text-mode/terminal only"
+ },
+ {
+  "id": "rrootage",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "rrootage",
+  "what": "arcade-style space shooting game",
+  "reason": "on Flathub"
+ },
+ {
+  "id": "salliere",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "salliere",
+  "what": "Bridge duplicate scorer",
+  "reason": "teacher/adult tool"
+ },
+ {
+  "id": "scid",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "scid",
+  "what": "chess database with play and training functionality",
+  "reason": "on Flathub"
+ },
+ {
+  "id": "scorched3d",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "scorched3d",
+  "what": "3D artillery game similar to Scorched Earth",
+  "reason": "violent or war themed"
+ },
+ {
+  "id": "scottfree",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "scottfree",
+  "what": "Interpreter for Adventure International games",
+  "reason": "emulator or game interpreter"
+ },
+ {
+  "id": "scratch",
+  "keep": true,
+  "category": "coding",
+  "who": "O",
+  "name": "Scratch",
+  "what": "Make stories and games by snapping code blocks.",
+  "reason": ""
+ },
+ {
+  "id": "scummvm",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "scummvm",
+  "what": "engine for several graphical adventure games",
+  "reason": "emulator or game interpreter"
+ },
+ {
+  "id": "sdl-ball",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "sdl-ball",
+  "what": "brick-breaking game like DX-Ball/Arkanoid",
+  "reason": "on Flathub"
+ },
+ {
+  "id": "sdlfrotz",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "sdlfrotz",
+  "what": "interpreter of Z-code story-files (SDL version)",
+  "reason": "emulator or game interpreter"
+ },
+ {
+  "id": "seahorse-adventures",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "seahorse-adventures",
+  "what": "help Barbie the seahorse float on bubbles to the moon",
+  "reason": "on Flathub"
+ },
+ {
+  "id": "searchandrescue",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "searchandrescue",
+  "what": "fly aircraft to search (for) and rescue people in distress",
+  "reason": "on Flathub"
+ },
+ {
+  "id": "sgt-puzzles",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "sgt-puzzles",
+  "what": "Simon Tatham's Portable Puzzle Collection - 1-player puzzle games",
+  "reason": "installed"
+ },
+ {
+  "id": "shogivar",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "shogivar",
+  "what": "UI to play many shogi variants, with builtin computer player",
+  "reason": "too complex for kids"
+ },
+ {
+  "id": "simutrans",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "simutrans",
+  "what": "transportation simulator",
+  "reason": "installed"
+ },
+ {
+  "id": "simutrans-makeobj",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "simutrans-makeobj",
+  "what": "data file compiler for Simutrans",
+  "reason": "not a launchable game"
+ },
+ {
+  "id": "singularity",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "singularity",
+  "what": "game where one becomes the singularity",
+  "reason": "mature or dark themes"
+ },
+ {
+  "id": "sjaakii",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "sjaakii",
+  "what": "Sjaak II - computer player for many Chess variants, including Shogi an",
+  "reason": "not a launchable game"
+ },
+ {
+  "id": "sjeng",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "sjeng",
+  "what": "chess program that plays many variants",
+  "reason": "not a launchable game"
+ },
+ {
+  "id": "sl",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "sl",
+  "what": "Correct you if you type `sl' by mistake",
+  "reason": "text-mode/terminal only"
+ },
+ {
+  "id": "slashem",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "slashem",
+  "what": "variant of Nethack",
+  "reason": "text-mode/terminal only"
+ },
+ {
+  "id": "slashem-sdl",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "slashem-sdl",
+  "what": "variant of Nethack (SDL window port)",
+  "reason": "dated, kids won't enjoy"
+ },
+ {
+  "id": "slashem-x11",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "slashem-x11",
+  "what": "variant of Nethack (X11 window port)",
+  "reason": "dated, kids won't enjoy"
+ },
+ {
+  "id": "slimevolley",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "slimevolley",
+  "what": "unrealistic 2D volleyball simulation",
+  "reason": "duplicate of better pick"
+ },
+ {
+  "id": "sludge-engine",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "sludge-engine",
+  "what": "Runtime engine for playing SLUDGE adventure games",
+  "reason": "emulator or game interpreter"
+ },
+ {
+  "id": "sm",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "sm",
+  "what": "Displays a short text fullscreen",
+  "reason": "not a launchable game"
+ },
+ {
+  "id": "snake4",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "snake4",
+  "what": "Snake game",
+  "reason": "duplicate of better pick"
+ },
+ {
+  "id": "solarwolf",
+  "keep": true,
+  "category": "arcade",
+  "who": "B",
+  "name": "SolarWolf",
+  "what": "Fly around collecting boxes while dodging fire.",
+  "reason": ""
+ },
+ {
+  "id": "sopwith",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "sopwith",
+  "what": "port of the 1980's side-scrolling WWI dogfighting game",
+  "reason": "violent or war themed"
+ },
+ {
+  "id": "spacearyarya",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "spacearyarya",
+  "what": "third person shooter in pseudo-3D",
+  "reason": "dated, kids won't enjoy"
+ },
+ {
+  "id": "spout",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "spout",
+  "what": "Tiny abstract black and white 2D cave-shooter",
+  "reason": "dated, kids won't enjoy"
+ },
+ {
+  "id": "spring",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "spring",
+  "what": "modern full-3D RTS game engine",
+  "reason": "not a launchable game"
+ },
+ {
+  "id": "spring-javaai",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "spring-javaai",
+  "what": "modern full-3D RTS game engine (Java AIs)",
+  "reason": "not a launchable game"
+ },
+ {
+  "id": "spring-mods-kernelpanic",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "spring-mods-kernelpanic",
+  "what": "The Kernel Panic game for the Spring engine, a fast-paced RTS with no ",
+  "reason": "not a launchable game"
+ },
+ {
+  "id": "springlobby",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "springlobby",
+  "what": "single/multiplayer lobby for the Spring RTS engine",
+  "reason": "not a launchable game"
+ },
+ {
+  "id": "starfighter",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "starfighter",
+  "what": "2D scrolling shooter game",
+  "reason": "violent or war themed"
+ },
+ {
+  "id": "starvoyager",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "starvoyager",
+  "what": "2D space arcade game, themed around 'Star Trek' - binary",
+  "reason": "dated, kids won't enjoy"
+ },
+ {
+  "id": "stax",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "stax",
+  "what": "collection of puzzle games similar to Tetris Attack",
+  "reason": "duplicate of better pick"
+ },
+ {
+  "id": "stockfish",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "stockfish",
+  "what": "strong chess engine, to play chess against",
+  "reason": "not a launchable game"
+ },
+ {
+  "id": "stormbaancoureur",
+  "keep": true,
+  "category": "racing",
+  "who": "O",
+  "name": "Stormbaan Coureur",
+  "what": "Drive a car through a wild physics obstacle course.",
+  "reason": ""
+ },
+ {
+  "id": "sudoku",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "sudoku",
+  "what": "console based sudoku",
+  "reason": "text-mode/terminal only"
+ },
+ {
+  "id": "sudoku-solver",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "sudoku-solver",
+  "what": "sudoku puzzles solver",
+  "reason": "not a launchable game"
+ },
+ {
+  "id": "supertransball2",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "supertransball2",
+  "what": "Thrust type of game",
+  "reason": "dated, kids won't enjoy"
+ },
+ {
+  "id": "supertux",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "supertux",
+  "what": "Classic 2D jump 'n run sidescroller with Tux",
+  "reason": "installed"
+ },
+ {
+  "id": "supertuxkart",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "supertuxkart",
+  "what": "3D arcade racer with a variety of characters, tracks, and modes to pla",
+  "reason": "installed"
+ },
+ {
+  "id": "swell-foop",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "swell-foop",
+  "what": "Colored ball puzzle game",
+  "reason": "installed"
+ },
+ {
+  "id": "tagua",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "tagua",
+  "what": "Board-game frontend for playing chess variants and other games",
+  "reason": "too complex for kids"
+ },
+ {
+  "id": "tali",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "tali",
+  "what": "sort of poker with dice and less money",
+  "reason": "installed"
+ },
+ {
+  "id": "tanglet",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "tanglet",
+  "what": "single player word finding game based on Boggle",
+  "reason": "on Flathub"
+ },
+ {
+  "id": "tatan",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "tatan",
+  "what": "pointing STG shooter game",
+  "reason": "dated, kids won't enjoy"
+ },
+ {
+  "id": "tdfsb",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "tdfsb",
+  "what": "3D filesystem browser",
+  "reason": "not a launchable game"
+ },
+ {
+  "id": "tecnoballz",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "tecnoballz",
+  "what": "breaking block game ported from the Amiga platform",
+  "reason": "duplicate of better pick"
+ },
+ {
+  "id": "teeworlds",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "teeworlds",
+  "what": "online multi-player platform 2D shooter",
+  "reason": "online multiplayer/public chat"
+ },
+ {
+  "id": "tenace",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "tenace",
+  "what": "Bridge hand viewer and editor",
+  "reason": "teacher/adult tool"
+ },
+ {
+  "id": "tenmado",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "tenmado",
+  "what": "hard-core shoot 'em up game in blue-or-red world",
+  "reason": "dated, kids won't enjoy"
+ },
+ {
+  "id": "tennix",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "tennix",
+  "what": "2D tennis game",
+  "reason": "on Flathub"
+ },
+ {
+  "id": "termtris",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "termtris",
+  "what": "Tetris game for ANSI/VT220 terminals",
+  "reason": "text-mode/terminal only"
+ },
+ {
+  "id": "tetrinet-client",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "tetrinet-client",
+  "what": "textmode client for tetrinet, a multiplayer tetris-like game",
+  "reason": "text-mode/terminal only"
+ },
+ {
+  "id": "tetrinetx",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "tetrinetx",
+  "what": "game server for Tetrinet",
+  "reason": "not a launchable game"
+ },
+ {
+  "id": "tetzle",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "tetzle",
+  "what": "Jigsaw puzzle game",
+  "reason": "on Flathub"
+ },
+ {
+  "id": "tf",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "tf",
+  "what": "Tinyfugue MUD client for TinyMUDs, DikuMUDs, and LPMUDs",
+  "reason": "online multiplayer/public chat"
+ },
+ {
+  "id": "tf5",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "tf5",
+  "what": "text-based MU* and chatserver client",
+  "reason": "online multiplayer/public chat"
+ },
+ {
+  "id": "tfortune",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "tfortune",
+  "what": "Fortune Cookies with Tags",
+  "reason": "not a launchable game"
+ },
+ {
+  "id": "tfortunes",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "tfortunes",
+  "what": "Data files for tfortune",
+  "reason": "not a launchable game"
+ },
+ {
+  "id": "tint",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "tint",
+  "what": "Tetris clone for text based terminal",
+  "reason": "text-mode/terminal only"
+ },
+ {
+  "id": "tintin++",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "tintin++",
+  "what": "classic text-based MUD client",
+  "reason": "online multiplayer/public chat"
+ },
+ {
+  "id": "tinymux",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "tinymux",
+  "what": "text-based multi-user virtual world server",
+  "reason": "not a launchable game"
+ },
+ {
+  "id": "tipp10",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "tipp10",
+  "what": "free open source touch typing software",
+  "reason": "on Flathub"
+ },
+ {
+  "id": "titanion",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "titanion",
+  "what": "strike down super high-velocity swooping insects",
+  "reason": "dated, kids won't enjoy"
+ },
+ {
+  "id": "toga2",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "toga2",
+  "what": "computer chess engine, calculates chess moves",
+  "reason": "not a launchable game"
+ },
+ {
+  "id": "tomatoes",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "tomatoes",
+  "what": "I Have No Tomatoes - tomato smashing game",
+  "reason": "on Flathub"
+ },
+ {
+  "id": "toppler",
+  "keep": true,
+  "category": "adventure",
+  "who": "B",
+  "name": "Toppler",
+  "what": "Climb a spinning tower all the way to the top.",
+  "reason": ""
+ },
+ {
+  "id": "torcs",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "torcs",
+  "what": "3D racing cars simulator game using OpenGL",
+  "reason": "on Flathub"
+ },
+ {
+  "id": "torus-trooper",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "torus-trooper",
+  "what": "speeding ship sailing through barrage",
+  "reason": "dated, kids won't enjoy"
+ },
+ {
+  "id": "tourney-manager",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "tourney-manager",
+  "what": "perl interface to run chess engine tournaments",
+  "reason": "not a launchable game"
+ },
+ {
+  "id": "trackballs",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "trackballs",
+  "what": "OpenGL-based game of steering a marble through a labyrinth",
+  "reason": "on Flathub"
+ },
+ {
+  "id": "trader",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "trader",
+  "what": "simple game of interstellar trading",
+  "reason": "text-mode/terminal only"
+ },
+ {
+  "id": "transcend",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "transcend",
+  "what": "retro-style, abstract 2D shooter",
+  "reason": "dated, kids won't enjoy"
+ },
+ {
+  "id": "treil",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "treil",
+  "what": "tree structure into tiles",
+  "reason": "not a launchable game"
+ },
+ {
+  "id": "trigger-rally",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "trigger-rally",
+  "what": "3D rally car racing game",
+  "reason": "on Flathub"
+ },
+ {
+  "id": "triplane",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "triplane",
+  "what": "side-scrolling dogfighting game",
+  "reason": "violent or war themed"
+ },
+ {
+  "id": "triplea",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "triplea",
+  "what": "Turn based strategy game",
+  "reason": "violent or war themed"
+ },
+ {
+  "id": "trophy",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "trophy",
+  "what": "2D car racing action game",
+  "reason": "violent or war themed"
+ },
+ {
+  "id": "tty-solitaire",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "tty-solitaire",
+  "what": "ncurses-based klondike solitaire game",
+  "reason": "text-mode/terminal only"
+ },
+ {
+  "id": "tumiki-fighters",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "tumiki-fighters",
+  "what": "sticky 2D shooter",
+  "reason": "dated, kids won't enjoy"
+ },
+ {
+  "id": "tuxfootball",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "tuxfootball",
+  "what": "great 2D soccer (sometimes called football) game",
+  "reason": "on Flathub"
+ },
+ {
+  "id": "tuxmath",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "tuxmath",
+  "what": "math game for kids with Tux",
+  "reason": "installed"
+ },
+ {
+  "id": "tuxpuck",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "tuxpuck",
+  "what": "air hockey game for single players",
+  "reason": "installed"
+ },
+ {
+  "id": "tuxtype",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "tuxtype",
+  "what": "Educational Typing Tutor Game Starring Tux",
+  "reason": "installed"
+ },
+ {
+  "id": "tworld",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "tworld",
+  "what": "Chip's Challenge Game Engine Emulation",
+  "reason": "emulator or game interpreter"
+ },
+ {
+  "id": "typespeed",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "typespeed",
+  "what": "Zap words flying across the screen by typing them correctly",
+  "reason": "text-mode/terminal only"
+ },
+ {
+  "id": "uci2wb",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "uci2wb",
+  "what": "protocol adapter between XBoard/CECP and UCI/USI/UCCI engines",
+  "reason": "not a launchable game"
+ },
+ {
+  "id": "ufoai",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "ufoai",
+  "what": "UFO: Alien Invasion -- build your team and stop the aliens",
+  "reason": "violent or war themed"
+ },
+ {
+  "id": "ufoai-misc",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "ufoai-misc",
+  "what": "UFO: Alien Invasion -- miscellaneous files and documentation",
+  "reason": "not a launchable game"
+ },
+ {
+  "id": "ulcc",
+  "keep": true,
+  "category": "reading",
+  "who": "Y",
+  "name": "Picture Words (ULCC)",
+  "what": "Learn words by matching them to pictures.",
+  "reason": ""
+ },
+ {
+  "id": "umps3",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "umps3",
+  "what": "Virtual machine simulator based around the MIPS R2/3000 microprocessor",
+  "reason": "teacher/adult tool"
+ },
+ {
+  "id": "unknown-horizons",
+  "keep": true,
+  "category": "build",
+  "who": "O",
+  "name": "Unknown Horizons",
+  "what": "Settle islands and build a trading economy.",
+  "reason": ""
+ },
+ {
+  "id": "val-and-rick",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "val-and-rick",
+  "what": "shooter game",
+  "reason": "dated, kids won't enjoy"
+ },
+ {
+  "id": "vectoroids",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "vectoroids",
+  "what": "vector-based rock-shooting",
+  "reason": "duplicate of better pick"
+ },
+ {
+  "id": "viruskiller",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "viruskiller",
+  "what": "Game about viruses invading your computer",
+  "reason": "dated, kids won't enjoy"
+ },
+ {
+  "id": "visualboyadvance",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "visualboyadvance",
+  "what": "full featured Game Boy Advance emulator",
+  "reason": "emulator or game interpreter"
+ },
+ {
+  "id": "vitetris",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "vitetris",
+  "what": "Virtual terminal *tris clone",
+  "reason": "text-mode/terminal only"
+ },
+ {
+  "id": "vkroots-headers",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "vkroots-headers",
+  "what": "Development files for vkroots framework",
+  "reason": "not a launchable game"
+ },
+ {
+  "id": "vodovod",
+  "keep": true,
+  "category": "logic",
+  "who": "B",
+  "name": "Vodovod",
+  "what": "Lay pipes to lead the water to the tank.",
+  "reason": ""
+ },
+ {
+  "id": "vonsh",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "vonsh",
+  "what": "Snake-like game with line of people running around to get more food",
+  "reason": "duplicate of better pick"
+ },
+ {
+  "id": "vor",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "vor",
+  "what": "2D action game about dodging rocks in space",
+  "reason": "dated, kids won't enjoy"
+ },
+ {
+  "id": "warmux",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "warmux",
+  "what": "turn-based artillery game on 2D maps",
+  "reason": "violent or war themed"
+ },
+ {
+  "id": "warmux-servers",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "warmux-servers",
+  "what": "stand alone server and game index server for WarMUX",
+  "reason": "not a launchable game"
+ },
+ {
+  "id": "warzone2100",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "warzone2100",
+  "what": "3D real time strategy game",
+  "reason": "violent or war themed"
+ },
+ {
+  "id": "wesnoth",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "wesnoth",
+  "what": "fantasy turn-based strategy game - complete suite (metapackage)",
+  "reason": "installed"
+ },
+ {
+  "id": "wesnoth-1.16",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "wesnoth-1.16",
+  "what": "fantasy turn-based strategy game - complete suite (branch 1.16)",
+  "reason": "installed"
+ },
+ {
+  "id": "wesnoth-1.16-core",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "wesnoth-1.16-core",
+  "what": "fantasy turn-based strategy game (branch 1.16)",
+  "reason": "installed"
+ },
+ {
+  "id": "wesnoth-1.16-did",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "wesnoth-1.16-did",
+  "what": "\"Descent Into Darkness\" official campaign for Wesnoth (branch 1.16)",
+  "reason": "installed"
+ },
+ {
+  "id": "wesnoth-1.16-dm",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "wesnoth-1.16-dm",
+  "what": "\"Delfador's Memoirs\" official campaign for Wesnoth (branch 1.16)",
+  "reason": "installed"
+ },
+ {
+  "id": "wesnoth-1.16-dw",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "wesnoth-1.16-dw",
+  "what": "\"Dead Water\" official campaign for Wesnoth (branch 1.16)",
+  "reason": "installed"
+ },
+ {
+  "id": "wesnoth-1.16-ei",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "wesnoth-1.16-ei",
+  "what": "\"The Eastern Invasion\" official campaign for Wesnoth (branch 1.16)",
+  "reason": "installed"
+ },
+ {
+  "id": "wesnoth-1.16-httt",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "wesnoth-1.16-httt",
+  "what": "\"Heir to the Throne\" official campaign for Wesnoth (branch 1.16)",
+  "reason": "installed"
+ },
+ {
+  "id": "wesnoth-1.16-l",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "wesnoth-1.16-l",
+  "what": "\"Liberty\" official campaign for Wesnoth (branch 1.16)",
+  "reason": "installed"
+ },
+ {
+  "id": "wesnoth-1.16-low",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "wesnoth-1.16-low",
+  "what": "\"Legend of Wesmere\" official campaign for Wesnoth (branch 1.16)",
+  "reason": "installed"
+ },
+ {
+  "id": "wesnoth-1.16-nr",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "wesnoth-1.16-nr",
+  "what": "\"Northern Rebirth\" official campaign for Wesnoth (branch 1.16)",
+  "reason": "installed"
+ },
+ {
+  "id": "wesnoth-1.16-sof",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "wesnoth-1.16-sof",
+  "what": "\"The Sceptre of Fire\" official campaign for Wesnoth (branch 1.16)",
+  "reason": "installed"
+ },
+ {
+  "id": "wesnoth-1.16-sota",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "wesnoth-1.16-sota",
+  "what": "\"Secrets of the Ancients\" official campaign for Wesnoth (branch 1.16)",
+  "reason": "installed"
+ },
+ {
+  "id": "wesnoth-1.16-sotbe",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "wesnoth-1.16-sotbe",
+  "what": "\"Son of the Black-Eye\" official campaign for Wesnoth (branch 1.16)",
+  "reason": "installed"
+ },
+ {
+  "id": "wesnoth-1.16-thot",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "wesnoth-1.16-thot",
+  "what": "\"The Hammer of Thursagan\" official campaign for Wesnoth (branch 1.16)",
+  "reason": "installed"
+ },
+ {
+  "id": "wesnoth-1.16-trow",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "wesnoth-1.16-trow",
+  "what": "\"The Rise of Wesnoth\" official campaign for Wesnoth (branch 1.16)",
+  "reason": "installed"
+ },
+ {
+  "id": "wesnoth-1.16-tsg",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "wesnoth-1.16-tsg",
+  "what": "\"The South Guard\" official campaign for Wesnoth (branch 1.16)",
+  "reason": "installed"
+ },
+ {
+  "id": "wesnoth-1.16-ttb",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "wesnoth-1.16-ttb",
+  "what": "\"A Tale of Two Brothers\" official campaign for Wesnoth (branch 1.16)",
+  "reason": "installed"
+ },
+ {
+  "id": "wesnoth-1.16-utbs",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "wesnoth-1.16-utbs",
+  "what": "\"Under the Burning Suns\" official campaign for Wesnoth (branch 1.16)",
+  "reason": "installed"
+ },
+ {
+  "id": "wesnoth-core",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "wesnoth-core",
+  "what": "fantasy turn-based strategy game (metapackage)",
+  "reason": "installed"
+ },
+ {
+  "id": "whichwayisup",
+  "keep": true,
+  "category": "adventure",
+  "who": "B",
+  "name": "Which Way Is Up?",
+  "what": "Rotate the world to guide your hero to the exit.",
+  "reason": ""
+ },
+ {
+  "id": "widelands",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "widelands",
+  "what": "fantasy real-time strategy game",
+  "reason": "installed"
+ },
+ {
+  "id": "wing",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "wing",
+  "what": "Galaga-like arcade game",
+  "reason": "duplicate of better pick"
+ },
+ {
+  "id": "wizznic",
+  "keep": true,
+  "category": "logic",
+  "who": "B",
+  "name": "Wizznic!",
+  "what": "Slide matching blocks together to clear the board.",
+  "reason": ""
+ },
+ {
+  "id": "wmpuzzle",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "wmpuzzle",
+  "what": "WindowMaker dock app 4x4 puzzle",
+  "reason": "not a launchable game"
+ },
+ {
+  "id": "woof-doom",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "woof-doom",
+  "what": "continuation of the Boom/MBF bloodline of Doom source ports",
+  "reason": "violent or war themed"
+ },
+ {
+  "id": "wordplay",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "wordplay",
+  "what": "anagram generator",
+  "reason": "text-mode/terminal only"
+ },
+ {
+  "id": "wordwarvi",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "wordwarvi",
+  "what": "retro-styled side-scrolling shoot'em up arcade game",
+  "reason": "dated, kids won't enjoy"
+ },
+ {
+  "id": "xabacus",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "xabacus",
+  "what": "simulation of the ancient calculator (plain X version)",
+  "reason": "on Flathub"
+ },
+ {
+  "id": "xball",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "xball",
+  "what": "Simulate bouncing balls in a window",
+  "reason": "not a launchable game"
+ },
+ {
+  "id": "xbill",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "xbill",
+  "what": "Get rid of those Wingdows Viruses!",
+  "reason": "dated, kids won't enjoy"
+ },
+ {
+  "id": "xblast-tnt",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "xblast-tnt",
+  "what": "multiplayer blast-the-others game inspired by Dynablaster",
+  "reason": "duplicate of better pick"
+ },
+ {
+  "id": "xblast-tnt-images",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "xblast-tnt-images",
+  "what": "image files for xblast-tnt",
+  "reason": "not a launchable game"
+ },
+ {
+  "id": "xblast-tnt-models",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "xblast-tnt-models",
+  "what": "player models for xblast-tnt",
+  "reason": "not a launchable game"
+ },
+ {
+  "id": "xboard",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "xboard",
+  "what": "X Window System Chess Board",
+  "reason": "duplicate of better pick"
+ },
+ {
+  "id": "xbomb",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "xbomb",
+  "what": "'minesweeper' game with squares, hexagons or triangles",
+  "reason": "duplicate of better pick"
+ },
+ {
+  "id": "xbubble",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "xbubble",
+  "what": "A nice Puzzle Bubble clone",
+  "reason": "duplicate of better pick"
+ },
+ {
+  "id": "xchain",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "xchain",
+  "what": "strategy game for 2-4 players",
+  "reason": "dated, kids won't enjoy"
+ },
+ {
+  "id": "xcowsay",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "xcowsay",
+  "what": "Graphical configurable talking cow",
+  "reason": "not a launchable game"
+ },
+ {
+  "id": "xdemineur",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "xdemineur",
+  "what": "Yet another minesweeper for X",
+  "reason": "duplicate of better pick"
+ },
+ {
+  "id": "xdesktopwaves",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "xdesktopwaves",
+  "what": "Simulation of water waves on the X Window System",
+  "reason": "not a launchable game"
+ },
+ {
+  "id": "xevil",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "xevil",
+  "what": "A violent side-scrolling game for X",
+  "reason": "violent or war themed"
+ },
+ {
+  "id": "xfireworks",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "xfireworks",
+  "what": "Fireworks in your root window",
+  "reason": "not a launchable game"
+ },
+ {
+  "id": "xfishtank",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "xfishtank",
+  "what": "turns your X root into an aquarium",
+  "reason": "not a launchable game"
+ },
+ {
+  "id": "xflip",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "xflip",
+  "what": "programs to mirror-image or melt your display",
+  "reason": "not a launchable game"
+ },
+ {
+  "id": "xfrisk",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "xfrisk",
+  "what": "Server and X11 client for playing Risk with humans or AIs",
+  "reason": "duplicate of better pick"
+ },
+ {
+  "id": "xgalaga",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "xgalaga",
+  "what": "X version of the famous Galaga game",
+  "reason": "duplicate of better pick"
+ },
+ {
+  "id": "xgalaga++",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "xgalaga++",
+  "what": "classic single screen vertical shooter, inspired by xgalaga",
+  "reason": "duplicate of better pick"
+ },
+ {
+  "id": "xgammon",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "xgammon",
+  "what": "Implementation of backgammon under X",
+  "reason": "duplicate of better pick"
+ },
+ {
+  "id": "xinv3d",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "xinv3d",
+  "what": "3D space invaders for X",
+  "reason": "duplicate of better pick"
+ },
+ {
+  "id": "xjokes",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "xjokes",
+  "what": "X11 jokes",
+  "reason": "not a launchable game"
+ },
+ {
+  "id": "xjump",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "xjump",
+  "what": "jumping game for X",
+  "reason": "on Flathub"
+ },
+ {
+  "id": "xletters",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "xletters",
+  "what": "Type falling words before they land",
+  "reason": "duplicate of better pick"
+ },
+ {
+  "id": "xmabacus",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "xmabacus",
+  "what": "simulation of the ancient calculator (Motif version)",
+  "reason": "on Flathub"
+ },
+ {
+  "id": "xmahjongg",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "xmahjongg",
+  "what": "tile-based solitaire game",
+  "reason": "duplicate of better pick"
+ },
+ {
+  "id": "xmoto",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "xmoto",
+  "what": "2D motocross platform game",
+  "reason": "on Flathub"
+ },
+ {
+  "id": "xmountains",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "xmountains",
+  "what": "Fractal landscape generator for X",
+  "reason": "not a launchable game"
+ },
+ {
+  "id": "xmpuzzles",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "xmpuzzles",
+  "what": "collection of puzzles for X (Motif version)",
+  "reason": "dated, kids won't enjoy"
+ },
+ {
+  "id": "xonix",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "xonix",
+  "what": "game to carve up the screen whilst dodging monsters",
+  "reason": "dated, kids won't enjoy"
+ },
+ {
+  "id": "xpat2",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "xpat2",
+  "what": "Generic patience game for X11",
+  "reason": "duplicate of better pick"
+ },
+ {
+  "id": "xpenguins",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "xpenguins",
+  "what": "little penguins walk on your windows",
+  "reason": "not a launchable game"
+ },
+ {
+  "id": "xphoon",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "xphoon",
+  "what": "sets the root window to a picture of the moon",
+  "reason": "not a launchable game"
+ },
+ {
+  "id": "xpuzzles",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "xpuzzles",
+  "what": "collection of puzzles for X (plain X version)",
+  "reason": "dated, kids won't enjoy"
+ },
+ {
+  "id": "xqf",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "xqf",
+  "what": "X-based Quake Server Browser",
+  "reason": "not a launchable game"
+ },
+ {
+  "id": "xracer",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "xracer",
+  "what": "Futuristic racing game",
+  "reason": "dated, kids won't enjoy"
+ },
+ {
+  "id": "xscavenger",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "xscavenger",
+  "what": "Lode-runner-like platform game for X",
+  "reason": "duplicate of better pick"
+ },
+ {
+  "id": "xscreensaver-screensaver-dizzy",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "xscreensaver-screensaver-diz",
+  "what": "Graphics demo that makes you dizzy (XScreenSaver hack)",
+  "reason": "not a launchable game"
+ },
+ {
+  "id": "xshisen",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "xshisen",
+  "what": "Shisen-sho puzzle game for X11",
+  "reason": "duplicate of better pick"
+ },
+ {
+  "id": "xshogi",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "xshogi",
+  "what": "X11 frontend to gnushogi",
+  "reason": "too complex for kids"
+ },
+ {
+  "id": "xskat",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "xskat",
+  "what": "3-player card game \"Skat\"",
+  "reason": "gambling or card betting"
+ },
+ {
+  "id": "xsok",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "xsok",
+  "what": "generic Sokoban game for X11",
+  "reason": "duplicate of better pick"
+ },
+ {
+  "id": "xsol",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "xsol",
+  "what": "Solitaire game for the X Window system",
+  "reason": "duplicate of better pick"
+ },
+ {
+  "id": "xsoldier",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "xsoldier",
+  "what": "shoot 'em up game with the \"not shooting\" bonus",
+  "reason": "duplicate of better pick"
+ },
+ {
+  "id": "xstarfish",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "xstarfish",
+  "what": "X wallpaper generator",
+  "reason": "not a launchable game"
+ },
+ {
+  "id": "xsystem35",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "xsystem35",
+  "what": "System 3.5 games engine for X Window System",
+  "reason": "emulator or game interpreter"
+ },
+ {
+  "id": "xteddy",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "xteddy",
+  "what": "cuddly teddy bear (or other image) for your X desktop",
+  "reason": "not a launchable game"
+ },
+ {
+  "id": "xtron",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "xtron",
+  "what": "Tron game for X11",
+  "reason": "duplicate of better pick"
+ },
+ {
+  "id": "xvier",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "xvier",
+  "what": "\"four in a row\" game",
+  "reason": "duplicate of better pick"
+ },
+ {
+  "id": "xwelltris",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "xwelltris",
+  "what": "3D Tetris like popular game similar to Welltris",
+  "reason": "duplicate of better pick"
+ },
+ {
+  "id": "xye",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "xye",
+  "what": "puzzle game - get all the gems in the room",
+  "reason": "duplicate of better pick"
+ },
+ {
+  "id": "xzip",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "xzip",
+  "what": "Interpreter of Infocom-format story-files",
+  "reason": "emulator or game interpreter"
+ },
+ {
+  "id": "zatacka",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "zatacka",
+  "what": "arcade multiplayer game like nibbles",
+  "reason": "dated, kids won't enjoy"
+ },
+ {
+  "id": "zaz",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "zaz",
+  "what": "arcade action puzzle game",
+  "reason": "on Flathub"
+ },
+ {
+  "id": "zec",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "zec",
+  "what": "Z-Shell Empire client",
+  "reason": "dated, kids won't enjoy"
+ },
+ {
+  "id": "zoom-player",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "zoom-player",
+  "what": "player for Z-Code stories or games",
+  "reason": "emulator or game interpreter"
+ },
+ {
+  "id": "pcsx2",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "pcsx2",
+  "what": "Playstation 2 emulator",
+  "reason": "emulator or game interpreter"
+ },
+ {
+  "id": "0ad",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "0ad",
+  "what": "Real-time strategy game of ancient warfare",
+  "reason": "installed"
+ },
+ {
+  "id": "gnuchess",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "gnuchess",
+  "what": "Plays a game of chess, either against the user or against itself",
+  "reason": "not a launchable game"
+ },
+ {
+  "id": "krank",
+  "keep": true,
+  "category": "arcade",
+  "who": "B",
+  "name": "Krank",
+  "what": "Steer a chain of stones to match the colours.",
+  "reason": ""
+ },
+ {
+  "id": "sgt-launcher",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "sgt-launcher",
+  "what": "launcher for sgt-puzzles collection",
+  "reason": "installed"
+ }
+]

@@ -1,0 +1,3512 @@
+[
+ {
+  "id": "io.jor.nanosaur2",
+  "keep": true,
+  "category": "adventure",
+  "who": "O",
+  "name": "Nanosaur 2",
+  "what": "Fly a dinosaur through 3D worlds and rescue eggs",
+  "reason": ""
+ },
+ {
+  "id": "io.jor.ottomatic",
+  "keep": true,
+  "category": "adventure",
+  "who": "B",
+  "name": "Otto Matic",
+  "what": "Guide a robot through 3D worlds to rescue humans",
+  "reason": ""
+ },
+ {
+  "id": "io.mgba.mGBA",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "mGBA",
+  "what": "",
+  "reason": "emulator"
+ },
+ {
+  "id": "io.osdn.simplesok",
+  "keep": true,
+  "category": "logic",
+  "who": "O",
+  "name": "Simple Sokoban",
+  "what": "Push boxes onto targets in tricky warehouse levels",
+  "reason": ""
+ },
+ {
+  "id": "io.pslab.PSLab",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "PSLab",
+  "what": "",
+  "reason": "lab hardware tool"
+ },
+ {
+  "id": "io.sourceforge.YSoccer",
+  "keep": true,
+  "category": "racing",
+  "who": "O",
+  "name": "YSoccer",
+  "what": "Play fast retro football matches against the computer",
+  "reason": ""
+ },
+ {
+  "id": "io.sourceforge.clonekeenplus",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "Commander Genius",
+  "what": "",
+  "reason": "engine, needs Keen game files"
+ },
+ {
+  "id": "io.sourceforge.klatexformula.klatexformula",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "KLatexFormula",
+  "what": "",
+  "reason": "LaTeX tool"
+ },
+ {
+  "id": "io.sourceforge.pentobi",
+  "keep": true,
+  "category": "board",
+  "who": "B",
+  "name": "Pentobi (Blokus)",
+  "what": "Place coloured shapes to claim the board in Blokus",
+  "reason": ""
+ },
+ {
+  "id": "io.sourceforge.pipewalker.PipeWalker",
+  "keep": true,
+  "category": "logic",
+  "who": "O",
+  "name": "PipeWalker",
+  "what": "Turn pipe pieces to connect the whole circuit",
+  "reason": ""
+ },
+ {
+  "id": "io.sourceforge.pysolfc.PySolFC",
+  "keep": true,
+  "category": "board",
+  "who": "O",
+  "name": "PySolFC Solitaire",
+  "what": "Play hundreds of different solitaire card games",
+  "reason": ""
+ },
+ {
+  "id": "io.sourceforge.trigger_rally.TriggerRally",
+  "keep": true,
+  "category": "racing",
+  "who": "O",
+  "name": "Trigger Rally",
+  "what": "Race a rally car along dirt tracks against the clock",
+  "reason": ""
+ },
+ {
+  "id": "io.sourceforge.zaz",
+  "keep": true,
+  "category": "arcade",
+  "who": "B",
+  "name": "Zaz",
+  "what": "Shoot coloured balls to make rows of three and clear them",
+  "reason": ""
+ },
+ {
+  "id": "io.thenexusavenger.Nexus-LU-Launcher",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "Nexus LU Launcher",
+  "what": "",
+  "reason": "game launcher, online"
+ },
+ {
+  "id": "io.thp.numptyphysics",
+  "keep": true,
+  "category": "shapes",
+  "who": "B",
+  "name": "Numpty Physics",
+  "what": "Draw shapes with crayons to roll the ball to the star",
+  "reason": ""
+ },
+ {
+  "id": "it.astrogods.AstroGods",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "AstroGods",
+  "what": "",
+  "reason": "astrology app"
+ },
+ {
+  "id": "it.mq1.TinyWiiBackupManager",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "TinyWiiBackupManager",
+  "what": "",
+  "reason": "Wii backup manager"
+ },
+ {
+  "id": "la.ogri.strongbox",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "Strongbox",
+  "what": "",
+  "reason": "WoW addon manager"
+ },
+ {
+  "id": "life.bolls.bolls",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "Bolls",
+  "what": "",
+  "reason": "Bible reader"
+ },
+ {
+  "id": "lol.siembra.tuxtypeplus",
+  "keep": true,
+  "category": "typing",
+  "who": "Y",
+  "name": "Tux Typing+",
+  "what": "Type letters and words to feed Tux the penguin fish",
+  "reason": ""
+ },
+ {
+  "id": "lv.martinsz.millionaire",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "Who Wants To Be a Millionair",
+  "what": "",
+  "reason": "obscure money quiz"
+ },
+ {
+  "id": "me.acristoffers.Lachesis",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "Lachesis",
+  "what": "",
+  "reason": "science supervisor tool"
+ },
+ {
+  "id": "me.drewol.Unnamed-SDVX-Clone",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "Unnamed SDVX Clone",
+  "what": "",
+  "reason": "rhythm clone, needs charts"
+ },
+ {
+  "id": "me.njean.shootingpactris",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "Shooting Pactris",
+  "what": "",
+  "reason": "obscure retro mashup"
+ },
+ {
+  "id": "mobi.snowball.Snowball",
+  "keep": true,
+  "category": "arcade",
+  "who": "B",
+  "name": "Snowball Buzz Wire",
+  "what": "Steer a ring along a 3D wire without touching it",
+  "reason": ""
+ },
+ {
+  "id": "moe.launcher.an-anime-game-launcher",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "An Anime Game Launcher",
+  "what": "",
+  "reason": "game launcher"
+ },
+ {
+  "id": "moe.launcher.honkers-launcher",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "Honkers Launcher",
+  "what": "",
+  "reason": "game launcher"
+ },
+ {
+  "id": "moe.launcher.sleepy-launcher",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "Sleepy Launcher",
+  "what": "",
+  "reason": "game launcher"
+ },
+ {
+  "id": "moe.launcher.the-honkers-railway-launcher",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "The Honkers Railway Launcher",
+  "what": "",
+  "reason": "game launcher"
+ },
+ {
+  "id": "moe.nomm.Nomm",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "NOMM",
+  "what": "",
+  "reason": "mod manager"
+ },
+ {
+  "id": "net.andyofniall.missingno",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "Missingno",
+  "what": "",
+  "reason": "emulator"
+ },
+ {
+  "id": "net.ankiweb.Anki",
+  "keep": true,
+  "category": "words",
+  "who": "O",
+  "name": "Anki Flash Cards",
+  "what": "Make flash cards and revise school topics every day",
+  "reason": ""
+ },
+ {
+  "id": "net.blockattack.game",
+  "keep": true,
+  "category": "arcade",
+  "who": "O",
+  "name": "Block Attack",
+  "what": "Swap blocks to match three before they reach the top",
+  "reason": ""
+ },
+ {
+  "id": "net.blockout.BlockOutII",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "BlockOut II",
+  "what": "",
+  "reason": "dup falling blocks"
+ },
+ {
+  "id": "net.blumia.pineapple-steam-recording-exporter",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "Pineapple Steam Recording Ex",
+  "what": "",
+  "reason": "Steam video exporter"
+ },
+ {
+  "id": "net.charlesschaefer.addictiontracker",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "Addiction tracker",
+  "what": "",
+  "reason": "addiction tracker"
+ },
+ {
+  "id": "net.darkradiant.DarkRadiant",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "DarkRadiant",
+  "what": "",
+  "reason": "level editor"
+ },
+ {
+  "id": "net.davidotek.pupgui2",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "ProtonUp-Qt",
+  "what": "",
+  "reason": "Proton tool installer"
+ },
+ {
+  "id": "net.freerct.FreeRCT",
+  "keep": true,
+  "category": "build",
+  "who": "O",
+  "name": "FreeRCT Theme Park",
+  "what": "Build rides and paths to run your own theme park",
+  "reason": ""
+ },
+ {
+  "id": "net.gwyddion.Gwyddion",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "Gwyddion",
+  "what": "",
+  "reason": "microscopy software"
+ },
+ {
+  "id": "net.hhoney.candy",
+  "keep": true,
+  "category": "arcade",
+  "who": "B",
+  "name": "Candy Wrapper",
+  "what": "Jump and collect sweets on a screen that wraps around",
+  "reason": ""
+ },
+ {
+  "id": "net.hhoney.rota",
+  "keep": true,
+  "category": "adventure",
+  "who": "B",
+  "name": "ROTA",
+  "what": "Rotate gravity to walk on walls and reach the exit",
+  "reason": ""
+ },
+ {
+  "id": "net.hhoney.tinycrate",
+  "keep": true,
+  "category": "adventure",
+  "who": "O",
+  "name": "Tiny Crate",
+  "what": "Pick up and throw crates to solve little puzzles",
+  "reason": ""
+ },
+ {
+  "id": "net.huitsi.ParallelOverhead",
+  "keep": true,
+  "category": "arcade",
+  "who": "O",
+  "name": "Parallel Overhead",
+  "what": "Steer two runners through a twisting endless tunnel",
+  "reason": ""
+ },
+ {
+  "id": "net.jockx.Kulki",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "Kulki",
+  "what": "",
+  "reason": "dup lines game"
+ },
+ {
+  "id": "net.krafting.HexColordle",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "Hex Colordle",
+  "what": "",
+  "reason": "niche hex colour guess"
+ },
+ {
+  "id": "net.krafting.PedantiK",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "PedantiK",
+  "what": "",
+  "reason": "needs internet, French origin"
+ },
+ {
+  "id": "net.krafting.SemantiK",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "SemantiK",
+  "what": "",
+  "reason": "niche word guess, French"
+ },
+ {
+  "id": "net.kubux.Muehle",
+  "keep": true,
+  "category": "board",
+  "who": "O",
+  "name": "Nine Men's Morris",
+  "what": "Make rows of three to take your opponent's pieces",
+  "reason": ""
+ },
+ {
+  "id": "net.kuribo64.melonDS",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "melonDS",
+  "what": "",
+  "reason": "emulator"
+ },
+ {
+  "id": "net.lugsole.bible_gui",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "Bible",
+  "what": "",
+  "reason": "Bible reader"
+ },
+ {
+  "id": "net.lutris.Lutris",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "Lutris",
+  "what": "",
+  "reason": "game launcher"
+ },
+ {
+  "id": "net.mccompanion.MCCompanion",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "MCCompanion",
+  "what": "",
+  "reason": "Minecraft companion utility"
+ },
+ {
+  "id": "net.nmlgc.rec98.sh01",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "Shuusou Gyoku (Engine)",
+  "what": "",
+  "reason": "bullet-hell port, needs data"
+ },
+ {
+  "id": "net.nogasgofast.adventure_wrench",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "Adventure Wrench",
+  "what": "",
+  "reason": "tabletop turn tracker"
+ },
+ {
+  "id": "net.olofson.KoboDeluxe",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "Kobo Deluxe",
+  "what": "",
+  "reason": "dup space shooter"
+ },
+ {
+  "id": "net.openbve_project.OpenBVE",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "OpenBVE",
+  "what": "",
+  "reason": "train sim, needs route downloads"
+ },
+ {
+  "id": "net.oz9aec.Gpredict",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "Gpredict",
+  "what": "",
+  "reason": "satellite tracker"
+ },
+ {
+  "id": "net.pcsx2.PCSX2",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "PCSX2",
+  "what": "",
+  "reason": "emulator"
+ },
+ {
+  "id": "net.pistegamez.PekkaKana2",
+  "keep": true,
+  "category": "adventure",
+  "who": "B",
+  "name": "Pekka Kana 2",
+  "what": "Jump and run as a brave rooster through colourful levels",
+  "reason": ""
+ },
+ {
+  "id": "net.ptilouk.littlebrats",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "Little Brats!",
+  "what": "",
+  "reason": "obscure playground sim"
+ },
+ {
+  "id": "net.ptilouk.nokta",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "Nokta",
+  "what": "",
+  "reason": "French only"
+ },
+ {
+  "id": "net.qsl.QSSTV",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "QSSTV",
+  "what": "",
+  "reason": "ham radio tool"
+ },
+ {
+  "id": "net.retrodeck.retrodeck",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "RetroDECK",
+  "what": "",
+  "reason": "emulator platform"
+ },
+ {
+  "id": "net.rpcs3.RPCS3",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "RPCS3",
+  "what": "",
+  "reason": "emulator"
+ },
+ {
+  "id": "net.sf.VICE",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "VICE",
+  "what": "",
+  "reason": "emulator"
+ },
+ {
+  "id": "net.sf.metronomek",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "Metronomek",
+  "what": "",
+  "reason": "metronome utility"
+ },
+ {
+  "id": "net.sf.nootka",
+  "keep": true,
+  "category": "music",
+  "who": "O",
+  "name": "Nootka",
+  "what": "Learn to read music notes and play them",
+  "reason": ""
+ },
+ {
+  "id": "net.shadps4.shadPS4",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "shadPS4",
+  "what": "",
+  "reason": "emulator"
+ },
+ {
+  "id": "net.sonic_pi.SonicPi",
+  "keep": true,
+  "category": "coding",
+  "who": "O",
+  "name": "Sonic Pi",
+  "what": "Write simple code that plays music and beats",
+  "reason": ""
+ },
+ {
+  "id": "net.sourceforge.ExtremeTuxRacer",
+  "keep": true,
+  "category": "racing",
+  "who": "B",
+  "name": "Extreme Tux Racer",
+  "what": "Slide Tux down snowy hills collecting fish",
+  "reason": ""
+ },
+ {
+  "id": "net.sourceforge.Fillets",
+  "keep": true,
+  "category": "logic",
+  "who": "O",
+  "name": "Fish Fillets",
+  "what": "Move two fish and objects to escape each puzzle room",
+  "reason": ""
+ },
+ {
+  "id": "net.sourceforge.Klavaro",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "Klavaro",
+  "what": "",
+  "reason": "dup typing tutor"
+ },
+ {
+  "id": "net.sourceforge.Ri-li",
+  "keep": true,
+  "category": "arcade",
+  "who": "Y",
+  "name": "Ri-li Toy Train",
+  "what": "Drive a wooden toy train and pick up the carriages",
+  "reason": ""
+ },
+ {
+  "id": "net.sourceforge.SDL-Ball",
+  "keep": true,
+  "category": "arcade",
+  "who": "B",
+  "name": "SDL-Ball",
+  "what": "Bounce the ball to break all the bricks",
+  "reason": ""
+ },
+ {
+  "id": "net.sourceforge.Teo",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "Teo",
+  "what": "",
+  "reason": "emulator"
+ },
+ {
+  "id": "net.sourceforge.TuxFootball",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "Tux Football",
+  "what": "",
+  "reason": "dup football game"
+ },
+ {
+  "id": "net.sourceforge.VMPK",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "VMPK",
+  "what": "",
+  "reason": "MIDI tool, needs setup"
+ },
+ {
+  "id": "net.sourceforge.chromium-bsu",
+  "keep": true,
+  "category": "arcade",
+  "who": "O",
+  "name": "Chromium B.S.U.",
+  "what": "Fly a spaceship and shoot down alien ships",
+  "reason": ""
+ },
+ {
+  "id": "net.sourceforge.fuse_emulator.Fuse",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "Fuse",
+  "what": "",
+  "reason": "emulator"
+ },
+ {
+  "id": "net.sourceforge.kmetronome",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "Drumstick Metronome",
+  "what": "",
+  "reason": "metronome utility"
+ },
+ {
+  "id": "net.sourceforge.lgames.Barrage",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "Barrage",
+  "what": "",
+  "reason": "shooting targets, explosions"
+ },
+ {
+  "id": "net.sourceforge.lgames.LBreakoutHD",
+  "keep": true,
+  "category": "arcade",
+  "who": "B",
+  "name": "LBreakout HD",
+  "what": "Bounce the ball to smash bricks and catch bonuses",
+  "reason": ""
+ },
+ {
+  "id": "net.sourceforge.lgames.LGeneral",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "LGeneral",
+  "what": "",
+  "reason": "war strategy"
+ },
+ {
+  "id": "net.sourceforge.lgames.LMarbles",
+  "keep": true,
+  "category": "logic",
+  "who": "O",
+  "name": "LMarbles",
+  "what": "Slide marbles into place to copy the pattern",
+  "reason": ""
+ },
+ {
+  "id": "net.sourceforge.lgames.LPairs2",
+  "keep": true,
+  "category": "memory",
+  "who": "Y",
+  "name": "LPairs Memory",
+  "what": "Flip cards to find matching picture pairs",
+  "reason": ""
+ },
+ {
+  "id": "net.sourceforge.lgames.LTris",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "LTris2",
+  "what": "",
+  "reason": "dup falling blocks"
+ },
+ {
+  "id": "net.sourceforge.m64py.M64Py",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "M64Py",
+  "what": "",
+  "reason": "emulator frontend"
+ },
+ {
+  "id": "net.sourceforge.mars-game",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "M.A.R.S. - A ridiculous shoo",
+  "what": "",
+  "reason": "dup space shooter, multiplayer"
+ },
+ {
+  "id": "net.sourceforge.molsketch",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "Molsketch",
+  "what": "",
+  "reason": "pro molecule editor"
+ },
+ {
+  "id": "net.sourceforge.scidavis",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "SciDAVis",
+  "what": "",
+  "reason": "data analysis"
+ },
+ {
+  "id": "net.sourceforge.tomatoes.IHaveNoTomatoes",
+  "keep": true,
+  "category": "arcade",
+  "who": "B",
+  "name": "I Have No Tomatoes",
+  "what": "Run round a maze squashing tomatoes with bombs",
+  "reason": ""
+ },
+ {
+  "id": "net.sourceforge.torcs",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "TORCS",
+  "what": "",
+  "reason": "dup racing sim"
+ },
+ {
+  "id": "net.sourceforge.uqm_mods.UQM-MegaMod",
+  "keep": true,
+  "category": "space",
+  "who": "O",
+  "name": "Ur-Quan Masters",
+  "what": "Explore the galaxy in a starship and make alien allies",
+  "reason": ""
+ },
+ {
+  "id": "net.stabyourself.nottetris2",
+  "keep": true,
+  "category": "arcade",
+  "who": "O",
+  "name": "Not Tetris 2",
+  "what": "Stack falling blocks that tumble with real physics",
+  "reason": ""
+ },
+ {
+  "id": "net.tedomum.CapBattleship",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "Cap: Pirate Battleship",
+  "what": "",
+  "reason": "dup battleship"
+ },
+ {
+  "id": "net.windower.Lumoria",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "Lumoria",
+  "what": "",
+  "reason": "online MMORPG"
+ },
+ {
+  "id": "net.zdechov.app.C-evo",
+  "keep": true,
+  "category": "history",
+  "who": "O",
+  "name": "C-evo",
+  "what": "Grow a civilisation from the stone age to space",
+  "reason": ""
+ },
+ {
+  "id": "net.zdechov.app.TransLines",
+  "keep": true,
+  "category": "build",
+  "who": "O",
+  "name": "TransLines Metro",
+  "what": "Draw metro lines to carry passengers around a city",
+  "reason": ""
+ },
+ {
+  "id": "net.zdechov.app.Tunneler",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "Tunneler",
+  "what": "",
+  "reason": "tank battle"
+ },
+ {
+  "id": "net.zdechov.app.x2048",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "2048",
+  "what": "",
+  "reason": "dup 2048"
+ },
+ {
+  "id": "net.zdechov.app.xTactics",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "xTactics",
+  "what": "",
+  "reason": "dup Risk game"
+ },
+ {
+  "id": "net.zgcoder.skycheckers",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "Sky Checkers",
+  "what": "",
+  "reason": "obscure party brawler"
+ },
+ {
+  "id": "no.bragefuglseth.Keypunch",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "Keypunch",
+  "what": "",
+  "reason": "dup typing tutor"
+ },
+ {
+  "id": "one.flipperzero.qFlipper",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "qFlipper",
+  "what": "",
+  "reason": "device firmware tool"
+ },
+ {
+  "id": "org.DolphinEmu.dolphin-emu",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "Dolphin Emulator",
+  "what": "",
+  "reason": "emulator"
+ },
+ {
+  "id": "org._99managers.futsal-edition",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "99Managers Futsal",
+  "what": "",
+  "reason": "obscure management sim"
+ },
+ {
+  "id": "org.altaqwaa.Altaqwaa",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "Altaqwaa",
+  "what": "",
+  "reason": "prayer and Quran app"
+ },
+ {
+  "id": "org.americanmonk.TipitakaPaliReader",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "Tipitaka Pali Reader",
+  "what": "",
+  "reason": "Pali scripture reader"
+ },
+ {
+  "id": "org.artsoft.rocksndiamonds",
+  "keep": true,
+  "category": "arcade",
+  "who": "O",
+  "name": "Rocks'n'Diamonds",
+  "what": "Dig tunnels and collect gems without getting squashed",
+  "reason": ""
+ },
+ {
+  "id": "org.asc_hq.ASC",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "Advanced Strategic Command",
+  "what": "",
+  "reason": "war strategy"
+ },
+ {
+  "id": "org.biblemulti.thelife",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "The Life",
+  "what": "",
+  "reason": "Bible reader"
+ },
+ {
+  "id": "org.bluej.BlueJ",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "BlueJ",
+  "what": "",
+  "reason": "dup beginner Java IDE"
+ },
+ {
+  "id": "org.chessmd.chessmd",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "ChessMD",
+  "what": "",
+  "reason": "dup chess"
+ },
+ {
+  "id": "org.cloudcompare.CloudCompare",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "CloudCompare",
+  "what": "",
+  "reason": "3D point cloud tool"
+ },
+ {
+  "id": "org.cvfosammmm.Setzer",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "Setzer",
+  "what": "",
+  "reason": "LaTeX editor"
+ },
+ {
+  "id": "org.debian.TuxPuck",
+  "keep": true,
+  "category": "racing",
+  "who": "B",
+  "name": "Tuxpuck Air Hockey",
+  "what": "Hit the puck past your opponent in 3D air hockey",
+  "reason": ""
+ },
+ {
+  "id": "org.deidentifier.arx",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "ARX",
+  "what": "",
+  "reason": "data anonymisation"
+ },
+ {
+  "id": "org.denemo.Denemo",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "Denemo",
+  "what": "",
+  "reason": "pro score editor"
+ },
+ {
+  "id": "org.desmume.DeSmuME",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "DeSmuME",
+  "what": "",
+  "reason": "emulator"
+ },
+ {
+  "id": "org.dpsoftware.FireflyLuciferin",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "Firefly Luciferin",
+  "what": "",
+  "reason": "lighting software"
+ },
+ {
+  "id": "org.duckstation.DuckStation",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "DuckStation",
+  "what": "",
+  "reason": "emulator"
+ },
+ {
+  "id": "org.dupot.beatmatchtopass",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "Beat And Match To Pass",
+  "what": "",
+  "reason": "tiny obscure game"
+ },
+ {
+  "id": "org.dupot.littleadventure",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "Little Adventure",
+  "what": "",
+  "reason": "tiny obscure RPG"
+ },
+ {
+  "id": "org.dupot.littleescape",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "Little Escape",
+  "what": "",
+  "reason": "tiny obscure puzzle"
+ },
+ {
+  "id": "org.dupot.savethesheep",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "Save the Sheep",
+  "what": "",
+  "reason": "tiny obscure game"
+ },
+ {
+  "id": "org.dupot.typetofight",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "Type to Fight",
+  "what": "",
+  "reason": "dup typing game"
+ },
+ {
+  "id": "org.easyrpg.player",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "EasyRPG Player",
+  "what": "",
+  "reason": "RPG interpreter, needs games"
+ },
+ {
+  "id": "org.eclipse.sumo",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "SUMO",
+  "what": "",
+  "reason": "traffic simulation"
+ },
+ {
+  "id": "org.endlessaccess.threadbare",
+  "keep": true,
+  "category": "adventure",
+  "who": "B",
+  "name": "Threadbare",
+  "what": "Explore a storybook world and fix what came undone",
+  "reason": ""
+ },
+ {
+  "id": "org.endlessos.Key",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "Endless Key",
+  "what": "",
+  "reason": "platform, needs content download"
+ },
+ {
+  "id": "org.flycast.Flycast",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "Flycast",
+  "what": "",
+  "reason": "emulator"
+ },
+ {
+  "id": "org.freecad.FreeCAD",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "FreeCAD",
+  "what": "",
+  "reason": "CAD software"
+ },
+ {
+  "id": "org.frozen_bubble.frozen-bubble",
+  "keep": true,
+  "category": "arcade",
+  "who": "B",
+  "name": "Frozen Bubble",
+  "what": "Shoot bubbles to pop groups of the same colour",
+  "reason": ""
+ },
+ {
+  "id": "org.gephi.Gephi",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "Gephi",
+  "what": "",
+  "reason": "graph visualisation"
+ },
+ {
+  "id": "org.gnome.Aisleriot",
+  "keep": true,
+  "category": "board",
+  "who": "B",
+  "name": "Aisleriot Solitaire",
+  "what": "Play classic solitaire card games like Klondike",
+  "reason": ""
+ },
+ {
+  "id": "org.gnome.Chess",
+  "keep": true,
+  "category": "board",
+  "who": "B",
+  "name": "GNOME Chess",
+  "what": "Play chess against the computer at any level",
+  "reason": ""
+ },
+ {
+  "id": "org.gnome.Four-in-a-row",
+  "keep": true,
+  "category": "board",
+  "who": "Y",
+  "name": "Four in a Row",
+  "what": "Drop discs to make a line of four before the computer",
+  "reason": ""
+ },
+ {
+  "id": "org.gnome.Genius",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "Genius",
+  "what": "",
+  "reason": "general calculator"
+ },
+ {
+  "id": "org.gnome.HexGL",
+  "keep": true,
+  "category": "racing",
+  "who": "O",
+  "name": "HexGL",
+  "what": "Race a futuristic hover ship around neon tracks",
+  "reason": ""
+ },
+ {
+  "id": "org.gnome.Hitori",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "Hitori",
+  "what": "",
+  "reason": "dup of Tatham puzzles"
+ },
+ {
+  "id": "org.gnome.Klotski",
+  "keep": true,
+  "category": "shapes",
+  "who": "O",
+  "name": "Klotski",
+  "what": "Slide the blocks to free the big block",
+  "reason": ""
+ },
+ {
+  "id": "org.gnome.LightsOff",
+  "keep": true,
+  "category": "logic",
+  "who": "B",
+  "name": "Lights Off",
+  "what": "Tap the lights to switch them all off",
+  "reason": ""
+ },
+ {
+  "id": "org.gnome.Mahjongg",
+  "keep": true,
+  "category": "shapes",
+  "who": "B",
+  "name": "Mahjongg",
+  "what": "Match pairs of tiles to clear the pile",
+  "reason": ""
+ },
+ {
+  "id": "org.gnome.Mines",
+  "keep": true,
+  "category": "logic",
+  "who": "O",
+  "name": "Mines",
+  "what": "Use number clues to clear a field of hidden mines",
+  "reason": ""
+ },
+ {
+  "id": "org.gnome.Nibbles",
+  "keep": true,
+  "category": "arcade",
+  "who": "B",
+  "name": "Nibbles",
+  "what": "Guide a worm round a maze eating to grow longer",
+  "reason": ""
+ },
+ {
+  "id": "org.gnome.OfficeRunner",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "Office Runner",
+  "what": "",
+  "reason": "needs a laptop lid"
+ },
+ {
+  "id": "org.gnome.Quadrapassel",
+  "keep": true,
+  "category": "arcade",
+  "who": "B",
+  "name": "Quadrapassel",
+  "what": "Fit falling blocks together to clear lines",
+  "reason": ""
+ },
+ {
+  "id": "org.gnome.Reversi",
+  "keep": true,
+  "category": "board",
+  "who": "B",
+  "name": "Reversi",
+  "what": "Flip your opponent's discs to fill the board",
+  "reason": ""
+ },
+ {
+  "id": "org.gnome.Robots",
+  "keep": true,
+  "category": "arcade",
+  "who": "O",
+  "name": "Robots",
+  "what": "Dodge the robots and make them crash into each other",
+  "reason": ""
+ },
+ {
+  "id": "org.gnome.Sudoku",
+  "keep": true,
+  "category": "logic",
+  "who": "O",
+  "name": "GNOME Sudoku",
+  "what": "Fill the grid so every row has numbers 1 to 9",
+  "reason": ""
+ },
+ {
+  "id": "org.gnome.SwellFoop",
+  "keep": true,
+  "category": "logic",
+  "who": "B",
+  "name": "Swell Foop",
+  "what": "Click groups of same-coloured tiles to clear the board",
+  "reason": ""
+ },
+ {
+  "id": "org.gnome.Tali",
+  "keep": true,
+  "category": "board",
+  "who": "O",
+  "name": "Tali Dice",
+  "what": "Roll five dice and score points like Yahtzee",
+  "reason": ""
+ },
+ {
+  "id": "org.gnome.Taquin",
+  "keep": true,
+  "category": "shapes",
+  "who": "B",
+  "name": "Taquin",
+  "what": "Slide numbered tiles back into order",
+  "reason": ""
+ },
+ {
+  "id": "org.gnome.Tetravex",
+  "keep": true,
+  "category": "logic",
+  "who": "O",
+  "name": "Tetravex",
+  "what": "Place tiles so the touching numbers match",
+  "reason": ""
+ },
+ {
+  "id": "org.gnome.TwentyFortyEight",
+  "keep": true,
+  "category": "logic",
+  "who": "O",
+  "name": "2048",
+  "what": "Slide numbered tiles to join them and reach 2048",
+  "reason": ""
+ },
+ {
+  "id": "org.gnome.World.Citations",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "Citations",
+  "what": "",
+  "reason": "bibliography manager"
+ },
+ {
+  "id": "org.gnome.atomix",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "Atomix",
+  "what": "",
+  "reason": "dup of KAtomic"
+ },
+ {
+  "id": "org.gnome.five-or-more",
+  "keep": true,
+  "category": "logic",
+  "who": "B",
+  "name": "Five or More",
+  "what": "Move balls to make lines of five of one colour",
+  "reason": ""
+ },
+ {
+  "id": "org.gnome.gitlab.YaLTeR.Identity",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "Identity",
+  "what": "",
+  "reason": "image compare tool"
+ },
+ {
+  "id": "org.gnome.gitlab.bazylevnik0.Convolution",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "Convolution",
+  "what": "",
+  "reason": "dup maze game"
+ },
+ {
+  "id": "org.gnome.gitlab.wwarner.Solitaire",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "Solitaire",
+  "what": "",
+  "reason": "dup solitaire"
+ },
+ {
+  "id": "org.gnu.liquidwar6",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "Liquid War 6",
+  "what": "",
+  "reason": "unstable odd tactics game"
+ },
+ {
+  "id": "org.gnu.pspp",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "GNU PSPP",
+  "what": "",
+  "reason": "statistics"
+ },
+ {
+  "id": "org.gnuhealth.mygnuhealth",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "MyGNUHealth",
+  "what": "",
+  "reason": "health record app"
+ },
+ {
+  "id": "org.gnumeric.Gnumeric",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "The Gnumeric Spreadsheet",
+  "what": "",
+  "reason": "spreadsheet"
+ },
+ {
+  "id": "org.gottcode.Connectagram",
+  "keep": true,
+  "category": "words",
+  "who": "O",
+  "name": "Connectagram",
+  "what": "Unscramble the words placed in a crossword pattern",
+  "reason": ""
+ },
+ {
+  "id": "org.gottcode.CuteMaze",
+  "keep": true,
+  "category": "little",
+  "who": "Y",
+  "name": "CuteMaze",
+  "what": "Walk through a maze to find all the targets",
+  "reason": ""
+ },
+ {
+  "id": "org.gottcode.Gottet",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "Gottet",
+  "what": "",
+  "reason": "dup falling blocks"
+ },
+ {
+  "id": "org.gottcode.Hexalate",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "Hexalate",
+  "what": "",
+  "reason": "minor dup puzzle"
+ },
+ {
+  "id": "org.gottcode.Peg-E",
+  "keep": true,
+  "category": "logic",
+  "who": "O",
+  "name": "Peg-E",
+  "what": "Jump pegs over each other until one is left",
+  "reason": ""
+ },
+ {
+  "id": "org.gottcode.Simsu",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "Simsu",
+  "what": "",
+  "reason": "dup sudoku"
+ },
+ {
+  "id": "org.gottcode.Tanglet",
+  "keep": true,
+  "category": "words",
+  "who": "O",
+  "name": "Tanglet (Boggle)",
+  "what": "Find words in a grid of linked letters",
+  "reason": ""
+ },
+ {
+  "id": "org.gottcode.Tetzle",
+  "keep": true,
+  "category": "shapes",
+  "who": "B",
+  "name": "Tetzle",
+  "what": "Fit block-shaped jigsaw pieces into the picture",
+  "reason": ""
+ },
+ {
+  "id": "org.greenfoot.Greenfoot",
+  "keep": true,
+  "category": "coding",
+  "who": "O",
+  "name": "Greenfoot",
+  "what": "Code your own little games and animations in Java",
+  "reason": ""
+ },
+ {
+  "id": "org.gweatherrouting.gweatherrouting",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "GWeatherRouting",
+  "what": "",
+  "reason": "sailing route tool"
+ },
+ {
+  "id": "org.hdfgroup.HDFView",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "HDFView",
+  "what": "",
+  "reason": "HDF file viewer"
+ },
+ {
+  "id": "org.hikounomizu.HikouNoMizu",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "Hikou no mizu",
+  "what": "",
+  "reason": "fighting game"
+ },
+ {
+  "id": "org.hlwd.sonofman",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "Sonofman",
+  "what": "",
+  "reason": "Bible reader"
+ },
+ {
+  "id": "org.icculus.tennix",
+  "keep": true,
+  "category": "racing",
+  "who": "B",
+  "name": "Tennix",
+  "what": "Play tennis against the computer",
+  "reason": ""
+ },
+ {
+  "id": "org.imitationpickles.barbie",
+  "keep": true,
+  "category": "adventure",
+  "who": "Y",
+  "name": "Seahorse Adventures",
+  "what": "Help a seahorse float up on bubbles to the moon",
+  "reason": ""
+ },
+ {
+  "id": "org.jamovi.jamovi",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "jamovi",
+  "what": "",
+  "reason": "statistics"
+ },
+ {
+  "id": "org.jaspstats.JASP",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "JASP",
+  "what": "",
+  "reason": "statistics"
+ },
+ {
+  "id": "org.kde.artikulate",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "Artikulate",
+  "what": "",
+  "reason": "niche pronunciation trainer"
+ },
+ {
+  "id": "org.kde.blinken",
+  "keep": true,
+  "category": "memory",
+  "who": "B",
+  "name": "Blinken",
+  "what": "Repeat the growing pattern of lights and sounds",
+  "reason": ""
+ },
+ {
+  "id": "org.kde.bomber",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "Bomber",
+  "what": "",
+  "reason": "bombing theme"
+ },
+ {
+  "id": "org.kde.bovo",
+  "keep": true,
+  "category": "board",
+  "who": "B",
+  "name": "Bovo (Five in a Row)",
+  "what": "Place marks to get five in a row before the computer",
+  "reason": ""
+ },
+ {
+  "id": "org.kde.cantor",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "Cantor",
+  "what": "",
+  "reason": "maths software frontend"
+ },
+ {
+  "id": "org.kde.drawy",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "Drawy",
+  "what": "",
+  "reason": "whiteboard tool"
+ },
+ {
+  "id": "org.kde.gcompris-teachers",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "GCompris-teachers",
+  "what": "",
+  "reason": "teacher companion"
+ },
+ {
+  "id": "org.kde.gcompris",
+  "keep": true,
+  "category": "little",
+  "who": "Y",
+  "name": "GCompris",
+  "what": "Play over 100 learning games for letters, numbers and more",
+  "reason": ""
+ },
+ {
+  "id": "org.kde.granatier",
+  "keep": true,
+  "category": "arcade",
+  "who": "B",
+  "name": "Granatier",
+  "what": "Drop bombs to clear blocks and beat the other players",
+  "reason": ""
+ },
+ {
+  "id": "org.kde.kalgebra",
+  "keep": true,
+  "category": "mathplus",
+  "who": "O",
+  "name": "KAlgebra",
+  "what": "Type maths functions and see them drawn as graphs",
+  "reason": ""
+ },
+ {
+  "id": "org.kde.kalzium",
+  "keep": true,
+  "category": "chembio",
+  "who": "O",
+  "name": "Kalzium Periodic Table",
+  "what": "Explore the elements of the periodic table",
+  "reason": ""
+ },
+ {
+  "id": "org.kde.kanagram",
+  "keep": true,
+  "category": "words",
+  "who": "B",
+  "name": "Kanagram",
+  "what": "Rearrange scrambled letters to find the word",
+  "reason": ""
+ },
+ {
+  "id": "org.kde.kapman",
+  "keep": true,
+  "category": "arcade",
+  "who": "B",
+  "name": "Kapman",
+  "what": "Eat all the dots in the maze while dodging ghosts",
+  "reason": ""
+ },
+ {
+  "id": "org.kde.katomic",
+  "keep": true,
+  "category": "logic",
+  "who": "O",
+  "name": "KAtomic",
+  "what": "Slide atoms around to build molecules",
+  "reason": ""
+ },
+ {
+  "id": "org.kde.kbibtex",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "KBibTeX",
+  "what": "",
+  "reason": "BibTeX editor"
+ },
+ {
+  "id": "org.kde.kblackbox",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "KBlackbox",
+  "what": "",
+  "reason": "niche logic game"
+ },
+ {
+  "id": "org.kde.kblocks",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "KBlocks",
+  "what": "",
+  "reason": "dup falling blocks"
+ },
+ {
+  "id": "org.kde.kbounce",
+  "keep": true,
+  "category": "arcade",
+  "who": "B",
+  "name": "KBounce",
+  "what": "Build walls to trap the bouncing balls",
+  "reason": ""
+ },
+ {
+  "id": "org.kde.kbreakout",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "KBreakOut",
+  "what": "",
+  "reason": "dup breakout"
+ },
+ {
+  "id": "org.kde.kbruch",
+  "keep": true,
+  "category": "mathplus",
+  "who": "O",
+  "name": "KBruch Fractions",
+  "what": "Practise adding, comparing and simplifying fractions",
+  "reason": ""
+ },
+ {
+  "id": "org.kde.kdiamond",
+  "keep": true,
+  "category": "shapes",
+  "who": "B",
+  "name": "KDiamond",
+  "what": "Swap jewels to make rows of three",
+  "reason": ""
+ },
+ {
+  "id": "org.kde.kdominate",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "KDominate",
+  "what": "",
+  "reason": "dup territory game"
+ },
+ {
+  "id": "org.kde.kfourinline",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "KFourInLine",
+  "what": "",
+  "reason": "dup four in a row"
+ },
+ {
+  "id": "org.kde.kgeography",
+  "keep": true,
+  "category": "geo",
+  "who": "O",
+  "name": "KGeography",
+  "what": "Learn countries, capitals and flags on the map",
+  "reason": ""
+ },
+ {
+  "id": "org.kde.kgoldrunner",
+  "keep": true,
+  "category": "adventure",
+  "who": "O",
+  "name": "KGoldrunner",
+  "what": "Collect gold, dig holes and outsmart the chasers",
+  "reason": ""
+ },
+ {
+  "id": "org.kde.khangman",
+  "keep": true,
+  "category": "words",
+  "who": "B",
+  "name": "KHangMan",
+  "what": "Guess the hidden word one letter at a time",
+  "reason": ""
+ },
+ {
+  "id": "org.kde.kig",
+  "keep": true,
+  "category": "mathplus",
+  "who": "O",
+  "name": "Kig Geometry",
+  "what": "Draw shapes and explore geometry by dragging points",
+  "reason": ""
+ },
+ {
+  "id": "org.kde.kigo",
+  "keep": true,
+  "category": "board",
+  "who": "O",
+  "name": "Kigo (Go)",
+  "what": "Play the ancient board game Go",
+  "reason": ""
+ },
+ {
+  "id": "org.kde.killbots",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "Killbots",
+  "what": "",
+  "reason": "dup of Robots"
+ },
+ {
+  "id": "org.kde.kiriki",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "Kiriki",
+  "what": "",
+  "reason": "dup dice game"
+ },
+ {
+  "id": "org.kde.kiten",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "Kiten",
+  "what": "",
+  "reason": "Japanese reference tool"
+ },
+ {
+  "id": "org.kde.kjumpingcube",
+  "keep": true,
+  "category": "strategy",
+  "who": "O",
+  "name": "KJumpingCube",
+  "what": "Click squares to grow and capture the board",
+  "reason": ""
+ },
+ {
+  "id": "org.kde.klettres",
+  "keep": true,
+  "category": "reading",
+  "who": "Y",
+  "name": "KLettres",
+  "what": "Hear a letter and type it to learn the alphabet",
+  "reason": ""
+ },
+ {
+  "id": "org.kde.klickety",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "Klickety",
+  "what": "",
+  "reason": "dup of Swell Foop"
+ },
+ {
+  "id": "org.kde.klines",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "Kolor Lines",
+  "what": "",
+  "reason": "dup lines game"
+ },
+ {
+  "id": "org.kde.kmahjongg",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "KMahjongg",
+  "what": "",
+  "reason": "dup mahjongg"
+ },
+ {
+  "id": "org.kde.kmines",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "KMines",
+  "what": "",
+  "reason": "dup minesweeper"
+ },
+ {
+  "id": "org.kde.kmplot",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "KmPlot",
+  "what": "",
+  "reason": "dup graph plotter"
+ },
+ {
+  "id": "org.kde.knavalbattle",
+  "keep": true,
+  "category": "board",
+  "who": "O",
+  "name": "Naval Battle",
+  "what": "Find and sink the computer's hidden ships",
+  "reason": ""
+ },
+ {
+  "id": "org.kde.knetwalk",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "KNetWalk",
+  "what": "",
+  "reason": "dup of PipeWalker"
+ },
+ {
+  "id": "org.kde.knights",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "KNights",
+  "what": "",
+  "reason": "dup chess"
+ },
+ {
+  "id": "org.kde.kolf",
+  "keep": true,
+  "category": "racing",
+  "who": "B",
+  "name": "Kolf Mini Golf",
+  "what": "Putt the ball round fun mini golf courses",
+  "reason": ""
+ },
+ {
+  "id": "org.kde.kollision",
+  "keep": true,
+  "category": "arcade",
+  "who": "B",
+  "name": "Kollision",
+  "what": "Move the blue ball to dodge the red balls",
+  "reason": ""
+ },
+ {
+  "id": "org.kde.konquest",
+  "keep": true,
+  "category": "strategy",
+  "who": "O",
+  "name": "Konquest",
+  "what": "Send fleets to win planets across the galaxy",
+  "reason": ""
+ },
+ {
+  "id": "org.kde.kpat",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "KPatience",
+  "what": "",
+  "reason": "dup solitaire"
+ },
+ {
+  "id": "org.kde.kreversi",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "KReversi",
+  "what": "",
+  "reason": "dup reversi"
+ },
+ {
+  "id": "org.kde.kshisen",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "KShisen",
+  "what": "",
+  "reason": "dup mahjongg"
+ },
+ {
+  "id": "org.kde.ksirk",
+  "keep": true,
+  "category": "strategy",
+  "who": "O",
+  "name": "KsirK",
+  "what": "Move armies to win countries on a world map",
+  "reason": ""
+ },
+ {
+  "id": "org.kde.ksnakeduel",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "KSnakeDuel",
+  "what": "",
+  "reason": "dup snake"
+ },
+ {
+  "id": "org.kde.ksquares",
+  "keep": true,
+  "category": "board",
+  "who": "B",
+  "name": "KSquares (Dots)",
+  "what": "Join dots to complete boxes and win squares",
+  "reason": ""
+ },
+ {
+  "id": "org.kde.kst",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "Kst",
+  "what": "",
+  "reason": "data viewer"
+ },
+ {
+  "id": "org.kde.kstars",
+  "keep": true,
+  "category": "space",
+  "who": "O",
+  "name": "KStars Planetarium",
+  "what": "See the night sky and find stars and planets",
+  "reason": ""
+ },
+ {
+  "id": "org.kde.ksudoku",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "KSudoku",
+  "what": "",
+  "reason": "dup sudoku"
+ },
+ {
+  "id": "org.kde.ktouch",
+  "keep": true,
+  "category": "typing",
+  "who": "O",
+  "name": "KTouch",
+  "what": "Learn touch typing with step-by-step lessons",
+  "reason": ""
+ },
+ {
+  "id": "org.kde.ktuberling",
+  "keep": true,
+  "category": "little",
+  "who": "Y",
+  "name": "Potato Guy",
+  "what": "Stick eyes, hats and noses on funny pictures",
+  "reason": ""
+ },
+ {
+  "id": "org.kde.kturtle",
+  "keep": true,
+  "category": "coding",
+  "who": "O",
+  "name": "KTurtle",
+  "what": "Give commands to a turtle to draw pictures",
+  "reason": ""
+ },
+ {
+  "id": "org.kde.kubrick",
+  "keep": true,
+  "category": "logic",
+  "who": "O",
+  "name": "Kubrick (Rubik's Cube)",
+  "what": "Twist a 3D cube until each side is one colour",
+  "reason": ""
+ },
+ {
+  "id": "org.kde.kwordquiz",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "WordQuiz",
+  "what": "",
+  "reason": "dup flash cards"
+ },
+ {
+  "id": "org.kde.labplot",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "LabPlot",
+  "what": "",
+  "reason": "data plotting"
+ },
+ {
+  "id": "org.kde.lskat",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "LSkat",
+  "what": "",
+  "reason": "German Skat card game"
+ },
+ {
+  "id": "org.kde.marble",
+  "keep": true,
+  "category": "geo",
+  "who": "B",
+  "name": "Marble Globe",
+  "what": "Spin a 3D globe and explore maps of the world",
+  "reason": ""
+ },
+ {
+  "id": "org.kde.minuet",
+  "keep": true,
+  "category": "music",
+  "who": "O",
+  "name": "Minuet Ear Training",
+  "what": "Train your ear to hear notes, chords and rhythms",
+  "reason": ""
+ },
+ {
+  "id": "org.kde.palapeli",
+  "keep": true,
+  "category": "shapes",
+  "who": "B",
+  "name": "Palapeli Jigsaw",
+  "what": "Put together picture jigsaw puzzles",
+  "reason": ""
+ },
+ {
+  "id": "org.kde.parley",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "Parley",
+  "what": "",
+  "reason": "dup vocab trainer"
+ },
+ {
+  "id": "org.kde.picmi",
+  "keep": true,
+  "category": "logic",
+  "who": "O",
+  "name": "Picmi (Nonograms)",
+  "what": "Use number clues to colour squares and reveal a picture",
+  "reason": ""
+ },
+ {
+  "id": "org.kde.rocs",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "Rocs",
+  "what": "",
+  "reason": "graph theory tool"
+ },
+ {
+  "id": "org.kiwix",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "Kiwix",
+  "what": "",
+  "reason": "reader, needs content download"
+ },
+ {
+  "id": "org.lamport.tla.toolbox",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "TLA+ Toolbox",
+  "what": "",
+  "reason": "spec IDE"
+ },
+ {
+  "id": "org.learningequality.Kolibri",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "Kolibri",
+  "what": "",
+  "reason": "platform, needs server setup"
+ },
+ {
+  "id": "org.leocad.LeoCAD",
+  "keep": true,
+  "category": "build",
+  "who": "O",
+  "name": "LeoCAD LEGO Builder",
+  "what": "Build virtual LEGO models brick by brick",
+  "reason": ""
+ },
+ {
+  "id": "org.libretrainsim.Libre-TrainSim",
+  "keep": true,
+  "category": "build",
+  "who": "O",
+  "name": "Libre TrainSim",
+  "what": "Drive a train and stop at stations on time",
+  "reason": ""
+ },
+ {
+  "id": "org.libretro.RetroArch",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "RetroArch",
+  "what": "",
+  "reason": "emulator frontend"
+ },
+ {
+  "id": "org.libsdl.Maelstrom",
+  "keep": true,
+  "category": "arcade",
+  "who": "O",
+  "name": "Maelstrom",
+  "what": "Fly a ship and blast asteroids into pieces",
+  "reason": ""
+ },
+ {
+  "id": "org.love2d.love2d",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "LÖVE",
+  "what": "",
+  "reason": "game framework"
+ },
+ {
+  "id": "org.mamedev.MAME",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "MAME",
+  "what": "",
+  "reason": "emulator"
+ },
+ {
+  "id": "org.mattdm.icebreaker",
+  "keep": true,
+  "category": "arcade",
+  "who": "B",
+  "name": "IceBreaker",
+  "what": "Draw lines to trap bouncing penguins in small spaces",
+  "reason": ""
+ },
+ {
+  "id": "org.moneymanagerex.MMEX",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "MMEX Money Manager",
+  "what": "",
+  "reason": "finance manager"
+ },
+ {
+  "id": "org.neverball.Neverball",
+  "keep": true,
+  "category": "arcade",
+  "who": "B",
+  "name": "Neverball",
+  "what": "Tilt the floor to roll a ball to the goal",
+  "reason": ""
+ },
+ {
+  "id": "org.nongnu.enigma",
+  "keep": true,
+  "category": "logic",
+  "who": "O",
+  "name": "Enigma",
+  "what": "Roll a marble to find matching stones in puzzle rooms",
+  "reason": ""
+ },
+ {
+  "id": "org.octave.Octave",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "GNU Octave",
+  "what": "",
+  "reason": "scientific language"
+ },
+ {
+  "id": "org.openchemistry.Avogadro2",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "Avogadro",
+  "what": "",
+  "reason": "pro molecule editor"
+ },
+ {
+  "id": "org.openmsx.openMSX",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "openMSX",
+  "what": "",
+  "reason": "emulator"
+ },
+ {
+  "id": "org.openmw.OpenMW",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "OpenMW",
+  "what": "",
+  "reason": "needs Morrowind game files"
+ },
+ {
+  "id": "org.openstreetmap.josm",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "JOSM",
+  "what": "",
+  "reason": "map editor"
+ },
+ {
+  "id": "org.opensurge2d.OpenSurge",
+  "keep": true,
+  "category": "adventure",
+  "who": "O",
+  "name": "Surge the Rabbit",
+  "what": "Race through retro levels and build your own",
+  "reason": ""
+ },
+ {
+  "id": "org.paraview.ParaView",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "ParaView",
+  "what": "",
+  "reason": "data visualisation"
+ },
+ {
+  "id": "org.pegasus_frontend.Pegasus",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "Pegasus",
+  "what": "",
+  "reason": "emulator frontend"
+ },
+ {
+  "id": "org.plomgrading.PlomClient",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "Plom Client",
+  "what": "",
+  "reason": "grading client"
+ },
+ {
+  "id": "org.ppsspp.PPSSPP",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "PPSSPP",
+  "what": "",
+  "reason": "emulator"
+ },
+ {
+  "id": "org.praat.Praat",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "Praat",
+  "what": "",
+  "reason": "speech analysis"
+ },
+ {
+  "id": "org.profex_xrd.Profex",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "Profex",
+  "what": "",
+  "reason": "XRD software"
+ },
+ {
+  "id": "org.purei.Play",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "Play!",
+  "what": "",
+  "reason": "emulator"
+ },
+ {
+  "id": "org.qgis.qgis",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "QGIS Desktop",
+  "what": "",
+  "reason": "GIS software"
+ },
+ {
+  "id": "org.qgis.qgis",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "QGIS Desktop",
+  "what": "",
+  "reason": "GIS software"
+ },
+ {
+  "id": "org.raceintospace.Raceintospace",
+  "keep": true,
+  "category": "space",
+  "who": "O",
+  "name": "Race into Space",
+  "what": "Run a space agency and race to land on the Moon",
+  "reason": ""
+ },
+ {
+  "id": "org.racket_lang.Racket",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "Racket",
+  "what": "",
+  "reason": "programming language"
+ },
+ {
+  "id": "org.regular_dev.biplanes_revival",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "Biplanes Revival",
+  "what": "",
+  "reason": "plane dogfight shooter"
+ },
+ {
+  "id": "org.sasview.sasview",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "SasView",
+  "what": "",
+  "reason": "scattering analysis"
+ },
+ {
+  "id": "org.scilab.Scilab",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "Scilab",
+  "what": "",
+  "reason": "numerical software"
+ },
+ {
+  "id": "org.scummvm.ScummVM",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "ScummVM",
+  "what": "",
+  "reason": "interpreter, needs games"
+ },
+ {
+  "id": "org.seul.crimson",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "Crimson Fields",
+  "what": "",
+  "reason": "war strategy"
+ },
+ {
+  "id": "org.simondalvai.ball2box",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "Ball2Box",
+  "what": "",
+  "reason": "tiny obscure game"
+ },
+ {
+  "id": "org.simondalvai.pocket-broomball",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "Pocket Broomball",
+  "what": "",
+  "reason": "tiny obscure sports game"
+ },
+ {
+  "id": "org.siril.Siril",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "Siril",
+  "what": "",
+  "reason": "astro image processor"
+ },
+ {
+  "id": "org.speedynote.SpeedyNote",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "SpeedyNote",
+  "what": "",
+  "reason": "note-taking app"
+ },
+ {
+  "id": "org.spyder_ide.spyder",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "Spyder",
+  "what": "",
+  "reason": "Python IDE for science"
+ },
+ {
+  "id": "org.squey.Squey",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "Squey",
+  "what": "",
+  "reason": "data explorer"
+ },
+ {
+  "id": "org.subsurface_divelog.Subsurface",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "Subsurface",
+  "what": "",
+  "reason": "dive log"
+ },
+ {
+  "id": "org.sugarlabs.AbacusActivity",
+  "keep": true,
+  "category": "count",
+  "who": "B",
+  "name": "Abacus",
+  "what": "Move beads on an abacus to count and add",
+  "reason": ""
+ },
+ {
+  "id": "org.sugarlabs.Calculate",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "Calculate",
+  "what": "",
+  "reason": "dup graphing calculator"
+ },
+ {
+  "id": "org.sugarlabs.CellGame",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "CellGame",
+  "what": "",
+  "reason": "obscure biology sim"
+ },
+ {
+  "id": "org.sugarlabs.Chart",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "Chart",
+  "what": "",
+  "reason": "chart maker"
+ },
+ {
+  "id": "org.sugarlabs.Chess",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "Sugar Chess",
+  "what": "",
+  "reason": "dup chess"
+ },
+ {
+  "id": "org.sugarlabs.ColorDeducto",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "ColorDeducto",
+  "what": "",
+  "reason": "obscure logic game"
+ },
+ {
+  "id": "org.sugarlabs.Dimensions",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "Dimensions",
+  "what": "",
+  "reason": "obscure pattern game"
+ },
+ {
+  "id": "org.sugarlabs.Falabracman",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "Falabracman",
+  "what": "",
+  "reason": "obscure word game"
+ },
+ {
+  "id": "org.sugarlabs.Finance",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "Finance",
+  "what": "",
+  "reason": "finance ledger"
+ },
+ {
+  "id": "org.sugarlabs.FlipSticks",
+  "keep": true,
+  "category": "art",
+  "who": "B",
+  "name": "Flip Sticks Animation",
+  "what": "Pose stick figures to make your own animations",
+  "reason": ""
+ },
+ {
+  "id": "org.sugarlabs.FractionBounce",
+  "keep": true,
+  "category": "mathplus",
+  "who": "O",
+  "name": "FractionBounce",
+  "what": "Bounce the ball to the right fraction on the line",
+  "reason": ""
+ },
+ {
+  "id": "org.sugarlabs.ImplodeActivity",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "Implode",
+  "what": "",
+  "reason": "dup of Swell Foop"
+ },
+ {
+  "id": "org.sugarlabs.MakeThemFall",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "Make Them Fall",
+  "what": "",
+  "reason": "obscure arcade game"
+ },
+ {
+  "id": "org.sugarlabs.MathHurdler",
+  "keep": true,
+  "category": "arith",
+  "who": "Y",
+  "name": "Math Hurdler",
+  "what": "Answer sums to help your runner jump the hurdles",
+  "reason": ""
+ },
+ {
+  "id": "org.sugarlabs.Maze",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "Maze",
+  "what": "",
+  "reason": "dup maze game"
+ },
+ {
+  "id": "org.sugarlabs.Measure",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "Measure",
+  "what": "",
+  "reason": "oscilloscope tool"
+ },
+ {
+  "id": "org.sugarlabs.Memorize",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "Memorize",
+  "what": "",
+  "reason": "dup memory game"
+ },
+ {
+  "id": "org.sugarlabs.MusicBlocks",
+  "keep": true,
+  "category": "music",
+  "who": "O",
+  "name": "Music Blocks",
+  "what": "Snap blocks together to compose and play music",
+  "reason": ""
+ },
+ {
+  "id": "org.sugarlabs.MusicKeyboard",
+  "keep": true,
+  "category": "music",
+  "who": "Y",
+  "name": "Music Keyboard",
+  "what": "Play tunes on a colourful piano keyboard",
+  "reason": ""
+ },
+ {
+  "id": "org.sugarlabs.Paint",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "Paint",
+  "what": "",
+  "reason": "dup of Tux Paint"
+ },
+ {
+  "id": "org.sugarlabs.Physics",
+  "keep": true,
+  "category": "physics",
+  "who": "B",
+  "name": "Physics Sandbox",
+  "what": "Draw shapes and watch gravity make them fall",
+  "reason": ""
+ },
+ {
+  "id": "org.sugarlabs.Pukllanapac",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "Pukllanapac",
+  "what": "",
+  "reason": "dup sliding puzzle"
+ },
+ {
+  "id": "org.sugarlabs.ReadETexts",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "Read ETexts",
+  "what": "",
+  "reason": "ebook reader, needs internet"
+ },
+ {
+  "id": "org.sugarlabs.Sliderule",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "Sliderule",
+  "what": "",
+  "reason": "niche slide rule"
+ },
+ {
+  "id": "org.sugarlabs.SolarSystem",
+  "keep": true,
+  "category": "space",
+  "who": "B",
+  "name": "Solar System",
+  "what": "Learn about the Sun and the planets",
+  "reason": ""
+ },
+ {
+  "id": "org.sugarlabs.Speak",
+  "keep": true,
+  "category": "reading",
+  "who": "Y",
+  "name": "Speak",
+  "what": "Type words and a funny face reads them aloud",
+  "reason": ""
+ },
+ {
+  "id": "org.sugarlabs.StoryActivity",
+  "keep": true,
+  "category": "reading",
+  "who": "Y",
+  "name": "Story Maker",
+  "what": "Make up and record a story from picture cards",
+  "reason": ""
+ },
+ {
+  "id": "org.sugarlabs.SwiftFeet",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "Swift Feet",
+  "what": "",
+  "reason": "obscure dance activity"
+ },
+ {
+  "id": "org.sugarlabs.TurtlePondActivity",
+  "keep": true,
+  "category": "logic",
+  "who": "B",
+  "name": "Turtle in a Pond",
+  "what": "Block the turtle's path before it escapes",
+  "reason": ""
+ },
+ {
+  "id": "org.sugarlabs.TypingTurtle",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "Typing Turtle",
+  "what": "",
+  "reason": "dup typing game"
+ },
+ {
+  "id": "org.sugarlabs.Words",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "Words",
+  "what": "",
+  "reason": "dictionary"
+ },
+ {
+  "id": "org.supertuxproject.SuperTux",
+  "keep": true,
+  "category": "adventure",
+  "who": "B",
+  "name": "SuperTux",
+  "what": "Run and jump through icy levels as Tux",
+  "reason": ""
+ },
+ {
+  "id": "org.syntalos.syntalos",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "Syntalos",
+  "what": "",
+  "reason": "lab data acquisition"
+ },
+ {
+  "id": "org.tabos.bloodpressure",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "Blood Pressure",
+  "what": "",
+  "reason": "blood pressure log"
+ },
+ {
+  "id": "org.tabos.twofun",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "TwoFun",
+  "what": "",
+  "reason": "touch-screen only"
+ },
+ {
+  "id": "org.thonny.Thonny",
+  "keep": true,
+  "category": "coding",
+  "who": "O",
+  "name": "Thonny Python",
+  "what": "Write and run your first Python programs",
+  "reason": ""
+ },
+ {
+  "id": "org.tropy.Tropy",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "Tropy",
+  "what": "",
+  "reason": "photo research tool"
+ },
+ {
+  "id": "org.tuxfamily.StuntRally",
+  "keep": true,
+  "category": "racing",
+  "who": "O",
+  "name": "Stunt Rally",
+  "what": "Race rally cars on wild tracks with jumps and loops",
+  "reason": ""
+ },
+ {
+  "id": "org.tuxfamily.XMoto",
+  "keep": true,
+  "category": "racing",
+  "who": "O",
+  "name": "X-Moto",
+  "what": "Ride a motorbike over hills without falling off",
+  "reason": ""
+ },
+ {
+  "id": "org.tuxfamily.hatari",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "Hatari",
+  "what": "",
+  "reason": "emulator"
+ },
+ {
+  "id": "org.tuxpaint.Tuxpaint",
+  "keep": true,
+  "category": "art",
+  "who": "B",
+  "name": "Tux Paint",
+  "what": "Draw and paint with fun brushes, stamps and sounds",
+  "reason": ""
+ },
+ {
+  "id": "org.twinery.Twine",
+  "keep": true,
+  "category": "coding",
+  "who": "O",
+  "name": "Twine Story Maker",
+  "what": "Write your own choose-your-path stories",
+  "reason": ""
+ },
+ {
+  "id": "org.unofficialrevport.REVHubInterface",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "REV Hub Interface - Communit",
+  "what": "",
+  "reason": "robotics hub tool"
+ },
+ {
+  "id": "org.viking.Viking",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "Viking",
+  "what": "",
+  "reason": "GPS editor"
+ },
+ {
+  "id": "org.xiphos.Xiphos",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "Xiphos",
+  "what": "",
+  "reason": "Bible study app"
+ },
+ {
+  "id": "org.xnec2c.Xnec2c",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "xnec2c",
+  "what": "",
+  "reason": "antenna modelling"
+ },
+ {
+  "id": "org.zotero.Zotero",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "Zotero",
+  "what": "",
+  "reason": "reference manager"
+ },
+ {
+  "id": "page.codeberg.JakobDev.CCLite",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "CCLite",
+  "what": "",
+  "reason": "ComputerCraft emulator"
+ },
+ {
+  "id": "page.codeberg.JakobDev.jdMrpackInstaller",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "jdMrpackInstaller",
+  "what": "",
+  "reason": "modpack installer"
+ },
+ {
+  "id": "page.codeberg.JakobDev.jdNBTExplorer",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "jdNBTExplorer",
+  "what": "",
+  "reason": "Minecraft file editor"
+ },
+ {
+  "id": "page.codeberg.elly_code.inscriptions",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "Inscriptions",
+  "what": "",
+  "reason": "translator utility"
+ },
+ {
+  "id": "page.codeberg.elth0r0.iqpuzzle",
+  "keep": true,
+  "category": "shapes",
+  "who": "O",
+  "name": "iQPuzzle",
+  "what": "Fit pentomino pieces together to fill the shape",
+  "reason": ""
+ },
+ {
+  "id": "page.codeberg.friedrich.DND-Dice-Roller",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "DND Dice Roller",
+  "what": "",
+  "reason": "dice roller"
+ },
+ {
+  "id": "page.codeberg.gwync.glerm",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "Glerm",
+  "what": "",
+  "reason": "obscure puzzle"
+ },
+ {
+  "id": "page.codeberg.ilijaculap.snux",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "Snux",
+  "what": "",
+  "reason": "dup snake"
+ },
+ {
+  "id": "page.codeberg.jaerrib.RNGremlin",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "RNGremlin",
+  "what": "",
+  "reason": "dice roller"
+ },
+ {
+  "id": "page.codeberg.jaerrib.attack-vector-alpha",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "Attack Vector Alpha",
+  "what": "",
+  "reason": "dup space shooter"
+ },
+ {
+  "id": "page.codeberg.jaerrib.wightwatch_keep",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "Wightwatch Keep",
+  "what": "",
+  "reason": "dark undead theme"
+ },
+ {
+  "id": "page.codeberg.lo_vely.Nucleus",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "Nucleus",
+  "what": "",
+  "reason": "dup of Kalzium"
+ },
+ {
+  "id": "page.codeberg.maerchenfeeimgarten.AntiBillard",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "AntiBillard",
+  "what": "",
+  "reason": "obscure billiards"
+ },
+ {
+  "id": "page.codeberg.maerchenfeeimgarten.Pfeilspiel",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "Pfeilspiel TNG international",
+  "what": "",
+  "reason": "obscure arrow game"
+ },
+ {
+  "id": "page.codeberg.maerchenfeeimgarten.doors_app",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "DOORS app",
+  "what": "",
+  "reason": "obscure puzzle"
+ },
+ {
+  "id": "page.codeberg.ostfriese4.Untis",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "Untix",
+  "what": "",
+  "reason": "school timetable client"
+ },
+ {
+  "id": "page.codeberg.outfly.outfly",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "Outfly",
+  "what": "",
+  "reason": "mature-ish space sim"
+ },
+ {
+  "id": "page.codeberg.papojari.Find_Billy",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "Find Billy!",
+  "what": "",
+  "reason": "tiny platformer"
+ },
+ {
+  "id": "page.codeberg.petsoi.coronet",
+  "keep": true,
+  "category": "logic",
+  "who": "O",
+  "name": "Coronet",
+  "what": "Place crowns so no two share a row, column or colour",
+  "reason": ""
+ },
+ {
+  "id": "page.codeberg.petsoi.griddle",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "Griddle",
+  "what": "",
+  "reason": "dup nonogram"
+ },
+ {
+  "id": "page.codeberg.petsoi.pully",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "Pully",
+  "what": "",
+  "reason": "dup path puzzle"
+ },
+ {
+  "id": "page.codeberg.petsoi.scribble",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "Scribble",
+  "what": "",
+  "reason": "note-taking app"
+ },
+ {
+  "id": "page.codeberg.petsoi.words",
+  "keep": true,
+  "category": "words",
+  "who": "O",
+  "name": "Words!",
+  "what": "Guess the five-letter word in six tries",
+  "reason": ""
+ },
+ {
+  "id": "page.codeberg.terratactician_expandoria.game",
+  "keep": true,
+  "category": "strategy",
+  "who": "O",
+  "name": "TerraTactician",
+  "what": "Lay hexagon tiles to grow a thriving land",
+  "reason": ""
+ },
+ {
+  "id": "page.codeberg.tpikonen.geobug",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "Geobug",
+  "what": "",
+  "reason": "GPS logger"
+ },
+ {
+  "id": "pl.nieto.fityk",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "Fityk",
+  "what": "",
+  "reason": "curve fitting"
+ },
+ {
+  "id": "re.sonny.Retro",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "Retro",
+  "what": "",
+  "reason": "clock widget"
+ },
+ {
+  "id": "ro.go.hmlendea.DL-Desktop",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "DL: language lessons",
+  "what": "",
+  "reason": "needs Duolingo account"
+ },
+ {
+  "id": "ro.go.hmlendea.SokoGrump",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "SokoGrump",
+  "what": "",
+  "reason": "dup Sokoban"
+ },
+ {
+  "id": "rocks.noise.qspeakers",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "QSpeakers",
+  "what": "",
+  "reason": "speaker design"
+ },
+ {
+  "id": "rs.ruffle.Ruffle",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "Ruffle",
+  "what": "",
+  "reason": "Flash player"
+ },
+ {
+  "id": "ru.linux_gaming.PortProton",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "PortProton",
+  "what": "",
+  "reason": "Windows game launcher"
+ },
+ {
+  "id": "se.sjoerd.GIScan",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "GIScan",
+  "what": "",
+  "reason": "scattering analysis"
+ },
+ {
+  "id": "se.sjoerd.Graphs",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "Graphs",
+  "what": "",
+  "reason": "data plotting"
+ },
+ {
+  "id": "space.fips.Fips",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "FIPS",
+  "what": "",
+  "reason": "FITS viewer"
+ },
+ {
+  "id": "space.gaiasky.GaiaSky",
+  "keep": true,
+  "category": "space",
+  "who": "O",
+  "name": "Gaia Sky",
+  "what": "Fly through a 3D map of the stars and galaxy",
+  "reason": ""
+ },
+ {
+  "id": "space.nouspiro.tenmon",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "Tenmon",
+  "what": "",
+  "reason": "FITS viewer"
+ },
+ {
+  "id": "studio.planetpeanut.Bobby",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "Bobby",
+  "what": "",
+  "reason": "database viewer"
+ },
+ {
+  "id": "tech.digiroad.Convertidor",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "Convertidor",
+  "what": "",
+  "reason": "unit converter"
+ },
+ {
+  "id": "tr.com.ikooskar.ikoOSKAR",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "ikoOSKAR",
+  "what": "",
+  "reason": "exam seating tool"
+ },
+ {
+  "id": "tr.org.pardus.pen",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "Pardus Pen",
+  "what": "",
+  "reason": "screen pen tool"
+ },
+ {
+  "id": "uk.co.mangobrain.Infector",
+  "keep": true,
+  "category": "board",
+  "who": "O",
+  "name": "Infector (Ataxx)",
+  "what": "Spread your pieces to take over the board",
+  "reason": ""
+ },
+ {
+  "id": "uk.co.parallelrealities.games.edgar",
+  "keep": true,
+  "category": "adventure",
+  "who": "O",
+  "name": "Legend of Edgar",
+  "what": "Explore a fantasy land to rescue Edgar's dad",
+  "reason": ""
+ },
+ {
+  "id": "uk.co.studiopond.spiderbro",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "Spiderbro",
+  "what": "",
+  "reason": "dup of Spiderbro 2"
+ },
+ {
+  "id": "uk.co.studiopond.spiderbro2",
+  "keep": true,
+  "category": "adventure",
+  "who": "O",
+  "name": "Spiderbro 2",
+  "what": "Swing a cute spider through web-shooting puzzles",
+  "reason": ""
+ },
+ {
+  "id": "uk.me.doof.Lander",
+  "keep": true,
+  "category": "arcade",
+  "who": "O",
+  "name": "Lander",
+  "what": "Land your spaceship gently on the landing pad",
+  "reason": ""
+ },
+ {
+  "id": "uk.org.greenend.chiark.sgtatham.puzzles",
+  "keep": true,
+  "category": "logic",
+  "who": "O",
+  "name": "Simon Tatham's Puzzles",
+  "what": "Play 40 classic logic puzzles in one app",
+  "reason": ""
+ },
+ {
+  "id": "vn.suika3.engine",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "Suika3",
+  "what": "",
+  "reason": "visual novel engine"
+ },
+ {
+  "id": "xyz.aguno.CubeTimer",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "CubeTimer",
+  "what": "",
+  "reason": "cube timer"
+ },
+ {
+  "id": "xyz.rust4diva.Rust4Diva",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "Rust4Diva",
+  "what": "",
+  "reason": "mod manager"
+ },
+ {
+  "id": "xyz.stuerz.BilligSweeper",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "BilligSweeper",
+  "what": "",
+  "reason": "dup minesweeper"
+ },
+ {
+  "id": "zone.dos.Browser",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "DOS Browser",
+  "what": "",
+  "reason": "DOS game browser"
+ }
+]

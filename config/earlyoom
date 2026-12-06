@@ -1,0 +1,5 @@
+# Memory guard for the kids PC. Ends the biggest memory user when free memory falls
+# below 6 % (about 450 MB), before the Mac starts crawling. Swap is on a slow disk, so it does not wait
+# for swap to fill (-s 100). Games get oom_score_adj 500 from lg-run, so a game is always picked first;
+# the desktop and its helpers are never picked.
+EARLYOOM_ARGS="-m 6 -s 100 -r 3600 --avoid (^|/)(cinnamon|cinnamon-sessio|cinnamon-launch|Xorg|plank|nemo-desktop|lightdm|systemd|systemd-logind|sshd|screentime_widg|pipewire|wireplumber|dbus-daemon|csd-.*)$"

@@ -1,0 +1,1738 @@
+[
+{
+"slug": "acid-base-solutions",
+"title": "Acid-Base Solutions",
+"subjects": [
+"by-device",
+"chemistry",
+"high-school",
+"university"
+],
+"low": 2,
+"desc": "How do strong and weak acids differ? Use lab tools on your computer to find out! Dip the paper or the probe into solution to measure the pH, or put in the electrodes to measure the conductivity. Then "
+},
+{
+"slug": "alpha-decay",
+"title": "Alpha Decay",
+"subjects": [
+"by-device",
+"chemistry",
+"high-school",
+"physics",
+"university"
+],
+"low": 2,
+"desc": "What happens to a nucleus during alpha decay? Watch alpha particles escape from a nucleus and explore how quantum tunneling makes this possible. Discover what half-life means by observing how a sample"
+},
+{
+"slug": "area-builder",
+"title": "Area Builder",
+"subjects": [
+"by-device",
+"elementary-school",
+"math-and-statistics",
+"middle-school"
+],
+"low": 0,
+"desc": "Create your own shapes using colorful blocks and explore the relationship between perimeter and area. Compare the area and perimeter of two shapes side-by-side. Challenge yourself in the game screen t"
+},
+{
+"slug": "area-model-algebra",
+"title": "Area Model Algebra",
+"subjects": [
+"by-device",
+"high-school",
+"math-and-statistics",
+"middle-school"
+],
+"low": 1,
+"desc": "Build rectangles of various sizes and relate multiplication to area. Discover new strategies for multiplying algebraic expressions. Use the game screen to test your multiplication and factoring skills"
+},
+{
+"slug": "area-model-decimals",
+"title": "Area Model Decimals",
+"subjects": [
+"by-device",
+"elementary-school",
+"math-and-statistics",
+"middle-school"
+],
+"low": 0,
+"desc": "Build rectangles of various sizes and relate multiplication to area. Partition a rectangle into smaller areas and discover new strategies for multiplying decimals!"
+},
+{
+"slug": "area-model-introduction",
+"title": "Area Model Introduction",
+"subjects": [
+"by-device",
+"elementary-school",
+"math-and-statistics"
+],
+"low": 0,
+"desc": "Build rectangles of various sizes and relate multiplication to area. Partition a rectangle into two areas to discover the distributive property."
+},
+{
+"slug": "area-model-multiplication",
+"title": "Area Model Multiplication",
+"subjects": [
+"by-device",
+"elementary-school",
+"math-and-statistics",
+"middle-school"
+],
+"low": 0,
+"desc": "Build rectangles of various sizes and relate multiplication to area. Discover new strategies for multiplying large numbers. Use the game screen to test your problem solving strategies!"
+},
+{
+"slug": "arithmetic",
+"title": "Arithmetic",
+"subjects": [
+"by-device",
+"elementary-school",
+"math-and-statistics",
+"middle-school"
+],
+"low": 0,
+"desc": "Remember your multiplication tables? Practice your multiplication, division, and factoring skills with this exciting game. No calculators allowed!"
+},
+{
+"slug": "atomic-interactions",
+"title": "Atomic Interactions",
+"subjects": [
+"by-device",
+"chemistry",
+"high-school",
+"html",
+"physics",
+"university"
+],
+"low": 2,
+"desc": "Explore the interactions between various combinations of two atoms. Observe the total force acting on the atoms or the individual attractive and repulsive forces. Customize the attraction to see how c"
+},
+{
+"slug": "balancing-act",
+"title": "Balancing Act",
+"subjects": [
+"by-device",
+"elementary-school",
+"high-school",
+"math-and-statistics",
+"middle-school",
+"physics",
+"university"
+],
+"low": 0,
+"desc": "Play with objects on a teeter totter to learn about balance. Test what you've learned by trying the Balance Challenge game."
+},
+{
+"slug": "balancing-chemical-equations",
+"title": "Balancing Chemical Equations",
+"subjects": [
+"by-device",
+"chemistry",
+"high-school",
+"middle-school",
+"university"
+],
+"low": 1,
+"desc": "How do you know if a chemical equation is balanced? What can you change to balance an equation? Play a game to test your ideas!"
+},
+{
+"slug": "balloons-and-static-electricity",
+"title": "Balloons and Static Electricity",
+"subjects": [
+"by-device",
+"chemistry",
+"earth-and-space",
+"elementary-school",
+"high-school",
+"middle-school",
+"physics",
+"university"
+],
+"low": 0,
+"desc": "Grab a balloon to explore concepts of static electricity such as charge transfer, attraction, repulsion, and induced charge."
+},
+{
+"slug": "band-structure",
+"title": "Band Structure",
+"subjects": [
+"by-device",
+"chemistry",
+"high-school",
+"html",
+"physics",
+"university"
+],
+"low": 2,
+"desc": "Explore the origin of energy bands in crystals of atoms. The structure of these bands determines how materials conduct electricity."
+},
+{
+"slug": "beers-law-lab",
+"title": "Beer's Law Lab",
+"subjects": [
+"by-device",
+"chemistry",
+"high-school",
+"university"
+],
+"low": 2,
+"desc": "\u201cThe thicker the glass, the darker the brew, the less the light that passes through.\u201d Make colorful concentrated and dilute solutions and explore how much light they absorb and transmit using a virtua"
+},
+{
+"slug": "bending-light",
+"title": "Bending Light",
+"subjects": [
+"by-device",
+"elementary-school",
+"high-school",
+"middle-school",
+"physics",
+"university"
+],
+"low": 0,
+"desc": "Explore bending of light between two media with different indices of refraction. See how changing from air to water to glass changes the bending angle. Play with prisms of different shapes and make ra"
+},
+{
+"slug": "beta-decay",
+"title": "Beta Decay",
+"subjects": [
+"by-device",
+"chemistry",
+"high-school",
+"physics",
+"university"
+],
+"low": 2,
+"desc": "Watch beta particles escape from a nucleus. Discover what half-life means by observing how a sample of atoms decays over time. See how individual decay events are random, yet large samples follow a pr"
+},
+{
+"slug": "blackbody-spectrum",
+"title": "Blackbody Spectrum",
+"subjects": [
+"by-device",
+"chemistry",
+"earth-and-space",
+"high-school",
+"html",
+"middle-school",
+"physics",
+"university"
+],
+"low": 1,
+"desc": "How does the blackbody spectrum of the sun compare to visible light? Learn about the blackbody spectrum of Sirius A, the sun, a light bulb, and the earth. Adjust the temperature to see the wavelength "
+},
+{
+"slug": "bound-state-superposition",
+"title": "Bound State Superposition",
+"subjects": [
+"by-device",
+"chemistry",
+"html",
+"physics",
+"university"
+],
+"low": 3,
+"desc": "Explore the energy eigenstates of quantum \"particles\" bound in potential wells and how superpositions of those states evolve in time through their probability density and wave functions."
+},
+{
+"slug": "build-a-fraction",
+"title": "Build a Fraction",
+"subjects": [
+"by-device",
+"elementary-school",
+"html",
+"math-and-statistics",
+"middle-school"
+],
+"low": 0,
+"desc": "Build fractions from shapes and numbers to earn stars in this fractions game or explore in the Fractions Lab. Challenge yourself on any level you like. Try to collect lots of stars!"
+},
+{
+"slug": "build-a-molecule",
+"title": "Build a Molecule",
+"subjects": [
+"by-device",
+"chemistry",
+"high-school",
+"html",
+"middle-school",
+"university"
+],
+"low": 1,
+"desc": "Starting from atoms, see how many molecules you can build. Collect your molecules and view them in 3D!"
+},
+{
+"slug": "build-a-nucleus",
+"title": "Build a Nucleus",
+"subjects": [
+"by-device",
+"chemistry",
+"high-school",
+"physics",
+"university"
+],
+"low": 2,
+"desc": "How does changing the number of neutrons or protons affect the nuclear species, the stability of a nucleus, and its possible decay mechanisms?  Explore different species, and learn about the common de"
+},
+{
+"slug": "build-an-atom",
+"title": "Build an Atom",
+"subjects": [
+"by-device",
+"chemistry",
+"high-school",
+"middle-school",
+"physics",
+"university"
+],
+"low": 1,
+"desc": "Build an atom out of protons, neutrons, and electrons, and see how the element, charge, and mass change. Then play a game to test your ideas!"
+},
+{
+"slug": "buoyancy",
+"title": "Buoyancy",
+"subjects": [
+"by-device",
+"high-school",
+"html",
+"physics",
+"university"
+],
+"low": 2,
+"desc": "When will objects float, and when will they sink? Learn how buoyancy works and the forces involved by experimenting with objects, like blocks, materials with different shapes, a bottle with substances"
+},
+{
+"slug": "buoyancy-basics",
+"title": "Buoyancy: Basics",
+"subjects": [
+"by-device",
+"high-school",
+"html",
+"middle-school",
+"physics"
+],
+"low": 1,
+"desc": "When will objects float, and when will they sink? Learn how buoyancy works by experimenting with different blocks, modifying their volume and mass, and placing them in the pool with fluids of differen"
+},
+{
+"slug": "calculus-grapher",
+"title": "Calculus Grapher",
+"subjects": [
+"by-device",
+"high-school",
+"math-and-statistics",
+"physics",
+"university"
+],
+"low": 2,
+"desc": "Manipulate a graph of any function and see graphs of its integral, first derivative, and second derivative. Drag the tangent line along the curve, and accumulate area under the curve."
+},
+{
+"slug": "capacitor-lab-basics",
+"title": "Capacitor Lab: Basics",
+"subjects": [
+"by-device",
+"high-school",
+"html",
+"middle-school",
+"physics",
+"university"
+],
+"low": 1,
+"desc": "Explore how a capacitor works! Change the size of the plates and the distance between them. Change the voltage and see charges build up on the plates. View the electric field, and measure the voltage."
+},
+{
+"slug": "center-and-variability",
+"title": "Center and Variability",
+"subjects": [
+"by-device",
+"html",
+"math-and-statistics",
+"middle-school"
+],
+"low": 1,
+"desc": "Center and Variability allows students to explore and compare measures of center and variability, including mean, median, range, IQR, and MAD."
+},
+{
+"slug": "charges-and-fields",
+"title": "Charges and Fields",
+"subjects": [
+"by-device",
+"high-school",
+"html",
+"middle-school",
+"physics",
+"university"
+],
+"low": 1,
+"desc": "Arrange positive and negative charges in space and view the resulting electric field and electrostatic potential. Plot equipotential lines and discover their relationship to the electric field. Create"
+},
+{
+"slug": "circuit-construction-kit-ac",
+"title": "Circuit Construction Kit: AC",
+"subjects": [
+"by-device",
+"high-school",
+"physics",
+"university"
+],
+"low": 2,
+"desc": "Experiment with an electronics kit! Build circuits with batteries, resistors, ideal and non-Ohmic light bulbs, fuses, and switches. Build circuits with AC voltage sources, batteries, resistors, capaci"
+},
+{
+"slug": "circuit-construction-kit-ac-virtual-lab",
+"title": "Circuit Construction Kit: AC - Virtual Lab",
+"subjects": [
+"by-device",
+"high-school",
+"physics",
+"university"
+],
+"low": 2,
+"desc": "Do you like Circuit Construction Kit: AC, but want to use only in-line ammeters? This is the sim for you! Experiment with an electronics kit. Build circuits with AC voltage sources, batteries, resisto"
+},
+{
+"slug": "circuit-construction-kit-dc",
+"title": "Circuit Construction Kit: DC",
+"subjects": [
+"by-device",
+"elementary-school",
+"high-school",
+"html",
+"middle-school",
+"physics",
+"university"
+],
+"low": 0,
+"desc": "Experiment with an electronics kit! Build circuits with batteries, resistors, ideal and non-Ohmic light bulbs, fuses, and switches. Determine if everyday objects are conductors or insulators, and take"
+},
+{
+"slug": "circuit-construction-kit-dc-virtual-lab",
+"title": "Circuit Construction Kit: DC - Virtual Lab",
+"subjects": [
+"by-device",
+"elementary-school",
+"high-school",
+"html",
+"middle-school",
+"physics",
+"university"
+],
+"low": 0,
+"desc": "Do you like Circuit Construction Kit: DC, but want to use only in-line ammeters? This is the sim for you! Experiment with an electronics kit. Build circuits with batteries, resistors, ideal and non-Oh"
+},
+{
+"slug": "collision-lab",
+"title": "Collision Lab",
+"subjects": [
+"by-device",
+"high-school",
+"html",
+"middle-school",
+"physics",
+"university"
+],
+"low": 1,
+"desc": "Investigate simple collisions in 1D and more complex collisions in 2D. Experiment with the number of balls, masses, and initial conditions. Vary the elasticity and see how the total momentum and kinet"
+},
+{
+"slug": "color-vision",
+"title": "Color Vision",
+"subjects": [
+"biology",
+"by-device",
+"elementary-school",
+"high-school",
+"middle-school",
+"physics",
+"university"
+],
+"low": 0,
+"desc": "Make a whole rainbow by mixing red, green, and blue light. Change the wavelength of a monochromatic beam or filter white light. View the light as a solid beam, or see the individual photons."
+},
+{
+"slug": "concentration",
+"title": "Concentration",
+"subjects": [
+"by-device",
+"chemistry",
+"elementary-school",
+"high-school",
+"middle-school",
+"university"
+],
+"low": 0,
+"desc": "Watch your solution change color as you mix chemicals with water. Then check molarity with the concentration meter. What are all the ways you can change the concentration of your solution? Switch solu"
+},
+{
+"slug": "coulombs-law",
+"title": "Coulomb's Law",
+"subjects": [
+"by-device",
+"chemistry",
+"high-school",
+"html",
+"physics",
+"university"
+],
+"low": 2,
+"desc": "Visualize the electrostatic force that two charges exert on each other. Observe how changing the sign and magnitude of the charges and the distance between them affects the electrostatic force."
+},
+{
+"slug": "curve-fitting",
+"title": "Curve Fitting",
+"subjects": [
+"by-device",
+"high-school",
+"math-and-statistics",
+"physics",
+"university"
+],
+"low": 2,
+"desc": "Drag data points and their error bars and watch the best-fit polynomial curve update instantly. You choose the type of fit: linear, quadratic, or cubic. The reduced chi-square statistic shows you when"
+},
+{
+"slug": "density",
+"title": "Density",
+"subjects": [
+"biology",
+"by-device",
+"chemistry",
+"earth-and-space",
+"elementary-school",
+"html",
+"middle-school",
+"physics",
+"university"
+],
+"low": 0,
+"desc": "Why do some materials like wood float in water, and others don\u2019t? Interact with blocks of different materials, including a custom option by modifying their mass and volume, to explore the effect on th"
+},
+{
+"slug": "diffusion",
+"title": "Diffusion",
+"subjects": [
+"by-device",
+"chemistry",
+"earth-and-space",
+"high-school",
+"html",
+"middle-school",
+"physics",
+"university"
+],
+"low": 1,
+"desc": "Mix two gases to explore diffusion! Experiment with concentration, temperature, mass, and radius and determine how these factors affect the rate of diffusion."
+},
+{
+"slug": "double-wells-and-covalent-bonds",
+"title": "Double Wells and Covalent Bonds",
+"subjects": [
+"by-device",
+"chemistry",
+"high-school",
+"html",
+"physics",
+"university"
+],
+"low": 2,
+"desc": "Explore tunneling splitting in double well potentials. This classic problem describes many physical systems, including covalent bonds, Josephson junctions, and two-state systems such as spin 1/2 parti"
+},
+{
+"slug": "energy-forms-and-changes",
+"title": "Energy Forms and Changes",
+"subjects": [
+"by-device",
+"chemistry",
+"elementary-school",
+"high-school",
+"html",
+"middle-school",
+"physics",
+"university"
+],
+"low": 0,
+"desc": "Explore how heating and cooling iron, brick, water, and olive oil adds or removes energy. See how energy is transferred between objects. Build your own system, with energy sources, changers, and users"
+},
+{
+"slug": "energy-skate-park",
+"title": "Energy Skate Park",
+"subjects": [
+"by-device",
+"high-school",
+"html",
+"physics",
+"university"
+],
+"low": 2,
+"desc": "Learn about the conservation of energy at the skate park! Build tracks, ramps, and jumps for the skater. View the skater's kinetic energy, potential energy, and thermal energy as they move along the t"
+},
+{
+"slug": "energy-skate-park-basics",
+"title": "Energy Skate Park: Basics",
+"subjects": [
+"by-device",
+"elementary-school",
+"high-school",
+"middle-school",
+"physics",
+"university"
+],
+"low": 0,
+"desc": "Learn about conservation of energy with a skater gal! Explore different tracks and view the kinetic energy, potential energy and friction as she moves. Build your own tracks, ramps, and jumps for the "
+},
+{
+"slug": "equality-explorer",
+"title": "Equality Explorer",
+"subjects": [
+"by-device",
+"high-school",
+"html",
+"math-and-statistics",
+"middle-school"
+],
+"low": 1,
+"desc": "Explore what it means for a mathematical statement to be balanced or unbalanced by interacting with objects on a balance. Discover the rules for keeping it balanced. Collect stars by playing the game!"
+},
+{
+"slug": "equality-explorer-basics",
+"title": "Equality Explorer: Basics",
+"subjects": [
+"by-device",
+"elementary-school",
+"html",
+"math-and-statistics",
+"middle-school"
+],
+"low": 0,
+"desc": "Explore what it means for a mathematical statement to be balanced or unbalanced by interacting with objects on a balance. Find all the ways to balance cats and dogs or apples and oranges."
+},
+{
+"slug": "equality-explorer-two-variables",
+"title": "Equality Explorer: Two Variables",
+"subjects": [
+"by-device",
+"high-school",
+"html",
+"math-and-statistics",
+"middle-school"
+],
+"low": 1,
+"desc": "Explore what it means for a mathematical statement to be balanced or unbalanced by interacting with integers and variables on a balance. Find multiple ways to balance x and y to build a system of equa"
+},
+{
+"slug": "expression-exchange",
+"title": "Expression Exchange",
+"subjects": [
+"by-device",
+"elementary-school",
+"high-school",
+"html",
+"math-and-statistics",
+"middle-school"
+],
+"low": 0,
+"desc": "Build coin expressions, then exchange them for variable expressions. Simplify and evaluate expressions until you are ready to test your understanding of equivalent expressions in the game!"
+},
+{
+"slug": "faradays-electromagnetic-lab",
+"title": "Faraday's Electromagnetic Lab",
+"subjects": [
+"by-device",
+"high-school",
+"middle-school",
+"physics",
+"university"
+],
+"low": 1,
+"desc": "Experiment with magnets and coils to learn about Faraday's Law. Measure the direction and magnitude of the magnetic field. Induce a current through the pickup coil to light a bulb and vary magnetic st"
+},
+{
+"slug": "faradays-law",
+"title": "Faraday's Law",
+"subjects": [
+"by-device",
+"high-school",
+"middle-school",
+"physics",
+"university"
+],
+"low": 1,
+"desc": "Investigate Faraday's law and how a changing magnetic flux can produce a flow of electricity!"
+},
+{
+"slug": "forces-and-motion-basics",
+"title": "Forces and Motion: Basics",
+"subjects": [
+"by-device",
+"elementary-school",
+"high-school",
+"middle-school",
+"physics",
+"university"
+],
+"low": 0,
+"desc": "Explore the forces at work when pulling against a cart, and pushing a refrigerator, crate, or person. Create an applied force and see how it makes objects move. Change friction and see how it affects "
+},
+{
+"slug": "fourier-making-waves",
+"title": "Fourier: Making Waves",
+"subjects": [
+"by-device",
+"chemistry",
+"high-school",
+"html",
+"math-and-statistics",
+"physics",
+"university"
+],
+"low": 2,
+"desc": "Add up sines or cosines to make waves of different shapes. Discover how changing the amplitudes of different harmonics changes the sound you hear. Play the Wave Game and combine harmonics to match a t"
+},
+{
+"slug": "fraction-matcher",
+"title": "Fraction Matcher",
+"subjects": [
+"by-device",
+"elementary-school",
+"high-school",
+"math-and-statistics",
+"middle-school"
+],
+"low": 0,
+"desc": "Match shapes and numbers to earn stars in this fractions game. Challenge yourself on any level you like. Try to collect lots of stars!"
+},
+{
+"slug": "fractions-equality",
+"title": "Fractions: Equality",
+"subjects": [
+"by-device",
+"elementary-school",
+"html",
+"math-and-statistics",
+"middle-school"
+],
+"low": 0,
+"desc": "Build equivalent fractions with different denominators. Match shapes and numbers to earn stars in the game. Challenge yourself on any level you like. Try to collect lots of stars!"
+},
+{
+"slug": "fractions-intro",
+"title": "Fractions: Intro",
+"subjects": [
+"by-device",
+"elementary-school",
+"html",
+"math-and-statistics",
+"middle-school"
+],
+"low": 0,
+"desc": "Explore fractions while you help yourself to 1/3 of a chocolate cake and wash it down with 1/2 a glass of water! Create your own fractions using fun interactive objects. Match shapes and numbers to ea"
+},
+{
+"slug": "fractions-mixed-numbers",
+"title": "Fractions: Mixed Numbers",
+"subjects": [
+"by-device",
+"elementary-school",
+"html",
+"math-and-statistics",
+"middle-school"
+],
+"low": 0,
+"desc": "Explore fractions while you help yourself to 1 and 1/2 chocolate cakes and wash it down with 1/3 a glass of water! Create your own fractions using fun interactive objects. Match shapes and numbers to "
+},
+{
+"slug": "friction",
+"title": "Friction",
+"subjects": [
+"by-device",
+"elementary-school",
+"high-school",
+"middle-school",
+"physics",
+"university"
+],
+"low": 0,
+"desc": "Move the Chemistry book and observe what happens."
+},
+{
+"slug": "function-builder",
+"title": "Function Builder",
+"subjects": [
+"by-device",
+"high-school",
+"html",
+"math-and-statistics",
+"middle-school",
+"university"
+],
+"low": 1,
+"desc": "Play with functions while you ponder Art History. Explore geometric transformations and transform your thinking about linear functions, then have fun figuring out the mystery functions!"
+},
+{
+"slug": "function-builder-basics",
+"title": "Function Builder: Basics",
+"subjects": [
+"by-device",
+"elementary-school",
+"html",
+"math-and-statistics",
+"middle-school"
+],
+"low": 0,
+"desc": "Play with functions while you ponder Art History. Look for patterns, then apply what you learned on the Mystery screen!"
+},
+{
+"slug": "gas-properties",
+"title": "Gas Properties",
+"subjects": [
+"by-device",
+"chemistry",
+"earth-and-space",
+"high-school",
+"html",
+"physics",
+"university"
+],
+"low": 2,
+"desc": "Pump gas molecules to a box and see what happens as you change the volume, add or remove heat, and more. Measure the temperature and pressure, and discover how the properties of the gas vary in relati"
+},
+{
+"slug": "gases-intro",
+"title": "Gases Intro",
+"subjects": [
+"by-device",
+"chemistry",
+"earth-and-space",
+"elementary-school",
+"html",
+"middle-school",
+"physics"
+],
+"low": 0,
+"desc": "Pump gas molecules to a box and see what happens as you change the volume, add or remove heat, and more. Measure the temperature and pressure, and discover how the properties of the gas vary in relati"
+},
+{
+"slug": "gene-expression-essentials",
+"title": "Gene Expression Essentials",
+"subjects": [
+"biology",
+"by-device",
+"high-school",
+"university"
+],
+"low": 2,
+"desc": "Express yourself through your genes! See if you can generate and collect three types of protein, then move on to explore the factors that affect protein synthesis in a cell."
+},
+{
+"slug": "generator",
+"title": "Generator",
+"subjects": [
+"by-device",
+"high-school",
+"middle-school",
+"physics",
+"university"
+],
+"low": 1,
+"desc": "Generate electricity with a spinning bar magnet. Explore the underlying physics of a generator and discover how to maximize the brightness of a light bulb."
+},
+{
+"slug": "geometric-optics",
+"title": "Geometric Optics",
+"subjects": [
+"by-device",
+"high-school",
+"middle-school",
+"physics",
+"university"
+],
+"low": 1,
+"desc": "How does a lens or mirror form an image? See how light rays are refracted by a lens or reflected by a mirror. Observe how the image changes when you adjust the focal length of the lens, move the objec"
+},
+{
+"slug": "geometric-optics-basics",
+"title": "Geometric Optics: Basics",
+"subjects": [
+"by-device",
+"elementary-school",
+"high-school",
+"html",
+"middle-school",
+"physics"
+],
+"low": 0,
+"desc": "How does a lens or mirror form an image? See how light rays are refracted by a lens or reflected by a mirror. Observe how the image changes when you adjust the focal length, move the object, or move t"
+},
+{
+"slug": "graphing-lines",
+"title": "Graphing Lines",
+"subjects": [
+"by-device",
+"high-school",
+"math-and-statistics",
+"middle-school",
+"university"
+],
+"low": 1,
+"desc": "Explore the world of lines. Investigate the relationships between linear equations, slope, and graphs of lines. Challenge yourself in the line game!"
+},
+{
+"slug": "graphing-quadratics",
+"title": "Graphing Quadratics",
+"subjects": [
+"by-device",
+"high-school",
+"html",
+"math-and-statistics",
+"middle-school"
+],
+"low": 1,
+"desc": "Discover how changing coefficients changes the shape of a curve. View the graphs of individual terms (e.g. y=bx) to see how they add to generate the polynomial curve. Generate definitions for vertex, "
+},
+{
+"slug": "graphing-slope-intercept",
+"title": "Graphing Slope-Intercept",
+"subjects": [
+"by-device",
+"high-school",
+"html",
+"math-and-statistics",
+"middle-school",
+"university"
+],
+"low": 1,
+"desc": "Explore slope-intercept form of a line. Connect the slope and y-intercept to the equation of the line. Challenge yourself in the line game!"
+},
+{
+"slug": "gravity-and-orbits",
+"title": "Gravity and Orbits",
+"subjects": [
+"by-device",
+"earth-and-space",
+"elementary-school",
+"high-school",
+"html",
+"middle-school",
+"physics",
+"university"
+],
+"low": 0,
+"desc": "Move the sun, earth, moon and space station to see how it affects their gravitational forces and orbital paths. Visualize the sizes and distances between different heavenly bodies, and turn off gravit"
+},
+{
+"slug": "gravity-force-lab",
+"title": "Gravity Force Lab",
+"subjects": [
+"by-device",
+"earth-and-space",
+"high-school",
+"html",
+"physics",
+"university"
+],
+"low": 2,
+"desc": "Visualize the gravitational force that two objects exert on each other. Adjust properties of the objects to see how changing the properties affects the gravitational attraction."
+},
+{
+"slug": "gravity-force-lab-basics",
+"title": "Gravity Force Lab: Basics",
+"subjects": [
+"by-device",
+"earth-and-space",
+"elementary-school",
+"html",
+"middle-school",
+"physics"
+],
+"low": 0,
+"desc": "Visualize the gravitational force that two objects exert on each other. Discover the factors that affect gravitational attraction, and determine how adjusting these factors will change the gravitation"
+},
+{
+"slug": "greenhouse-effect",
+"title": "Greenhouse Effect",
+"subjects": [
+"by-device",
+"earth-and-space",
+"elementary-school",
+"high-school",
+"html",
+"middle-school",
+"university"
+],
+"low": 0,
+"desc": "How do greenhouse gases affect the climate? Explore the atmosphere during the ice age and today. What happens when you add clouds? Change the greenhouse gas concentration and see how the temperature c"
+},
+{
+"slug": "hookes-law",
+"title": "Hooke's Law",
+"subjects": [
+"by-device",
+"high-school",
+"physics",
+"university"
+],
+"low": 2,
+"desc": "Stretch and compress springs to explore the relationships between force, spring constant, displacement, and potential energy! Investigate what happens when two springs are connected in series and para"
+},
+{
+"slug": "isotopes-and-atomic-mass",
+"title": "Isotopes and Atomic Mass",
+"subjects": [
+"by-device",
+"chemistry",
+"high-school",
+"middle-school",
+"university"
+],
+"low": 1,
+"desc": "Are all atoms of an element the same? How can you tell one isotope from another? Use the sim to learn about isotopes and how abundance relates to the average atomic mass of an element."
+},
+{
+"slug": "john-travoltage",
+"title": "John Travoltage",
+"subjects": [
+"by-device",
+"elementary-school",
+"high-school",
+"middle-school",
+"physics",
+"university"
+],
+"low": 0,
+"desc": "Play with John\u2019s foot and arm to explore when he gets a shock!"
+},
+{
+"slug": "keplers-laws",
+"title": "Kepler's Laws",
+"subjects": [
+"by-device",
+"earth-and-space",
+"high-school",
+"html",
+"math-and-statistics",
+"physics",
+"university"
+],
+"low": 2,
+"desc": "Interact with the variables to discover how planetary objects moves in elliptical orbits, and the other characteristics of these orbits described by the three Kepler\u2019s Laws. Connect Astronomy with Mat"
+},
+{
+"slug": "least-squares-regression",
+"title": "Least-Squares Regression",
+"subjects": [
+"by-device",
+"high-school",
+"math-and-statistics",
+"university"
+],
+"low": 2,
+"desc": "Create your own scatter plot or use real-world data and try to fit a line to it! Explore how individual data points affect the correlation coefficient and best-fit line."
+},
+{
+"slug": "magnet-and-compass",
+"title": "Magnet and Compass",
+"subjects": [
+"by-device",
+"earth-and-space",
+"elementary-school",
+"high-school",
+"middle-school",
+"physics",
+"university"
+],
+"low": 0,
+"desc": "Explore the interactions between a compass and bar magnet. Relate the Earth\u2019s magnetic field to a bar magnet. Vary the magnet's strength, and see how things change both inside and outside. Measure the"
+},
+{
+"slug": "magnets-and-electromagnets",
+"title": "Magnets and Electromagnets",
+"subjects": [
+"by-device",
+"elementary-school",
+"high-school",
+"middle-school",
+"physics",
+"university"
+],
+"low": 0,
+"desc": "Explore the interactions between a compass and bar magnet. Discover how you can use a battery and coil to make an electromagnet. Explore the ways to change the magnetic field, and measure its directio"
+},
+{
+"slug": "make-a-ten",
+"title": "Make a Ten",
+"subjects": [
+"by-device",
+"elementary-school",
+"html",
+"math-and-statistics"
+],
+"low": 0,
+"desc": "Add numbers by making tens. Break apart and combine numbers while focusing on place value. Use the adding screen to add any two numbers. Use the game screen to apply your make-a-ten strategies!"
+},
+{
+"slug": "masses-and-springs",
+"title": "Masses and Springs",
+"subjects": [
+"by-device",
+"high-school",
+"html",
+"math-and-statistics",
+"physics",
+"university"
+],
+"low": 2,
+"desc": "Hang masses from springs and adjust the spring constant and damping. Transport the lab to different planets, or slow down time. Observe the forces and energy in the system in real-time, and measure th"
+},
+{
+"slug": "masses-and-springs-basics",
+"title": "Masses and Springs: Basics",
+"subjects": [
+"by-device",
+"elementary-school",
+"html",
+"middle-school",
+"physics"
+],
+"low": 0,
+"desc": "Hang masses from springs and discover how they stretch and oscillate. Compare two mass-spring systems, and experiment with spring constant. Transport the lab to different planets, slow down time, and "
+},
+{
+"slug": "mean-share-and-balance",
+"title": "Mean: Share and Balance",
+"subjects": [
+"by-device",
+"html",
+"math-and-statistics",
+"middle-school"
+],
+"low": 1,
+"desc": "Explore the mean by leveling cups of water, distributing candy bars, fairly sharing apples, and finding the balance point of a beam. Build a data set with a target mean. Challenge yourself to predict "
+},
+{
+"slug": "membrane-transport",
+"title": "Membrane Transport",
+"subjects": [
+"biology",
+"by-device",
+"chemistry",
+"high-school",
+"html",
+"middle-school",
+"university"
+],
+"low": 1,
+"desc": "Add different biological solutes to either side of a cell membrane and observe their behavior based on solute properties and concentrations. Add transport proteins and uncover some of the common mecha"
+},
+{
+"slug": "models-of-the-hydrogen-atom",
+"title": "Models of the Hydrogen Atom",
+"subjects": [
+"by-device",
+"chemistry",
+"high-school",
+"html",
+"middle-school",
+"physics",
+"university"
+],
+"low": 1,
+"desc": "This simulation is designed for undergraduate level students who are studying atomic structure.  The simulation could also be used by high school students in advanced level physical science courses."
+},
+{
+"slug": "molarity",
+"title": "Molarity",
+"subjects": [
+"by-device",
+"chemistry",
+"high-school",
+"html",
+"university"
+],
+"low": 2,
+"desc": "What determines the concentration of a solution? Learn about the relationships between moles, liters, and molarity by adjusting the amount of solute and solution volume. Change solutes to compare diff"
+},
+{
+"slug": "molecule-polarity",
+"title": "Molecule Polarity",
+"subjects": [
+"biology",
+"by-device",
+"chemistry",
+"high-school",
+"html",
+"university"
+],
+"low": 2,
+"desc": "When is a molecule polar? Change the electronegativity of atoms in a molecule to see how it affects polarity. See how the molecule behaves in an electric field. Change the bond angle to see how shape "
+},
+{
+"slug": "molecule-shapes",
+"title": "Molecule Shapes",
+"subjects": [
+"by-device",
+"chemistry",
+"high-school",
+"university"
+],
+"low": 2,
+"desc": "Explore molecule shapes by building molecules in 3D! How does molecule shape change with different numbers of bonds and electron pairs? Find out by adding single, double or triple bonds and lone pairs"
+},
+{
+"slug": "molecule-shapes-basics",
+"title": "Molecule Shapes: Basics",
+"subjects": [
+"by-device",
+"chemistry",
+"high-school",
+"middle-school"
+],
+"low": 1,
+"desc": "Explore molecule shapes by building molecules in 3D! Find out how a molecule's shape changes as you add atoms to a molecule."
+},
+{
+"slug": "molecules-and-light",
+"title": "Molecules and Light",
+"subjects": [
+"by-device",
+"chemistry",
+"earth-and-space",
+"high-school",
+"middle-school",
+"physics",
+"university"
+],
+"low": 1,
+"desc": "Turn light source on to explore. Observe what happens in the observation window as you set up different combinations of light source and molecule. Note this simulation is the first to support our pan "
+},
+{
+"slug": "my-solar-system",
+"title": "My Solar System",
+"subjects": [
+"by-device",
+"earth-and-space",
+"elementary-school",
+"high-school",
+"html",
+"middle-school",
+"physics",
+"university"
+],
+"low": 0,
+"desc": "Build your own system of heavenly bodies and watch the gravitational ballet. With this orbit simulator, you can set initial positions, velocities, and masses of 2, 3, or 4 bodies, and then see them or"
+},
+{
+"slug": "natural-selection",
+"title": "Natural Selection",
+"subjects": [
+"biology",
+"by-device",
+"elementary-school",
+"high-school",
+"middle-school"
+],
+"low": 0,
+"desc": "Explore how organisms with different traits survive various selection agents within the environment."
+},
+{
+"slug": "neuron",
+"title": "Neuron",
+"subjects": [
+"biology",
+"by-device",
+"high-school",
+"html",
+"university"
+],
+"low": 2,
+"desc": "Stimulate a neuron and monitor what happens. Pause, rewind, and move forward in time in order to observe the ions as they move across the neuron membrane."
+},
+{
+"slug": "number-compare",
+"title": "Number Compare",
+"subjects": [
+"by-device",
+"elementary-school",
+"html",
+"math-and-statistics"
+],
+"low": 0,
+"desc": "Compare numbers represented as numerals, objects, groups, and ten frames. Use a sentence, number line, or stacked units to determine the larger group. Hear the comparison spoken aloud in two different"
+},
+{
+"slug": "number-line-distance",
+"title": "Number Line: Distance",
+"subjects": [
+"by-device",
+"html",
+"math-and-statistics",
+"middle-school"
+],
+"low": 1,
+"desc": "Subtraction is more than an operation- it is also the distance between two numbers! Explore the distance between a person and house, a bird and a fish, and the difference in temperature between two lo"
+},
+{
+"slug": "number-line-integers",
+"title": "Number Line: Integers",
+"subjects": [
+"by-device",
+"elementary-school",
+"math-and-statistics",
+"middle-school"
+],
+"low": 0,
+"desc": "What do elevation, account balances, and temperature have in common? They can all be represented on a number line. Compare integers on a number line and in an inequality statement. Discover the meanin"
+},
+{
+"slug": "number-line-operations",
+"title": "Number Line: Operations",
+"subjects": [
+"by-device",
+"math-and-statistics",
+"middle-school"
+],
+"low": 1,
+"desc": "Explore operations with integers using an authentic context of net worth, then generalize with a number line. Experiment with adding and subtracting both positives and negatives, and make predictions "
+},
+{
+"slug": "number-pairs",
+"title": "Number Pairs",
+"subjects": [
+"by-device",
+"elementary-school",
+"html",
+"math-and-statistics"
+],
+"low": 0,
+"desc": "Create number pairs to compose, decompose, and add numbers from 0-20 in multiple contexts. Play with magic beads and kittens that can change color! Add numbers on a number line!"
+},
+{
+"slug": "number-play",
+"title": "Number Play",
+"subjects": [
+"by-device",
+"elementary-school",
+"html",
+"math-and-statistics"
+],
+"low": 0,
+"desc": "Play with counting and cardinality. Compare representations, including word, numeral, ten frame, and objects. Hear the number spoken aloud in two different languages. Challenge yourself to subitize nu"
+},
+{
+"slug": "ohms-law",
+"title": "Ohm's Law",
+"subjects": [
+"by-device",
+"high-school",
+"math-and-statistics",
+"middle-school",
+"physics",
+"university"
+],
+"low": 1,
+"desc": "See how the equation form of Ohm's law relates to a simple circuit. Adjust the voltage and resistance, and see the current change according to Ohm's law."
+},
+{
+"slug": "particle-in-a-box",
+"title": "Particle in a Box",
+"subjects": [
+"by-device",
+"chemistry",
+"high-school",
+"html",
+"physics",
+"university"
+],
+"low": 2,
+"desc": "Explore the properties of quantum \"particles\" bound in an infinite square potential well. Explore how the width of the potential well affects the energy levels and wave functions of bound states and h"
+},
+{
+"slug": "pendulum-lab",
+"title": "Pendulum Lab",
+"subjects": [
+"by-device",
+"elementary-school",
+"high-school",
+"html",
+"math-and-statistics",
+"middle-school",
+"physics",
+"university"
+],
+"low": 0,
+"desc": "Play with one or two pendulums and discover how the period of a simple pendulum depends on the length of the string, the mass of the pendulum bob, the strength of gravity, and the amplitude of the swi"
+},
+{
+"slug": "ph-scale",
+"title": "pH Scale",
+"subjects": [
+"biology",
+"by-device",
+"chemistry",
+"earth-and-space",
+"high-school",
+"middle-school",
+"university"
+],
+"low": 1,
+"desc": "Test the pH of things like coffee, spit, and soap to determine whether each is acidic, basic, or neutral. Visualize the relative number of hydroxide ions and hydronium ions in solution. Switch between"
+},
+{
+"slug": "ph-scale-basics",
+"title": "pH Scale: Basics",
+"subjects": [
+"by-device",
+"chemistry",
+"middle-school"
+],
+"low": 1,
+"desc": "Test the pH of everyday liquids such as coffee, spit, and soap to determine whether each is acidic, basic, or neutral. Investigate how adding more of a liquid or diluting with water affects pH."
+},
+{
+"slug": "photoelectric-effect",
+"title": "Photoelectric Effect",
+"subjects": [
+"by-device",
+"chemistry",
+"high-school",
+"html",
+"physics",
+"university"
+],
+"low": 2,
+"desc": "See how light knocks electrons off a metal target, and recreate the experiment that spawned the field of quantum mechanics."
+},
+{
+"slug": "plinko-probability",
+"title": "Plinko Probability",
+"subjects": [
+"by-device",
+"high-school",
+"math-and-statistics",
+"middle-school",
+"physics",
+"university"
+],
+"low": 1,
+"desc": "Drop balls through a triangular grid of pegs and see them accumulate in containers. Switch to a histogram view and compare the distribution of balls to an ideal binomial distribution. Adjust the binar"
+},
+{
+"slug": "projectile-data-lab",
+"title": "Projectile Data Lab",
+"subjects": [
+"by-device",
+"high-school",
+"html",
+"math-and-statistics",
+"physics",
+"university"
+],
+"low": 2,
+"desc": "The Projectile Data Lab simulation allows students to engage in hands-on data collection and analysis through the context of projectile motion."
+},
+{
+"slug": "projectile-motion",
+"title": "Projectile Motion",
+"subjects": [
+"by-device",
+"elementary-school",
+"high-school",
+"html",
+"math-and-statistics",
+"middle-school",
+"physics",
+"university"
+],
+"low": 0,
+"desc": "Blast a car out of a cannon, and challenge yourself to hit a target! Learn about projectile motion by firing various objects. Set parameters such as angle, initial speed, and mass. Explore vector repr"
+},
+{
+"slug": "projectile-sampling-distributions",
+"title": "Projectile Sampling Distributions",
+"subjects": [
+"by-device",
+"high-school",
+"html",
+"math-and-statistics",
+"university"
+],
+"low": 2,
+"desc": "Engage in hands-on data collection and analysis through the rich context of launching projectiles. Explore how different launch parameters create a variety of distributions as you watch the Central Li"
+},
+{
+"slug": "proportion-playground",
+"title": "Proportion Playground",
+"subjects": [
+"by-device",
+"elementary-school",
+"html",
+"math-and-statistics",
+"middle-school"
+],
+"low": 0,
+"desc": "Play with ratios and proportions by designing a necklace, throwing paint balloons, playing billiards, or shopping for apples! Make predictions about proportions before they are revealed."
+},
+{
+"slug": "quadrilateral",
+"title": "Quadrilateral",
+"subjects": [
+"by-device",
+"elementary-school",
+"html",
+"math-and-statistics",
+"middle-school"
+],
+"low": 0,
+"desc": "Explore the properties of and relationships between named four-sided shapes by moving sides and corners of a quadrilateral."
+},
+{
+"slug": "quantum-bound-states",
+"title": "Quantum Bound States",
+"subjects": [
+"by-device",
+"chemistry",
+"high-school",
+"html",
+"physics",
+"university"
+],
+"low": 2,
+"desc": "Explore the properties of quantum \"particles\" bound in potential wells. Explore how the shape of a potential well affects the energy levels and wave functions of bound states in one, two, or many well"
+},
+{
+"slug": "quantum-coin-toss",
+"title": "Quantum Coin Toss",
+"subjects": [
+"by-device",
+"chemistry",
+"high-school",
+"html",
+"physics",
+"university"
+],
+"low": 2,
+"desc": "Compare the similarities and differences between classical biased coins and quantum \"coins\" that can be prepared in a superposition of states!"
+},
+{
+"slug": "quantum-measurement",
+"title": "Quantum Measurement",
+"subjects": [
+"by-device",
+"chemistry",
+"high-school",
+"physics",
+"university"
+],
+"low": 2,
+"desc": "Explore 2-level quantum systems and the results of measuring quantum states. Discover the similarities and differences between how a flip of a classical biased coin compares to observations of a quant"
+},
+{
+"slug": "quantum-wave-interference",
+"title": "Quantum Wave Interference",
+"subjects": [
+"by-device",
+"chemistry",
+"high-school",
+"physics",
+"university"
+],
+"low": 2,
+"desc": "When do photons, electrons, and atoms behave like particles and when do they behave like waves? Watch waves spread out and interfere as they pass through a double slit, then get detected on a screen a"
+},
+{
+"slug": "ratio-and-proportion",
+"title": "Ratio and Proportion",
+"subjects": [
+"by-device",
+"elementary-school",
+"html",
+"math-and-statistics",
+"middle-school"
+],
+"low": 0,
+"desc": "Play with the left and right hands in different ways, and explore ratio and proportion. Start on the Discover screen to find each challenge ratio by moving the hands. Then, on the Create screen, set y"
+},
+{
+"slug": "reactants-products-and-leftovers",
+"title": "Reactants, Products and Leftovers",
+"subjects": [
+"by-device",
+"chemistry",
+"high-school",
+"middle-school",
+"university"
+],
+"low": 1,
+"desc": "Create your own sandwich and then see how many sandwiches you can make with different amounts of ingredients. Do the same with chemical reactions. See how many products you can make with different amo"
+},
+{
+"slug": "resistance-in-a-wire",
+"title": "Resistance in a Wire",
+"subjects": [
+"by-device",
+"high-school",
+"math-and-statistics",
+"middle-school",
+"physics",
+"university"
+],
+"low": 1,
+"desc": "Observe changes to the equation and wire as you play with the resistivity, length, and area sliders. "
+},
+{
+"slug": "rutherford-scattering",
+"title": "Rutherford Scattering",
+"subjects": [
+"by-device",
+"chemistry",
+"high-school",
+"physics",
+"university"
+],
+"low": 2,
+"desc": "How did Rutherford figure out the structure of the atom without being able to see it? Simulate the famous experiment in which he disproved the Plum Pudding model of the atom by observing alpha particl"
+},
+{
+"slug": "states-of-matter",
+"title": "States of Matter",
+"subjects": [
+"by-device",
+"chemistry",
+"high-school",
+"html",
+"physics",
+"university"
+],
+"low": 2,
+"desc": "Watch different types of molecules form a solid, liquid, or gas. Add or remove heat and watch the phase change. Change the temperature or volume of a container and see a pressure-temperature diagram r"
+},
+{
+"slug": "states-of-matter-basics",
+"title": "States of Matter: Basics",
+"subjects": [
+"by-device",
+"chemistry",
+"elementary-school",
+"high-school",
+"html",
+"middle-school",
+"physics"
+],
+"low": 0,
+"desc": "Heat, cool and compress atoms and molecules and watch as they change between solid, liquid and gas phases."
+},
+{
+"slug": "trig-tour",
+"title": "Trig Tour",
+"subjects": [
+"by-device",
+"high-school",
+"math-and-statistics",
+"university"
+],
+"low": 2,
+"desc": "Take a tour of trigonometry using degrees or radians! Look for patterns in the values and on the graph when you change the value of theta. Compare the graphs of sine, cosine, and tangent."
+},
+{
+"slug": "under-pressure",
+"title": "Under Pressure",
+"subjects": [
+"by-device",
+"earth-and-space",
+"high-school",
+"middle-school",
+"physics",
+"university"
+],
+"low": 1,
+"desc": "Explore pressure under and above water. See how pressure changes as you change fluids, gravity, container shapes, and volume."
+},
+{
+"slug": "unit-rates",
+"title": "Unit Rates",
+"subjects": [
+"by-device",
+"high-school",
+"html",
+"math-and-statistics",
+"middle-school"
+],
+"low": 1,
+"desc": "Discover the unit rate while shopping for fruits, vegetables, and candy. Construct a double number line and look for patterns. Challenge yourself on the race track as you compare cars with different r"
+},
+{
+"slug": "vector-addition",
+"title": "Vector Addition",
+"subjects": [
+"by-device",
+"high-school",
+"html",
+"math-and-statistics",
+"physics",
+"university"
+],
+"low": 2,
+"desc": "Explore vectors in 1D or 2D, and discover how vectors add together. Specify vectors in Cartesian or polar coordinates, and see the magnitude, angle, and components of each vector. Experiment with vect"
+},
+{
+"slug": "vector-addition-equations",
+"title": "Vector Addition: Equations",
+"subjects": [
+"by-device",
+"high-school",
+"html",
+"math-and-statistics",
+"university"
+],
+"low": 2,
+"desc": "Experiment with vector equations and compare vector sums and differences. Customize the base vectors or explore scalar multiplication by adjusting the coefficients in equation. Specify vectors in Cart"
+},
+{
+"slug": "wave-interference",
+"title": "Wave Interference",
+"subjects": [
+"by-device",
+"earth-and-space",
+"elementary-school",
+"high-school",
+"html",
+"middle-school",
+"physics",
+"university"
+],
+"low": 0,
+"desc": "Make waves with a dripping faucet, audio speaker, or laser! Add a second source to create an interference pattern. Put up a barrier to explore single-slit diffraction and double-slit interference. Exp"
+},
+{
+"slug": "wave-on-a-string",
+"title": "Wave on a String",
+"subjects": [
+"by-device",
+"chemistry",
+"earth-and-space",
+"high-school",
+"html",
+"math-and-statistics",
+"middle-school",
+"physics",
+"university"
+],
+"low": 1,
+"desc": "Explore the wonderful world of waves! Even observe a string vibrate in slow motion. Wiggle the end of the string and make waves, or adjust the frequency and amplitude of an oscillator."
+},
+{
+"slug": "waves-intro",
+"title": "Waves Intro",
+"subjects": [
+"by-device",
+"earth-and-space",
+"elementary-school",
+"html",
+"middle-school",
+"physics"
+],
+"low": 0,
+"desc": "Make waves with a dripping faucet, audio speaker, or laser! Adjust frequency and amplitude, and observe the effects. Hear the sound produced by the speaker, and discover what determines the color of l"
+}
+]

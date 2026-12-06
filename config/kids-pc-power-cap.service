@@ -1,0 +1,10 @@
+[Unit]
+Description=Cap the CPU power so the Mac mini stays cool in a hot room
+After=multi-user.target
+
+[Service]
+Type=oneshot
+ExecStart=/usr/local/sbin/kids-pc-power-cap
+
+[Install]
+WantedBy=multi-user.target

@@ -1,0 +1,3512 @@
+[
+ {
+  "id": "ai.jan.Jan",
+  "keep": false,
+  "category": "",
+  "who": "O",
+  "name": "Jan",
+  "what": "Private offline AI assistant",
+  "reason": "not a kids learning app"
+ },
+ {
+  "id": "app.comaps.comaps",
+  "keep": false,
+  "category": "",
+  "who": "O",
+  "name": "CoMaps",
+  "what": "Free offline maps for everyone",
+  "reason": "duplicate of Organic Maps"
+ },
+ {
+  "id": "app.drey.Blurble",
+  "keep": true,
+  "category": "words",
+  "who": "O",
+  "name": "Blurble Word Guess",
+  "what": "Guess the hidden five-letter word in six tries.",
+  "reason": ""
+ },
+ {
+  "id": "app.drey.MultiplicationPuzzle",
+  "keep": true,
+  "category": "arith",
+  "who": "O",
+  "name": "Multiplication Puzzle",
+  "what": "Work out the missing digits of a long multiplication.",
+  "reason": ""
+ },
+ {
+  "id": "app.organicmaps",
+  "keep": true,
+  "category": "geo",
+  "who": "O",
+  "name": "Organic Maps",
+  "what": "Explore offline world maps, cities and places.",
+  "reason": ""
+ },
+ {
+  "id": "app.twintaillauncher.ttl",
+  "keep": false,
+  "category": "",
+  "who": "O",
+  "name": "Twintail Launcher",
+  "what": "Run anime games hassle free",
+  "reason": "game launcher or store"
+ },
+ {
+  "id": "app.xemu.xemu",
+  "keep": false,
+  "category": "",
+  "who": "O",
+  "name": "xemu",
+  "what": "Original Xbox Emulator",
+  "reason": "emulator"
+ },
+ {
+  "id": "ca._0ldsk00l.Nestopia",
+  "keep": false,
+  "category": "",
+  "who": "O",
+  "name": "Nestopia",
+  "what": "Nintendo Entertainment System emulator",
+  "reason": "emulator"
+ },
+ {
+  "id": "ca.parallel_launcher.ParallelLauncher",
+  "keep": false,
+  "category": "",
+  "who": "O",
+  "name": "Parallel Launcher",
+  "what": "Modern N64 Emulator",
+  "reason": "emulator"
+ },
+ {
+  "id": "cat.xtec.clic.JClic",
+  "keep": false,
+  "category": "",
+  "who": "O",
+  "name": "JClic",
+  "what": "Educational activities and games for school students and educators",
+  "reason": "not a kids learning app"
+ },
+ {
+  "id": "ch.dragondreams.deigde",
+  "keep": false,
+  "category": "",
+  "who": "O",
+  "name": "Dragengine IGDE",
+  "what": "Edit Drag[en]gine game projects.",
+  "reason": "mod manager or game editor"
+ },
+ {
+  "id": "ch.dragondreams.delauncher",
+  "keep": false,
+  "category": "",
+  "who": "O",
+  "name": "Dragengine Launcher",
+  "what": "Run DELGA files",
+  "reason": "game launcher or store"
+ },
+ {
+  "id": "ch.openboard.OpenBoard",
+  "keep": false,
+  "category": "",
+  "who": "O",
+  "name": "OpenBoard",
+  "what": "Interactive whiteboard for schools and universities",
+  "reason": "not a kids learning app"
+ },
+ {
+  "id": "ch.tigerjython.TigerJython2",
+  "keep": true,
+  "category": "coding",
+  "who": "O",
+  "name": "TigerJython Python",
+  "what": "Write Python and draw with a turtle, made for schools.",
+  "reason": ""
+ },
+ {
+  "id": "cn.ottercorp.xivlaunchercn",
+  "keep": false,
+  "category": "",
+  "who": "O",
+  "name": "XIVLauncherCN",
+  "what": "Launcher & seamless Linux integration for Final Fantasy XIV Online (C.",
+  "reason": "game launcher or store"
+ },
+ {
+  "id": "codes.merritt.Nyrna",
+  "keep": false,
+  "category": "",
+  "who": "O",
+  "name": "Nyrna",
+  "what": "Suspend games and applications",
+  "reason": "utility, not a game"
+ },
+ {
+  "id": "com.abagames.noiz2sa",
+  "keep": false,
+  "category": "",
+  "who": "O",
+  "name": "noiz2sa",
+  "what": "A frenetic abstract shooter",
+  "reason": "too complex for kids"
+ },
+ {
+  "id": "com.abagames.rRootage",
+  "keep": false,
+  "category": "",
+  "who": "O",
+  "name": "rRootage",
+  "what": "Defeat autocreated huge battleships",
+  "reason": "violent or war themed"
+ },
+ {
+  "id": "com.adilhanney.ricochlime",
+  "keep": true,
+  "category": "arcade",
+  "who": "B",
+  "name": "Ricochlime",
+  "what": "Bounce shots off walls to pop cute slimes.",
+  "reason": ""
+ },
+ {
+  "id": "com.adilhanney.saber",
+  "keep": false,
+  "category": "",
+  "who": "O",
+  "name": "Saber",
+  "what": "The notes app built for handwriting",
+  "reason": "not a kids learning app"
+ },
+ {
+  "id": "com.adilhanney.super_nonogram",
+  "keep": true,
+  "category": "logic",
+  "who": "O",
+  "name": "Super Nonogram",
+  "what": "Colour in squares from number clues to reveal a picture.",
+  "reason": ""
+ },
+ {
+  "id": "com.adilhanney.timing",
+  "keep": false,
+  "category": "",
+  "who": "O",
+  "name": "Timing Trainer",
+  "what": "Learn to identify sub-second timing intervals",
+  "reason": "not a kids learning app"
+ },
+ {
+  "id": "com.agateau.PixelWheels",
+  "keep": true,
+  "category": "racing",
+  "who": "B",
+  "name": "Pixel Wheels",
+  "what": "Race retro cars around top-down tracks.",
+  "reason": ""
+ },
+ {
+  "id": "com.aresvalley.artemis",
+  "keep": false,
+  "category": "",
+  "who": "O",
+  "name": "Artemis",
+  "what": "The reference for radio signal identification",
+  "reason": "professional science tool"
+ },
+ {
+  "id": "com.blitterstudio.amiberry",
+  "keep": false,
+  "category": "",
+  "who": "O",
+  "name": "Amiberry",
+  "what": "Run classic Amiga software",
+  "reason": "emulator"
+ },
+ {
+  "id": "com.cburch.Logisim",
+  "keep": false,
+  "category": "",
+  "who": "O",
+  "name": "Logisim",
+  "what": "Logisim a graphical tool for desigining and simulating logic circuits",
+  "reason": "duplicate of Logisim-evolution"
+ },
+ {
+  "id": "com.claudiocambra.brickbuster",
+  "keep": true,
+  "category": "arcade",
+  "who": "B",
+  "name": "BrickBuster",
+  "what": "Bounce the ball with a paddle to smash bricks.",
+  "reason": ""
+ },
+ {
+  "id": "com.coeck_studios.Dinonuggys-Journey",
+  "keep": true,
+  "category": "adventure",
+  "who": "B",
+  "name": "Dinonuggy's Journey",
+  "what": "Jump and run through pixel levels as a little dino.",
+  "reason": ""
+ },
+ {
+  "id": "com.dekomote.vermouth",
+  "keep": false,
+  "category": "",
+  "who": "O",
+  "name": "Vermouth",
+  "what": "Launch Windows games on KDE",
+  "reason": "game launcher or store"
+ },
+ {
+  "id": "com.djoffe.gnukem",
+  "keep": false,
+  "category": "",
+  "who": "O",
+  "name": "Dave Gnukem",
+  "what": "Retro-style 2D scrolling platform shooter",
+  "reason": "violent or war themed"
+ },
+ {
+  "id": "com.donhopkins.Micropolis",
+  "keep": true,
+  "category": "build",
+  "who": "O",
+  "name": "Micropolis City",
+  "what": "Plan roads, homes and power to grow a city.",
+  "reason": ""
+ },
+ {
+  "id": "com.dosbox.DOSBox",
+  "keep": false,
+  "category": "",
+  "who": "O",
+  "name": "DOSBox",
+  "what": "Run old DOS applications",
+  "reason": "emulator"
+ },
+ {
+  "id": "com.dosbox_x.DOSBox-X",
+  "keep": false,
+  "category": "",
+  "who": "O",
+  "name": "DOSBox-X",
+  "what": "x86/DOS emulator with sound and graphics",
+  "reason": "emulator"
+ },
+ {
+  "id": "com.eduke32.EDuke32",
+  "keep": false,
+  "category": "",
+  "who": "O",
+  "name": "EDuke32",
+  "what": "Source port of the Build Engine",
+  "reason": "violent or war themed"
+ },
+ {
+  "id": "com.enjoyingfoss.Parlera",
+  "keep": true,
+  "category": "words",
+  "who": "O",
+  "name": "Parlera Party Game",
+  "what": "Describe words for family to guess, like charades.",
+  "reason": ""
+ },
+ {
+  "id": "com.enjoyingfoss.feeel",
+  "keep": false,
+  "category": "",
+  "who": "O",
+  "name": "Feeel",
+  "what": "A simple home workout/exercise app that respects your privacy",
+  "reason": "not a kids learning app"
+ },
+ {
+  "id": "com.exok.Celeste64",
+  "keep": true,
+  "category": "adventure",
+  "who": "O",
+  "name": "Celeste 64",
+  "what": "Climb a snowy mountain in a short 3D platformer.",
+  "reason": ""
+ },
+ {
+  "id": "com.felipekinoshita.Kana",
+  "keep": true,
+  "category": "words",
+  "who": "O",
+  "name": "Kana Japanese",
+  "what": "Learn to read Japanese hiragana and katakana.",
+  "reason": ""
+ },
+ {
+  "id": "com.github.AlizaMedicalImaging.AlizaMS",
+  "keep": false,
+  "category": "",
+  "who": "O",
+  "name": "Aliza MS",
+  "what": "A DICOM viewer",
+  "reason": "professional science tool"
+ },
+ {
+  "id": "com.github.AmatCoder.mednaffe",
+  "keep": false,
+  "category": "",
+  "who": "O",
+  "name": "Mednaffe",
+  "what": "A front-end (GUI) for mednafen emulator (included)",
+  "reason": "emulator"
+ },
+ {
+  "id": "com.github.Rosalie241.RMG",
+  "keep": false,
+  "category": "",
+  "who": "O",
+  "name": "Rosalie's Mupen GUI",
+  "what": "Play Nintendo 64 games easily",
+  "reason": "emulator"
+ },
+ {
+  "id": "com.github._0negal.Viper",
+  "keep": false,
+  "category": "",
+  "who": "O",
+  "name": "Viper",
+  "what": "Viper is a launcher and updater for Northstar, and not much more than.",
+  "reason": "game launcher or store"
+ },
+ {
+  "id": "com.github.appadeia.Taigo",
+  "keep": true,
+  "category": "little",
+  "who": "Y",
+  "name": "Taigo Virtual Pet",
+  "what": "Feed and look after a little virtual pet.",
+  "reason": ""
+ },
+ {
+  "id": "com.github.avojak.paint-spill",
+  "keep": false,
+  "category": "",
+  "who": "O",
+  "name": "Paint Spill",
+  "what": "The color-filling puzzle game",
+  "reason": "duplicate of Flood It"
+ },
+ {
+  "id": "com.github.avojak.warble",
+  "keep": false,
+  "category": "",
+  "who": "O",
+  "name": "Warble",
+  "what": "The word-guessing game",
+  "reason": "duplicate of Blurble"
+ },
+ {
+  "id": "com.github.buddhi1980.mandelbulber2",
+  "keep": false,
+  "category": "",
+  "who": "O",
+  "name": "Mandelbulber2",
+  "what": "Free and open source 3D fractals generator",
+  "reason": "professional science tool"
+ },
+ {
+  "id": "com.github.bvschaik.julius",
+  "keep": false,
+  "category": "",
+  "who": "O",
+  "name": "Julius",
+  "what": "Julius is an open source re-implementation of Caesar III",
+  "reason": "needs original game files"
+ },
+ {
+  "id": "com.github.christianrauch.Jahresarbeit-2003",
+  "keep": false,
+  "category": "",
+  "who": "O",
+  "name": "Jahresarbeit 2003",
+  "what": "Find the largest area of connected squares",
+  "reason": "too tiny or obscure"
+ },
+ {
+  "id": "com.github.cubitect.cubiomes-viewer",
+  "keep": false,
+  "category": "",
+  "who": "O",
+  "name": "Cubiomes Viewer",
+  "what": "Minecraft seed finder and map viewer",
+  "reason": "mod manager or game editor"
+ },
+ {
+  "id": "com.github.flxzt.rnote",
+  "keep": false,
+  "category": "",
+  "who": "O",
+  "name": "Rnote",
+  "what": "Sketch and take handwritten notes",
+  "reason": "not a kids learning app"
+ },
+ {
+  "id": "com.github.hopsan.Hopsan",
+  "keep": false,
+  "category": "",
+  "who": "O",
+  "name": "Hopsan",
+  "what": "A modelling and simulation tool for fluid power and mechatronic syste.",
+  "reason": "professional science tool"
+ },
+ {
+  "id": "com.github.jms55.Sandbox",
+  "keep": true,
+  "category": "physics",
+  "who": "B",
+  "name": "Sandbox Sand Game",
+  "what": "Pour sand, water and fire and watch them mix.",
+  "reason": ""
+ },
+ {
+  "id": "com.github.juzzlin.DustRacing2D",
+  "keep": true,
+  "category": "racing",
+  "who": "B",
+  "name": "Dust Racing 2D",
+  "what": "Race top-down cars against computer drivers.",
+  "reason": ""
+ },
+ {
+  "id": "com.github.k4zmu2a.spacecadetpinball",
+  "keep": true,
+  "category": "arcade",
+  "who": "B",
+  "name": "Space Cadet Pinball",
+  "what": "Play the classic space pinball table.",
+  "reason": ""
+ },
+ {
+  "id": "com.github.keriew.augustus",
+  "keep": false,
+  "category": "",
+  "who": "O",
+  "name": "Augustus",
+  "what": "Augustus is an open source re-implementation of Caesar III with chang.",
+  "reason": "needs original game files"
+ },
+ {
+  "id": "com.github.makhber.Makhber",
+  "keep": false,
+  "category": "",
+  "who": "O",
+  "name": "Makhber",
+  "what": "Visualization and Analysis of Scientific Data",
+  "reason": "professional science tool"
+ },
+ {
+  "id": "com.github.naaando.lyrics",
+  "keep": false,
+  "category": "",
+  "who": "O",
+  "name": "Lyrics",
+  "what": "The beautiful way to sing your songs",
+  "reason": "not a kids learning app"
+ },
+ {
+  "id": "com.github.polymeilex.neothesia",
+  "keep": true,
+  "category": "music",
+  "who": "O",
+  "name": "Neothesia Piano",
+  "what": "Learn songs on piano by following falling notes.",
+  "reason": ""
+ },
+ {
+  "id": "com.github.reds.LogisimEvolution",
+  "keep": true,
+  "category": "coding",
+  "who": "O",
+  "name": "Logisim Logic Circuits",
+  "what": "Build logic gate circuits and watch them work.",
+  "reason": ""
+ },
+ {
+  "id": "com.github.rogercrocker.badabib",
+  "keep": false,
+  "category": "",
+  "who": "O",
+  "name": "Bada Bib!",
+  "what": "View and edit BibTeX entries",
+  "reason": "utility, not a game"
+ },
+ {
+  "id": "com.github.ryanakca.slingshot",
+  "keep": true,
+  "category": "space",
+  "who": "O",
+  "name": "Slingshot Gravity",
+  "what": "Aim shots that curve around planets' gravity.",
+  "reason": ""
+ },
+ {
+  "id": "com.github.sakya.corechess",
+  "keep": false,
+  "category": "",
+  "who": "O",
+  "name": "CoreChess",
+  "what": "Open source chess GUI for chess engines",
+  "reason": "too complex for kids"
+ },
+ {
+  "id": "com.github.scrivanolabs.scrivano",
+  "keep": false,
+  "category": "",
+  "who": "O",
+  "name": "Scrivano for Handwritten No.",
+  "what": "A note-taking application for those who prefer handwriting over typing",
+  "reason": "not a kids learning app"
+ },
+ {
+  "id": "com.github.shonumi.gbe-plus",
+  "keep": false,
+  "category": "",
+  "who": "O",
+  "name": "GB Enhanced+",
+  "what": "Game Boy family emulator",
+  "reason": "emulator"
+ },
+ {
+  "id": "com.github.sixpounder.GameOfLife",
+  "keep": true,
+  "category": "mathplus",
+  "who": "O",
+  "name": "Game of Life",
+  "what": "Draw cells and watch patterns grow by simple rules.",
+  "reason": ""
+ },
+ {
+  "id": "com.github.tmewett.BrogueCE",
+  "keep": true,
+  "category": "adventure",
+  "who": "O",
+  "name": "Brogue Dungeon",
+  "what": "Explore a dungeon turn by turn to find the amulet.",
+  "reason": ""
+ },
+ {
+  "id": "com.github.varnholt.dynablaster_revenge",
+  "keep": true,
+  "category": "arcade",
+  "who": "O",
+  "name": "Dynablaster Bomber",
+  "what": "Drop bombs to clear blocks in a Bomberman maze.",
+  "reason": ""
+ },
+ {
+  "id": "com.github.yucefsourani.albasheer-electronic-quran-browser",
+  "keep": false,
+  "category": "",
+  "who": "O",
+  "name": "albasheer",
+  "what": "Electronic Quran Browser",
+  "reason": "religious text reader"
+ },
+ {
+  "id": "com.gitlab.azymohliad.Qwertone",
+  "keep": true,
+  "category": "music",
+  "who": "B",
+  "name": "Qwertone Keyboard Piano",
+  "what": "Play musical notes using the computer keyboard.",
+  "reason": ""
+ },
+ {
+  "id": "com.gitlab.bitseater.meteo",
+  "keep": false,
+  "category": "",
+  "who": "O",
+  "name": "Meteo",
+  "what": "Know the forecast of the next hours and days with data and maps",
+  "reason": "utility, not a game"
+ },
+ {
+  "id": "com.gitlab.coringao.JAG",
+  "keep": false,
+  "category": "",
+  "who": "O",
+  "name": "JAG",
+  "what": "Arcade and Puzzle 2D Game in which you have to break all the target p.",
+  "reason": "duplicate of Animatch"
+ },
+ {
+  "id": "com.gitlab.tipp10.tipp10",
+  "keep": true,
+  "category": "typing",
+  "who": "O",
+  "name": "Tipp10 Typing Tutor",
+  "what": "Learn touch typing with lessons that adapt to you.",
+  "reason": ""
+ },
+ {
+  "id": "com.holypangolin.Animatch",
+  "keep": true,
+  "category": "shapes",
+  "who": "B",
+  "name": "Animatch",
+  "what": "Swap cute animals to match three in a row.",
+  "reason": ""
+ },
+ {
+  "id": "com.howlingmoonsoftware.CrayonBall",
+  "keep": false,
+  "category": "",
+  "who": "O",
+  "name": "Crayon Ball",
+  "what": "A fast paced match-4 puzzler",
+  "reason": "duplicate of Animatch/OceanPop"
+ },
+ {
+  "id": "com.hylianmodding.modloader64",
+  "keep": false,
+  "category": "",
+  "who": "O",
+  "name": "ModLoader64",
+  "what": "ModLoader64 is a network capable mod loading system for Nintendo 64 g.",
+  "reason": "emulator"
+ },
+ {
+  "id": "com.identicalsoftware.anagramarama",
+  "keep": true,
+  "category": "words",
+  "who": "O",
+  "name": "Anagramarama",
+  "what": "Make as many words as you can from jumbled letters.",
+  "reason": ""
+ },
+ {
+  "id": "com.infochunk.OpenMadoola",
+  "keep": false,
+  "category": "",
+  "who": "O",
+  "name": "OpenMadoola",
+  "what": "Wing of Madoola reimplementation",
+  "reason": "needs original game files"
+ },
+ {
+  "id": "com.inventwithpython.flippy",
+  "keep": true,
+  "category": "board",
+  "who": "B",
+  "name": "Flippy Reversi",
+  "what": "Flip discs to your colour in a game of Reversi.",
+  "reason": ""
+ },
+ {
+  "id": "com.jaquadro.NBTExplorer",
+  "keep": false,
+  "category": "",
+  "who": "O",
+  "name": "NBTExplorer",
+  "what": "A graphical NBT editor for all Minecraft NBT data sources",
+  "reason": "mod manager or game editor"
+ },
+ {
+  "id": "com.kalbareader.Kalba",
+  "keep": false,
+  "category": "",
+  "who": "O",
+  "name": "Kalba",
+  "what": "Seamlessly integrate media consumption, getting definitions, and addi.",
+  "reason": "not a kids learning app"
+ },
+ {
+  "id": "com.kavilgroup.gelectrical",
+  "keep": false,
+  "category": "",
+  "who": "O",
+  "name": "GElectrical",
+  "what": "Electrical distribution network design and analysis",
+  "reason": "professional science tool"
+ },
+ {
+  "id": "com.ktechpit.glate",
+  "keep": false,
+  "category": "",
+  "who": "O",
+  "name": "Glate",
+  "what": "Offline translator, text to speech",
+  "reason": "utility, not a game"
+ },
+ {
+  "id": "com.lixgame.Lix",
+  "keep": true,
+  "category": "logic",
+  "who": "O",
+  "name": "Lix Lemmings Puzzles",
+  "what": "Give jobs to walkers to guide them safely home.",
+  "reason": ""
+ },
+ {
+  "id": "com.moonlight_stream.Moonlight",
+  "keep": false,
+  "category": "",
+  "who": "O",
+  "name": "Moonlight",
+  "what": "Stream games and other applications from another PC running Sunshine.",
+  "reason": "online or account needed"
+ },
+ {
+  "id": "com.outerwildsmods.owmods_gui",
+  "keep": false,
+  "category": "",
+  "who": "O",
+  "name": "Outer Wilds Mod Manager",
+  "what": "Install and run Outer Wilds mods",
+  "reason": "mod manager or game editor"
+ },
+ {
+  "id": "com.oyajun.ColorCode",
+  "keep": false,
+  "category": "",
+  "who": "O",
+  "name": "Color Code",
+  "what": "Color Code to Resistance Value",
+  "reason": "utility, not a game"
+ },
+ {
+  "id": "com.remnantsoftheprecursors.ROTP",
+  "keep": true,
+  "category": "strategy",
+  "who": "O",
+  "name": "Remnants Galaxy",
+  "what": "Explore and grow a space empire, turn by turn.",
+  "reason": ""
+ },
+ {
+  "id": "com.retrodev.blastem",
+  "keep": false,
+  "category": "",
+  "who": "O",
+  "name": "Blastem",
+  "what": "A Sega Mega Drive/Genesis and Master System emulator",
+  "reason": "emulator"
+ },
+ {
+  "id": "com.revolutionarygamesstudio.ThriveLauncher",
+  "keep": true,
+  "category": "chembio",
+  "who": "O",
+  "name": "Thrive Evolution",
+  "what": "Evolve a tiny microbe into a new species.",
+  "reason": ""
+ },
+ {
+  "id": "com.serial_studio.Serial-Studio",
+  "keep": false,
+  "category": "",
+  "who": "O",
+  "name": "Serial Studio",
+  "what": "Visualize embedded device data",
+  "reason": "professional science tool"
+ },
+ {
+  "id": "com.sigmyne.crush",
+  "keep": false,
+  "category": "",
+  "who": "O",
+  "name": "CRUSH",
+  "what": "Data reduction and imaging for select astronomical cameras",
+  "reason": "professional science tool"
+ },
+ {
+  "id": "com.simulide.simulide",
+  "keep": true,
+  "category": "physics",
+  "who": "O",
+  "name": "SimulIDE Circuits",
+  "what": "Build electronic circuits and see LEDs light up.",
+  "reason": ""
+ },
+ {
+  "id": "com.sleepfiles.OSCAR",
+  "keep": false,
+  "category": "",
+  "who": "O",
+  "name": "OSCAR",
+  "what": "The Open Source CPAP Analysis Reporter",
+  "reason": "professional science tool"
+ },
+ {
+  "id": "com.slugchess.SlugChess",
+  "keep": false,
+  "category": "",
+  "who": "O",
+  "name": "SlugChess",
+  "what": "Chess with Fog-of-War and shuffled officers",
+  "reason": "online or account needed"
+ },
+ {
+  "id": "com.steamgriddb.SGDBoop",
+  "keep": false,
+  "category": "",
+  "who": "O",
+  "name": "SGDBoop",
+  "what": "Apply SteamGridDB assets to Steam",
+  "reason": "game launcher or store"
+ },
+ {
+  "id": "com.supermodel3.Supermodel",
+  "keep": false,
+  "category": "",
+  "who": "O",
+  "name": "Supermodel",
+  "what": "A Sega Model 3 Arcade Emulator",
+  "reason": "emulator"
+ },
+ {
+  "id": "com.tercad.tlum",
+  "keep": false,
+  "category": "",
+  "who": "O",
+  "name": "Tlum",
+  "what": "Platform-agnostic language learning app",
+  "reason": "not a kids learning app"
+ },
+ {
+  "id": "com.tic80.TIC_80",
+  "keep": false,
+  "category": "",
+  "who": "O",
+  "name": "TIC-80",
+  "what": "Fantasy computer for making, playing and sharing tiny games",
+  "reason": "developer tool"
+ },
+ {
+  "id": "com.tuxpusher.TuxPusher",
+  "keep": false,
+  "category": "",
+  "who": "O",
+  "name": "TuxPusher",
+  "what": "Coin pusher game featuring Tux",
+  "reason": "gambling-style mechanic"
+ },
+ {
+  "id": "com.tuxpusher.TuxPusherAF",
+  "keep": false,
+  "category": "",
+  "who": "O",
+  "name": "TuxPusher & Friends",
+  "what": "515 Unique Prizes + 6 Penguins",
+  "reason": "gambling-style mechanic"
+ },
+ {
+  "id": "com.usebottles.bottles",
+  "keep": false,
+  "category": "",
+  "who": "O",
+  "name": "Bottles",
+  "what": "Run Windows software",
+  "reason": "emulator"
+ },
+ {
+  "id": "com.vba_m.visualboyadvance-m",
+  "keep": false,
+  "category": "",
+  "who": "O",
+  "name": "VisualBoyAdvance-M",
+  "what": "VisualBoyAdvance-M, a high compatibility Gameboy Advance Emulator",
+  "reason": "emulator"
+ },
+ {
+  "id": "com.viewizard.AstroMenace",
+  "keep": false,
+  "category": "",
+  "who": "O",
+  "name": "AstroMenace",
+  "what": "Hardcore 3D space scroll-shooter with spaceship upgrade possibilities",
+  "reason": "violent or war themed"
+ },
+ {
+  "id": "com.voxdsp.AstroImpact",
+  "keep": false,
+  "category": "",
+  "who": "O",
+  "name": "AstroImpact",
+  "what": "A multi-player space game, defend the planet from the incoming astero.",
+  "reason": "too tiny or obscure"
+ },
+ {
+  "id": "com.voxdsp.CubeShooter",
+  "keep": false,
+  "category": "",
+  "who": "O",
+  "name": "CubeShooter",
+  "what": "3D Arcade sTyle shoOter",
+  "reason": "too tiny or obscure"
+ },
+ {
+  "id": "com.voxdsp.PacGal",
+  "keep": false,
+  "category": "",
+  "who": "O",
+  "name": "PAC-GAL",
+  "what": "Feminized PAC-MAN remake",
+  "reason": "too tiny or obscure"
+ },
+ {
+  "id": "com.voxdsp.PoryDrive",
+  "keep": false,
+  "category": "",
+  "who": "O",
+  "name": "PoryDrive",
+  "what": "A car game where you must catch Porygon!",
+  "reason": "too tiny or obscure"
+ },
+ {
+  "id": "com.voxdsp.Snowboarder",
+  "keep": false,
+  "category": "",
+  "who": "O",
+  "name": "Snowboarder",
+  "what": "A 3D simple snowboarding game",
+  "reason": "too tiny or obscure"
+ },
+ {
+  "id": "com.voxdsp.Snowling",
+  "keep": false,
+  "category": "",
+  "who": "O",
+  "name": "Snowling",
+  "what": "A bowling game of luck",
+  "reason": "too tiny or obscure"
+ },
+ {
+  "id": "com.voxdsp.Spaceminer",
+  "keep": false,
+  "category": "",
+  "who": "O",
+  "name": "Spaceminer",
+  "what": "A 3D space mining game",
+  "reason": "too tiny or obscure"
+ },
+ {
+  "id": "com.voxdsp.TempleDriver",
+  "keep": false,
+  "category": "",
+  "who": "O",
+  "name": "Temple Driver",
+  "what": "Terry's 1st Temple",
+  "reason": "horror or dark theme"
+ },
+ {
+  "id": "com.voxdsp.TheCatrooms",
+  "keep": false,
+  "category": "",
+  "who": "O",
+  "name": "The Catrooms",
+  "what": "Liminal Cat Horror",
+  "reason": "horror or dark theme"
+ },
+ {
+  "id": "com.voxdsp.TuxFishing",
+  "keep": false,
+  "category": "",
+  "who": "O",
+  "name": "Tux Fishing",
+  "what": "3D Fishing Game",
+  "reason": "too tiny or obscure"
+ },
+ {
+  "id": "com.voxdsp.TuxScape",
+  "keep": false,
+  "category": "",
+  "who": "O",
+  "name": "TuxScape",
+  "what": "Mythical adventure as Tux!",
+  "reason": "too tiny or obscure"
+ },
+ {
+  "id": "com.voxdsp.TuxScape2",
+  "keep": false,
+  "category": "",
+  "who": "O",
+  "name": "TuxScape2",
+  "what": "SpaceTux adventure",
+  "reason": "too tiny or obscure"
+ },
+ {
+  "id": "com.voxdsp.TuxVsDragon",
+  "keep": false,
+  "category": "",
+  "who": "O",
+  "name": "Tux VS Dragon",
+  "what": "Slay the Red Dragon Tux!",
+  "reason": "too tiny or obscure"
+ },
+ {
+  "id": "com.voxdsp.Tuxocide",
+  "keep": false,
+  "category": "",
+  "who": "O",
+  "name": "Tuxocide",
+  "what": "3D FPS a war rages on in antarctica",
+  "reason": "violent or war themed"
+ },
+ {
+  "id": "com.voxdsp.VoxelPaint",
+  "keep": true,
+  "category": "art",
+  "who": "B",
+  "name": "Voxel Paint 3D",
+  "what": "Build 3D pictures out of coloured blocks.",
+  "reason": ""
+ },
+ {
+  "id": "com.voxdsp.VoxelPaintPro",
+  "keep": false,
+  "category": "",
+  "who": "O",
+  "name": "Voxel Paint Pro",
+  "what": "Paint in 3D using pixel Voxels",
+  "reason": "duplicate of Voxel Paint"
+ },
+ {
+  "id": "com.voxdsp.aigeneratedgame",
+  "keep": false,
+  "category": "",
+  "who": "O",
+  "name": "AI Generated Game",
+  "what": "Save your friends from the ghosts!",
+  "reason": "horror or dark theme"
+ },
+ {
+  "id": "com.vysp3r.ProtonPlus",
+  "keep": false,
+  "category": "",
+  "who": "O",
+  "name": "ProtonPlus",
+  "what": "Manage compatibility tools",
+  "reason": "utility, not a game"
+ },
+ {
+  "id": "com.yutovo.yutovo",
+  "keep": false,
+  "category": "",
+  "who": "O",
+  "name": "Yutovo",
+  "what": "Visual calculator inside a text editor",
+  "reason": "utility, not a game"
+ },
+ {
+  "id": "com.zquestclassic.ZQuest",
+  "keep": false,
+  "category": "",
+  "who": "O",
+  "name": "ZQuest Classic",
+  "what": "Make and play adventure games",
+  "reason": "mod manager or game editor"
+ },
+ {
+  "id": "community.pathofbuilding.PathOfBuilding",
+  "keep": false,
+  "category": "",
+  "who": "O",
+  "name": "Path of Building",
+  "what": "A powerful build planner for Path of Exile",
+  "reason": "utility, not a game"
+ },
+ {
+  "id": "de.billardgl.Billardgl",
+  "keep": true,
+  "category": "racing",
+  "who": "O",
+  "name": "Billiards 3D",
+  "what": "Play pool on a 3D table.",
+  "reason": ""
+ },
+ {
+  "id": "de.desy.constellation",
+  "keep": false,
+  "category": "",
+  "who": "O",
+  "name": "Constellation",
+  "what": "Control and data acquisition system",
+  "reason": "professional science tool"
+ },
+ {
+  "id": "de.halaszovich.PMbrowser",
+  "keep": false,
+  "category": "",
+  "who": "O",
+  "name": "PM browser",
+  "what": "Open, browse and export PM dat files",
+  "reason": "professional science tool"
+ },
+ {
+  "id": "de.informationsanarchistik.teapot.megamichi.duckrun",
+  "keep": true,
+  "category": "little",
+  "who": "Y",
+  "name": "DuckRun",
+  "what": "Hop a duck across the land and collect coins.",
+  "reason": ""
+ },
+ {
+  "id": "de.lernsoftware_filius.Filius",
+  "keep": false,
+  "category": "",
+  "who": "O",
+  "name": "Filius",
+  "what": "Filius is a network simulator for educational purpose",
+  "reason": "developer tool"
+ },
+ {
+  "id": "de.marlam.gencolormap",
+  "keep": false,
+  "category": "",
+  "who": "O",
+  "name": "gencolormap",
+  "what": "Color Map Generator",
+  "reason": "professional science tool"
+ },
+ {
+  "id": "de.marlam.qv",
+  "keep": false,
+  "category": "",
+  "who": "O",
+  "name": "qv (quickview)",
+  "what": "2D Data Visualizer",
+  "reason": "professional science tool"
+ },
+ {
+  "id": "de.nicokimmel.shadowcast-electron",
+  "keep": false,
+  "category": "",
+  "who": "O",
+  "name": "shadowcast-electron",
+  "what": "Shows the videostream of ShadowCast by Genki",
+  "reason": "utility, not a game"
+ },
+ {
+  "id": "de.sesu8642.feudaltactics",
+  "keep": true,
+  "category": "strategy",
+  "who": "O",
+  "name": "Feudal Tactics",
+  "what": "Win islands in short, clever strategy puzzles.",
+  "reason": ""
+ },
+ {
+  "id": "de.til7701.Puzzled",
+  "keep": true,
+  "category": "shapes",
+  "who": "O",
+  "name": "Puzzled Tile Puzzle",
+  "what": "Fit shaped tiles together to fill the board.",
+  "reason": ""
+ },
+ {
+  "id": "de.unifreiburg.ellipticcurve",
+  "keep": false,
+  "category": "",
+  "who": "O",
+  "name": "Elliptic Curve Plotter",
+  "what": "Sketches elliptic curves and allows to experiment with their group law",
+  "reason": "professional science tool"
+ },
+ {
+  "id": "de.wger.flutter",
+  "keep": false,
+  "category": "",
+  "who": "O",
+  "name": "wger",
+  "what": "Fitness and nutrition tracker",
+  "reason": "not a kids learning app"
+ },
+ {
+  "id": "dev.andy128k.Hearts",
+  "keep": true,
+  "category": "board",
+  "who": "O",
+  "name": "Hearts",
+  "what": "Play the Hearts card game against the computer.",
+  "reason": ""
+ },
+ {
+  "id": "dev.ares.ares",
+  "keep": false,
+  "category": "",
+  "who": "O",
+  "name": "ares",
+  "what": "Multi-system console emulation suite",
+  "reason": "emulator"
+ },
+ {
+  "id": "dev.bragefuglseth.Fretboard",
+  "keep": false,
+  "category": "",
+  "who": "O",
+  "name": "Fretboard",
+  "what": "Look up guitar chords",
+  "reason": "utility, not a game"
+ },
+ {
+  "id": "dev.bsnes.bsnes",
+  "keep": false,
+  "category": "",
+  "who": "O",
+  "name": "bsnes",
+  "what": "Super Nintendo emulator",
+  "reason": "emulator"
+ },
+ {
+  "id": "dev.creeperkatze.full-steam-ahead",
+  "keep": false,
+  "category": "",
+  "who": "O",
+  "name": "Full Steam Ahead",
+  "what": "Import all your games into Steam",
+  "reason": "game launcher or store"
+ },
+ {
+  "id": "dev.eden_emu.eden",
+  "keep": false,
+  "category": "",
+  "who": "O",
+  "name": "Eden",
+  "what": "Nintendo Switch emulator",
+  "reason": "emulator"
+ },
+ {
+  "id": "dev.goats.xivlauncher",
+  "keep": false,
+  "category": "",
+  "who": "O",
+  "name": "XIVLauncher",
+  "what": "Custom 3rd-party launcher for a critically acclaimed MMO",
+  "reason": "game launcher or store"
+ },
+ {
+  "id": "dev.invrs.oxide",
+  "keep": false,
+  "category": "",
+  "who": "O",
+  "name": "Oxide",
+  "what": "Blazing fast Modding tool for Linux built with Rust",
+  "reason": "mod manager or game editor"
+ },
+ {
+  "id": "dev.j7126.combat_tracker",
+  "keep": false,
+  "category": "",
+  "who": "O",
+  "name": "Combat Tracker",
+  "what": "A simple combat tracker app for ttrpg games",
+  "reason": "utility, not a game"
+ },
+ {
+  "id": "dev.jamiethalacker.window_painter",
+  "keep": false,
+  "category": "",
+  "who": "O",
+  "name": "Window Painter",
+  "what": "Fill the board with the same colour of paint",
+  "reason": "duplicate of Flood It"
+ },
+ {
+  "id": "dev.mariinkys.Oboete",
+  "keep": false,
+  "category": "",
+  "who": "O",
+  "name": "Oboete",
+  "what": "Flashcards application",
+  "reason": "not a kids learning app"
+ },
+ {
+  "id": "dev.mariinkys.StarryDex",
+  "keep": false,
+  "category": "",
+  "who": "O",
+  "name": "StarryDex",
+  "what": "A Pokédex Application",
+  "reason": "not a kids learning app"
+ },
+ {
+  "id": "dev.mohfy.quizbite",
+  "keep": false,
+  "category": "",
+  "who": "O",
+  "name": "Quizbite",
+  "what": "Create and play quizzes",
+  "reason": "not a kids learning app"
+ },
+ {
+  "id": "dev.mooday.squared",
+  "keep": false,
+  "category": "",
+  "who": "O",
+  "name": "squared",
+  "what": "Try to fill the square with numbers",
+  "reason": "duplicate of Hexkudo"
+ },
+ {
+  "id": "dev.mrquantumoff.mcmodpackmanager",
+  "keep": false,
+  "category": "",
+  "who": "O",
+  "name": "Quadrant for Minecraft",
+  "what": "Manage your mods and modpacks with ease",
+  "reason": "mod manager or game editor"
+ },
+ {
+  "id": "dev.mufeed.Wordbook",
+  "keep": true,
+  "category": "words",
+  "who": "O",
+  "name": "Wordbook Dictionary",
+  "what": "Look up English word meanings and hear them spoken.",
+  "reason": ""
+ },
+ {
+  "id": "dev.project516.titledgames.microwave-man",
+  "keep": false,
+  "category": "",
+  "who": "O",
+  "name": "Microwave Man",
+  "what": "Play as an appliance",
+  "reason": "too tiny or obscure"
+ },
+ {
+  "id": "dev.serwin.AbeRE",
+  "keep": false,
+  "category": "",
+  "who": "O",
+  "name": "Abe RE",
+  "what": "Explore great pyramid",
+  "reason": "too tiny or obscure"
+ },
+ {
+  "id": "dev.stewlab.PortaWar",
+  "keep": false,
+  "category": "",
+  "who": "O",
+  "name": "Porta War",
+  "what": "Welcome to the war of the handhelds!",
+  "reason": "violent or war themed"
+ },
+ {
+  "id": "dev.tchx84.Gameeky",
+  "keep": true,
+  "category": "coding",
+  "who": "B",
+  "name": "Gameeky",
+  "what": "Build little worlds and learn to make games.",
+  "reason": ""
+ },
+ {
+  "id": "dev.ters.Chordcat",
+  "keep": true,
+  "category": "music",
+  "who": "O",
+  "name": "Chordcat Chords",
+  "what": "Play notes on a piano and see the chord's name.",
+  "reason": ""
+ },
+ {
+  "id": "dev.ters.LocalTranslate",
+  "keep": false,
+  "category": "",
+  "who": "O",
+  "name": "LocalTranslate",
+  "what": "Translate text offline",
+  "reason": "utility, not a game"
+ },
+ {
+  "id": "dk.pracedru.Symbolical",
+  "keep": false,
+  "category": "",
+  "who": "O",
+  "name": "Symbolical",
+  "what": "Make math documents with style",
+  "reason": "professional science tool"
+ },
+ {
+  "id": "dk.tangramgames.mrrescue",
+  "keep": true,
+  "category": "arcade",
+  "who": "B",
+  "name": "Mr Rescue Firefighter",
+  "what": "Put out fires and rescue people from buildings.",
+  "reason": ""
+ },
+ {
+  "id": "edu.berkeley.BOINC",
+  "keep": false,
+  "category": "",
+  "who": "O",
+  "name": "BOINC Manager",
+  "what": "Contribute computing power to projects doing research in many scienti.",
+  "reason": "professional science tool"
+ },
+ {
+  "id": "eu.ad5001.LogarithmPlotter",
+  "keep": false,
+  "category": "",
+  "who": "O",
+  "name": "LogarithmPlotter",
+  "what": "Create and edit Bode plots",
+  "reason": "professional science tool"
+ },
+ {
+  "id": "eu.fortysixandtwo.chessclock",
+  "keep": false,
+  "category": "",
+  "who": "O",
+  "name": "Chess Clock",
+  "what": "Time games of over-the-board chess",
+  "reason": "utility, not a game"
+ },
+ {
+  "id": "eu.jumplink.Learn6502",
+  "keep": false,
+  "category": "",
+  "who": "O",
+  "name": "Learn 6502",
+  "what": "Program vintage consoles",
+  "reason": "developer tool"
+ },
+ {
+  "id": "eu.nimmerfort.blackbody",
+  "keep": false,
+  "category": "",
+  "who": "O",
+  "name": "Blackbody",
+  "what": "Inspect thermograms",
+  "reason": "professional science tool"
+ },
+ {
+  "id": "eu.planete_kraus.Tarot",
+  "keep": false,
+  "category": "",
+  "who": "O",
+  "name": "The Amazing Rules Of TAROT",
+  "what": "Play a game of Tarot against the artificial intelligence",
+  "reason": "not English"
+ },
+ {
+  "id": "eu.quelltext.open_chakra_toning",
+  "keep": false,
+  "category": "",
+  "who": "O",
+  "name": "Open Chakra Toning",
+  "what": "Open your chakras with sound",
+  "reason": "not a kids learning app"
+ },
+ {
+  "id": "eu.usdx.UltraStarDeluxe",
+  "keep": false,
+  "category": "",
+  "who": "O",
+  "name": "UltraStar Deluxe",
+  "what": "Karaoke for your PC",
+  "reason": "not a kids learning app"
+ },
+ {
+  "id": "fi.csc.Elmer",
+  "keep": false,
+  "category": "",
+  "who": "O",
+  "name": "Elmer",
+  "what": "Free and open source multiphysical simulation software",
+  "reason": "professional science tool"
+ },
+ {
+  "id": "id.my.ttl.TruckersToolLinux",
+  "keep": false,
+  "category": "",
+  "who": "O",
+  "name": "Truckers Tool Linux",
+  "what": "Manage ATS and ETS2 profiles",
+  "reason": "utility, not a game"
+ },
+ {
+  "id": "im.bernard.Funkcio",
+  "keep": false,
+  "category": "",
+  "who": "O",
+  "name": "Funkcio",
+  "what": "Draw functions from points",
+  "reason": "utility, not a game"
+ },
+ {
+  "id": "in.org.dawn.wikilynx",
+  "keep": true,
+  "category": "words",
+  "who": "O",
+  "name": "wikiLYNX Wiki Race",
+  "what": "Race from one Wikipedia page to another by links.",
+  "reason": ""
+ },
+ {
+  "id": "info.bibletime.BibleTime",
+  "keep": false,
+  "category": "",
+  "who": "O",
+  "name": "BibleTime",
+  "what": "Bible Study Program",
+  "reason": "religious text reader"
+ },
+ {
+  "id": "info.cemu.Cemu",
+  "keep": false,
+  "category": "",
+  "who": "O",
+  "name": "Cemu",
+  "what": "Nintendo Wii U Emulator",
+  "reason": "emulator"
+ },
+ {
+  "id": "io.edcd.EDMarketConnector",
+  "keep": false,
+  "category": "",
+  "who": "O",
+  "name": "E:D Market Connector",
+  "what": "Updates the EDDN with data from your game",
+  "reason": "utility, not a game"
+ },
+ {
+  "id": "io.github.ADG_Foundation.Java-Geometry-Expert",
+  "keep": false,
+  "category": "",
+  "who": "O",
+  "name": "Java Geometry Expert",
+  "what": "Dynamic geometry + automated proofs",
+  "reason": "professional science tool"
+ },
+ {
+  "id": "io.github.ADG_Foundation.gclc",
+  "keep": false,
+  "category": "",
+  "who": "O",
+  "name": "GCLC",
+  "what": "Visualize and explore geometry",
+  "reason": "professional science tool"
+ },
+ {
+  "id": "io.github.AronCalvert.Workouts",
+  "keep": false,
+  "category": "",
+  "who": "O",
+  "name": "Workouts",
+  "what": "Track your gym workouts",
+  "reason": "not a kids learning app"
+ },
+ {
+  "id": "io.github.AshBuk.FingerGo",
+  "keep": false,
+  "category": "",
+  "who": "O",
+  "name": "FingerGo",
+  "what": "Visual touch-typing trainer",
+  "reason": "duplicate of Tipp10"
+ },
+ {
+  "id": "io.github.BlazingHotCode.CircuitSim",
+  "keep": false,
+  "category": "",
+  "who": "O",
+  "name": "CircuitSim",
+  "what": "Design and simulate circuits",
+  "reason": "duplicate of SimulIDE"
+ },
+ {
+  "id": "io.github.Bollos00.LibreMines",
+  "keep": true,
+  "category": "logic",
+  "who": "O",
+  "name": "LibreMines",
+  "what": "Use number clues to find hidden mines.",
+  "reason": ""
+ },
+ {
+  "id": "io.github.CardiJey.schulrechner",
+  "keep": false,
+  "category": "",
+  "who": "O",
+  "name": "Schulrechner",
+  "what": "The calculator you know from school",
+  "reason": "utility, not a game"
+ },
+ {
+  "id": "io.github.DCCXXV.dolm",
+  "keep": true,
+  "category": "logic",
+  "who": "O",
+  "name": "Dolm Lights Out",
+  "what": "Switch all the lights off in as few moves as you can.",
+  "reason": ""
+ },
+ {
+  "id": "io.github.DraqueT.PolyGlot",
+  "keep": false,
+  "category": "",
+  "who": "O",
+  "name": "PolyGlot",
+  "what": "conlang construction toolkit",
+  "reason": "professional science tool"
+ },
+ {
+  "id": "io.github.Faugus.faugus-launcher",
+  "keep": false,
+  "category": "",
+  "who": "O",
+  "name": "Faugus",
+  "what": "A simple and lightweight app for running games using UMU-Launcher",
+  "reason": "game launcher or store"
+ },
+ {
+  "id": "io.github.Foldex.AdwSteamGtk",
+  "keep": false,
+  "category": "",
+  "who": "O",
+  "name": "AdwSteamGtk",
+  "what": "Give Steam the Adwaita treatment",
+  "reason": "game launcher or store"
+ },
+ {
+  "id": "io.github.ForWard_Technologies_LLC.Pylux",
+  "keep": false,
+  "category": "",
+  "who": "O",
+  "name": "Pylux",
+  "what": "Free and Open Source Remote Play Client",
+  "reason": "online or account needed"
+ },
+ {
+  "id": "io.github.GGalya1.RiscvAdventure",
+  "keep": false,
+  "category": "",
+  "who": "O",
+  "name": "RISC-V Adventure",
+  "what": "This is a quest through the layers of computer architecture",
+  "reason": "developer tool"
+ },
+ {
+  "id": "io.github.Geocld.PeaSyo4Desk",
+  "keep": false,
+  "category": "",
+  "who": "O",
+  "name": "PeaSyo4Desk",
+  "what": "PeaSyo4Desk: A simple desktop application for Playstation remote play.",
+  "reason": "online or account needed"
+ },
+ {
+  "id": "io.github.Geocld.XStreamingDesktop",
+  "keep": false,
+  "category": "",
+  "who": "O",
+  "name": "XStreamingDesktop",
+  "what": "XStreaming: Lets you stream Xbox games to your device, supporting Xbo.",
+  "reason": "online or account needed"
+ },
+ {
+  "id": "io.github.GoldenGnu.jEveAssets",
+  "keep": false,
+  "category": "",
+  "who": "O",
+  "name": "jEveAssets",
+  "what": "An out-of-game asset manager for Eve-Online",
+  "reason": "utility, not a game"
+ },
+ {
+  "id": "io.github.Lluciocc.Shapebound",
+  "keep": true,
+  "category": "shapes",
+  "who": "B",
+  "name": "Shapebound",
+  "what": "Fit block shapes together in calm puzzles.",
+  "reason": ""
+ },
+ {
+  "id": "io.github.NickKarpowicz.LightwaveExplorer",
+  "keep": false,
+  "category": "",
+  "who": "O",
+  "name": "Lightwave Explorer",
+  "what": "Easily simulate nonlinear optics",
+  "reason": "professional science tool"
+ },
+ {
+  "id": "io.github.Qalculate.qalculate-qt",
+  "keep": false,
+  "category": "",
+  "who": "O",
+  "name": "Qalculate! (Qt UI)",
+  "what": "Powerful and easy to use calculator",
+  "reason": "duplicate of Qalculate GTK"
+ },
+ {
+  "id": "io.github.Qalculate",
+  "keep": true,
+  "category": "mathplus",
+  "who": "O",
+  "name": "Qalculate Calculator",
+  "what": "Do sums, unit changes and graphs in a calculator.",
+  "reason": ""
+ },
+ {
+  "id": "io.github.Querz.mcaselector",
+  "keep": false,
+  "category": "",
+  "who": "O",
+  "name": "MCA Selector",
+  "what": "Manage Minecraft chunks",
+  "reason": "mod manager or game editor"
+ },
+ {
+  "id": "io.github.Rangi42.polished-map-plusplus",
+  "keep": false,
+  "category": "",
+  "who": "O",
+  "name": "Polished Map++",
+  "what": "Edit pokecrystal maps and tilesets",
+  "reason": "mod manager or game editor"
+ },
+ {
+  "id": "io.github.Rangi42.polished-map",
+  "keep": false,
+  "category": "",
+  "who": "O",
+  "name": "Polished Map",
+  "what": "Edit pokecrystal maps and tilesets",
+  "reason": "mod manager or game editor"
+ },
+ {
+  "id": "io.github.Rangi42.tilemap-studio",
+  "keep": false,
+  "category": "",
+  "who": "O",
+  "name": "Tilemap Studio",
+  "what": "A tilemap editor for Game Boy, Color, Advance, DS, and SNES projects",
+  "reason": "mod manager or game editor"
+ },
+ {
+  "id": "io.github.TeamWheelWizard.WheelWizard",
+  "keep": false,
+  "category": "",
+  "who": "O",
+  "name": "Wheel Wizard",
+  "what": "Mario Kart Wii Mod Manager & Retro Rewind Auto Updater",
+  "reason": "mod manager or game editor"
+ },
+ {
+  "id": "io.github.TheThirdOne.rars",
+  "keep": false,
+  "category": "",
+  "who": "O",
+  "name": "RARS",
+  "what": "RISC-V Assembler and Runtime Simulator",
+  "reason": "developer tool"
+ },
+ {
+  "id": "io.github._0xzer0x.qurancompanion",
+  "keep": false,
+  "category": "",
+  "who": "O",
+  "name": "Quran Companion",
+  "what": "Read and listen to the Quran",
+  "reason": "religious text reader"
+ },
+ {
+  "id": "io.github.accessory.minus_games_gui",
+  "keep": false,
+  "category": "",
+  "who": "O",
+  "name": "Minus Games",
+  "what": "Download, sync and run games",
+  "reason": "game launcher or store"
+ },
+ {
+  "id": "io.github.achetagames.epic_asset_manager",
+  "keep": false,
+  "category": "",
+  "who": "O",
+  "name": "Epic Asset Manager",
+  "what": "Manage your Epic assets",
+  "reason": "mod manager or game editor"
+ },
+ {
+  "id": "io.github.alamahant.Asteria",
+  "keep": false,
+  "category": "",
+  "who": "O",
+  "name": "Asteria",
+  "what": "AI Reads your Birthchart",
+  "reason": "astrology or fortune telling"
+ },
+ {
+  "id": "io.github.alamahant.IChingDiviner",
+  "keep": false,
+  "category": "",
+  "who": "O",
+  "name": "IChingDiviner",
+  "what": "AI reads your IChing",
+  "reason": "astrology or fortune telling"
+ },
+ {
+  "id": "io.github.alamahant.Sadhana",
+  "keep": false,
+  "category": "",
+  "who": "O",
+  "name": "Sadhana",
+  "what": "A digital shrine and practice tracker",
+  "reason": "astrology or fortune telling"
+ },
+ {
+  "id": "io.github.alamahant.TarotCaster",
+  "keep": false,
+  "category": "",
+  "who": "O",
+  "name": "TarotCaster",
+  "what": "Cast in Style",
+  "reason": "astrology or fortune telling"
+ },
+ {
+  "id": "io.github.appoutlet.GameOutlet",
+  "keep": false,
+  "category": "",
+  "who": "O",
+  "name": "GameOutlet",
+  "what": "Find the best prices on PC games",
+  "reason": "game launcher or store"
+ },
+ {
+  "id": "io.github.archisman_panigrahi.QuickBib",
+  "keep": false,
+  "category": "",
+  "who": "O",
+  "name": "QuickBib",
+  "what": "Quickly get BibTeX from a DOI",
+  "reason": "utility, not a game"
+ },
+ {
+  "id": "io.github.archisman_panigrahi.wombat",
+  "keep": false,
+  "category": "",
+  "who": "O",
+  "name": "Wombat",
+  "what": "Unit aware scientific calculator",
+  "reason": "utility, not a game"
+ },
+ {
+  "id": "io.github.astralvixen.geforce-infinity",
+  "keep": false,
+  "category": "",
+  "who": "O",
+  "name": "GeForce Infinity",
+  "what": "Next-gen GeForce NOW application",
+  "reason": "online or account needed"
+ },
+ {
+  "id": "io.github.athanor_dev.athanor-launcher",
+  "keep": false,
+  "category": "",
+  "who": "O",
+  "name": "Athanor",
+  "what": "Launch RPG Maker Game",
+  "reason": "game launcher or store"
+ },
+ {
+  "id": "io.github.babaissarkar.ssplot",
+  "keep": false,
+  "category": "",
+  "who": "O",
+  "name": "SSPlot",
+  "what": "Simple plotting utility and numerical simulator",
+  "reason": "professional science tool"
+ },
+ {
+  "id": "io.github.basshift.Recall",
+  "keep": true,
+  "category": "memory",
+  "who": "B",
+  "name": "Recall Memory",
+  "what": "Remember patterns that get harder as you go.",
+  "reason": ""
+ },
+ {
+  "id": "io.github.benini.scid",
+  "keep": false,
+  "category": "",
+  "who": "O",
+  "name": "SCID",
+  "what": "A chess database application",
+  "reason": "too complex for kids"
+ },
+ {
+  "id": "io.github.benjamimgois.goverlay",
+  "keep": false,
+  "category": "",
+  "who": "O",
+  "name": "Goverlay",
+  "what": "Configure gaming overlays",
+  "reason": "utility, not a game"
+ },
+ {
+  "id": "io.github.berarma.Oversteer",
+  "keep": false,
+  "category": "",
+  "who": "O",
+  "name": "Oversteer",
+  "what": "A steering wheel manager",
+  "reason": "utility, not a game"
+ },
+ {
+  "id": "io.github.bommbomm34.latindefense",
+  "keep": false,
+  "category": "",
+  "who": "O",
+  "name": "Latin Defense",
+  "what": "Expand your own Roman Empire!",
+  "reason": "too tiny or obscure"
+ },
+ {
+  "id": "io.github.bothlab.omerewriter",
+  "keep": false,
+  "category": "",
+  "who": "O",
+  "name": "OME Rewriter",
+  "what": "View and rewrite OME-TIFF metadata",
+  "reason": "professional science tool"
+ },
+ {
+  "id": "io.github.bothlab.pomidaq",
+  "keep": false,
+  "category": "",
+  "who": "O",
+  "name": "PoMiDAQ",
+  "what": "View and record videos from UCLA Miniscopes",
+  "reason": "professional science tool"
+ },
+ {
+  "id": "io.github.carterbox.Electricity_Clock",
+  "keep": false,
+  "category": "",
+  "who": "O",
+  "name": "Electricity Clock",
+  "what": "Monitor electricity rates",
+  "reason": "utility, not a game"
+ },
+ {
+  "id": "io.github.chimi70.cosmic-expansion",
+  "keep": false,
+  "category": "",
+  "who": "O",
+  "name": "Cosmic Expansion",
+  "what": "A space 2D shooter game",
+  "reason": "too tiny or obscure"
+ },
+ {
+  "id": "io.github.chnapy.pkvault",
+  "keep": false,
+  "category": "",
+  "who": "O",
+  "name": "PKVault",
+  "what": "Pokémon hub for your games",
+  "reason": "mod manager or game editor"
+ },
+ {
+  "id": "io.github.denzilferreira.asteroid_shooter",
+  "keep": false,
+  "category": "",
+  "who": "O",
+  "name": "Asteroid Shooter",
+  "what": "Co-op space survival",
+  "reason": "too tiny or obscure"
+ },
+ {
+  "id": "io.github.diegoivan.GaticTacToe",
+  "keep": true,
+  "category": "board",
+  "who": "Y",
+  "name": "GaticTacToe",
+  "what": "Play noughts and crosses with someone at home.",
+  "reason": ""
+ },
+ {
+  "id": "io.github.divverent.aaaaxy",
+  "keep": true,
+  "category": "adventure",
+  "who": "O",
+  "name": "AAAAXY",
+  "what": "Explore a puzzle world where space bends.",
+  "reason": ""
+ },
+ {
+  "id": "io.github.dlippok.photometric-viewer",
+  "keep": false,
+  "category": "",
+  "who": "O",
+  "name": "Photometry",
+  "what": "View photometric files",
+  "reason": "professional science tool"
+ },
+ {
+  "id": "io.github.dtsudo.ChessCompStompWithHacks",
+  "keep": true,
+  "category": "board",
+  "who": "O",
+  "name": "Chess Comp Stomp",
+  "what": "Beat a chess computer using fun power-ups.",
+  "reason": ""
+ },
+ {
+  "id": "io.github.dtsudo.SymbiosisChess",
+  "keep": false,
+  "category": "",
+  "who": "O",
+  "name": "Symbiosis Chess",
+  "what": "Partner with Stockfish",
+  "reason": "too complex for kids"
+ },
+ {
+  "id": "io.github.dtsudo.TuxPlanetSpeedrunAnyPercent",
+  "keep": true,
+  "category": "adventure",
+  "who": "O",
+  "name": "Tux Planet Speedrun",
+  "what": "Run and jump Tux through ten quick levels.",
+  "reason": ""
+ },
+ {
+  "id": "io.github.dummerle.rare",
+  "keep": false,
+  "category": "",
+  "who": "O",
+  "name": "Rare",
+  "what": "Games launcher for Epic Games Store",
+  "reason": "game launcher or store"
+ },
+ {
+  "id": "io.github.eduszesz.Evangelion",
+  "keep": false,
+  "category": "",
+  "who": "O",
+  "name": "Evangelion",
+  "what": "A tactical stealth roguelike game",
+  "reason": "violent or war themed"
+ },
+ {
+  "id": "io.github.elasota.aerofoil",
+  "keep": true,
+  "category": "arcade",
+  "who": "B",
+  "name": "Aerofoil Paper Plane",
+  "what": "Glide a paper plane through rooms on air vents.",
+  "reason": ""
+ },
+ {
+  "id": "io.github.electronstudio.WeylusCommunityEdition",
+  "keep": false,
+  "category": "",
+  "who": "O",
+  "name": "Weylus Community Edition",
+  "what": "Use your tablet as graphic tablet/touch screen on your computer",
+  "reason": "utility, not a game"
+ },
+ {
+  "id": "io.github.essentialist_app.essentialist",
+  "keep": false,
+  "category": "",
+  "who": "O",
+  "name": "Essentialist",
+  "what": "Flashcards for notes in Markdown",
+  "reason": "not a kids learning app"
+ },
+ {
+  "id": "io.github.fastrizwaan.WineZGUI",
+  "keep": false,
+  "category": "",
+  "who": "O",
+  "name": "WineZGUI",
+  "what": "Wine GUI using Zenity",
+  "reason": "emulator"
+ },
+ {
+  "id": "io.github.fezlight.mine4ease",
+  "keep": false,
+  "category": "",
+  "who": "O",
+  "name": "Mine4Ease",
+  "what": "Multi-instance Minecraft launcher",
+  "reason": "game launcher or store"
+ },
+ {
+  "id": "io.github.finefindus.Hieroglyphic",
+  "keep": false,
+  "category": "",
+  "who": "O",
+  "name": "Hieroglyphic",
+  "what": "Find LaTeX and Typst symbols",
+  "reason": "professional science tool"
+ },
+ {
+  "id": "io.github.garglk.Gargoyle",
+  "keep": false,
+  "category": "",
+  "who": "O",
+  "name": "Gargoyle",
+  "what": "An Interactive Fiction Player",
+  "reason": "game launcher or store"
+ },
+ {
+  "id": "io.github.garrett_webb.terminalpolyominos",
+  "keep": false,
+  "category": "",
+  "who": "O",
+  "name": "terminalpolyominos",
+  "what": "Polyomino stacking game",
+  "reason": "too tiny or obscure"
+ },
+ {
+  "id": "io.github.glaumar.QRookie",
+  "keep": false,
+  "category": "",
+  "who": "O",
+  "name": "QRookie",
+  "what": "Download and install Quest games",
+  "reason": "game launcher or store"
+ },
+ {
+  "id": "io.github.gopher64.gopher64",
+  "keep": false,
+  "category": "",
+  "who": "O",
+  "name": "Gopher64",
+  "what": "Highly compatible N64 emulator, built-in netplay",
+  "reason": "emulator"
+ },
+ {
+  "id": "io.github.hafmed.Basic-Numerical-Methods-qml",
+  "keep": false,
+  "category": "",
+  "who": "O",
+  "name": "Basic Numerical Methods",
+  "what": "Didactic application to aid students in learning Numerical Methods;",
+  "reason": "professional science tool"
+ },
+ {
+  "id": "io.github.hafmed.Hydraulics-Channel-GVF",
+  "keep": false,
+  "category": "",
+  "who": "O",
+  "name": "Hydraulics Channel GVF",
+  "what": "Application used to compute water surface profiles in a prismatic cha.",
+  "reason": "professional science tool"
+ },
+ {
+  "id": "io.github.hafmed.TP-Labo-Hyd",
+  "keep": false,
+  "category": "",
+  "who": "O",
+  "name": "Fluid Mechanics Lab Calc.",
+  "what": "Application provides calculation in practical works in fluid mechanic.",
+  "reason": "professional science tool"
+ },
+ {
+  "id": "io.github.hafmed.Thakir-Prayer-Times",
+  "keep": false,
+  "category": "",
+  "who": "O",
+  "name": "Thakir Prayer Times",
+  "what": "A desktop application to calculate prayer times for Algeria cities an.",
+  "reason": "religious text reader"
+ },
+ {
+  "id": "io.github.hafmed.Water-Hammer-Simulation",
+  "keep": false,
+  "category": "",
+  "who": "O",
+  "name": "Water Hammer Simulation",
+  "what": "This application uses different numerical methods to simulate the Wat.",
+  "reason": "professional science tool"
+ },
+ {
+  "id": "io.github.hamza_algohary.Coulomb",
+  "keep": false,
+  "category": "",
+  "who": "O",
+  "name": "Coulomb",
+  "what": "Electronic circuit simulator",
+  "reason": "duplicate of SimulIDE"
+ },
+ {
+  "id": "io.github.heathcliff26.go-minesweeper",
+  "keep": false,
+  "category": "",
+  "who": "O",
+  "name": "go-minesweeper",
+  "what": "A minesweeper game",
+  "reason": "duplicate of LibreMines"
+ },
+ {
+  "id": "io.github.hedge_dev.hedgemodmanager",
+  "keep": false,
+  "category": "",
+  "who": "O",
+  "name": "Hedge Mod Manager",
+  "what": "Manage mods for Sonic games",
+  "reason": "mod manager or game editor"
+ },
+ {
+  "id": "io.github.hepfnepf.blutfest",
+  "keep": false,
+  "category": "",
+  "who": "O",
+  "name": "Blutfest",
+  "what": "Fight for survival using items, perks and weapons",
+  "reason": "violent or war themed"
+ },
+ {
+  "id": "io.github.herve4m.Hexkudo",
+  "keep": true,
+  "category": "logic",
+  "who": "O",
+  "name": "Hexkudo Number Path",
+  "what": "Join numbers in order to make one path.",
+  "reason": ""
+ },
+ {
+  "id": "io.github.hihebark.QuranReader",
+  "keep": false,
+  "category": "",
+  "who": "O",
+  "name": "Quran Reader",
+  "what": "Read and browse the Holy Quran",
+  "reason": "religious text reader"
+ },
+ {
+  "id": "io.github.hmlendea.geforcenow-electron",
+  "keep": false,
+  "category": "",
+  "who": "O",
+  "name": "GeForce NOW Electron",
+  "what": "Unofficial GeForce NOW application written in Electron",
+  "reason": "online or account needed"
+ },
+ {
+  "id": "io.github.hoisasa.SharksEmpire-English",
+  "keep": false,
+  "category": "",
+  "who": "O",
+  "name": "Sharks Empire: English",
+  "what": "Learn vocabulary with flashcards",
+  "reason": "not a kids learning app"
+ },
+ {
+  "id": "io.github.huderlem.porymap",
+  "keep": false,
+  "category": "",
+  "who": "O",
+  "name": "Porymap",
+  "what": "A map editor for the Pokémon generation 3 decompilation projects",
+  "reason": "mod manager or game editor"
+ },
+ {
+  "id": "io.github.hugomg.xjump-sdl",
+  "keep": true,
+  "category": "arcade",
+  "who": "O",
+  "name": "Xjump",
+  "what": "Jump up falling platforms as high as you can.",
+  "reason": ""
+ },
+ {
+  "id": "io.github.iSlammedMyKindle.godotGem",
+  "keep": false,
+  "category": "",
+  "who": "O",
+  "name": "godotGem",
+  "what": "Controller client to emulate an xbox360 controller for windows",
+  "reason": "utility, not a game"
+ },
+ {
+  "id": "io.github.ihhub.Fheroes2",
+  "keep": false,
+  "category": "",
+  "who": "O",
+  "name": "fheroes2",
+  "what": "fheroes2 is a recreation of the Heroes of Might and Magic II game eng.",
+  "reason": "needs original game files"
+ },
+ {
+  "id": "io.github.iionel.Visu",
+  "keep": false,
+  "category": "",
+  "who": "O",
+  "name": "Visu",
+  "what": "Interactive algorithm and data structure visualizer",
+  "reason": "developer tool"
+ },
+ {
+  "id": "io.github.ilius.pyglossary",
+  "keep": false,
+  "category": "",
+  "who": "O",
+  "name": "PyGlossary",
+  "what": "A tool for converting dictionary files aka glossaries.",
+  "reason": "utility, not a game"
+ },
+ {
+  "id": "io.github.josephmawa.Egghead",
+  "keep": false,
+  "category": "",
+  "who": "O",
+  "name": "Egghead",
+  "what": "Learn while having fun",
+  "reason": "duplicate of Trivia Quiz"
+ },
+ {
+  "id": "io.github.josephmawa.EncodingExplorer",
+  "keep": false,
+  "category": "",
+  "who": "O",
+  "name": "Encoding Explorer",
+  "what": "Transform characters into binary",
+  "reason": "utility, not a game"
+ },
+ {
+  "id": "io.github.josephmawa.SpellingBee",
+  "keep": true,
+  "category": "words",
+  "who": "O",
+  "name": "Spelling Bee",
+  "what": "Make English words from seven letters.",
+  "reason": ""
+ },
+ {
+  "id": "io.github.julian_hochhaus.LG4X_V2",
+  "keep": false,
+  "category": "",
+  "who": "O",
+  "name": "LG4X-V2",
+  "what": "Python package for XPS curve fitting analysis",
+  "reason": "professional science tool"
+ },
+ {
+  "id": "io.github.kaschpal.timetable",
+  "keep": false,
+  "category": "",
+  "who": "O",
+  "name": "Timetable",
+  "what": "A calendar/planner for teachers and maybe students",
+  "reason": "not a kids learning app"
+ },
+ {
+  "id": "io.github.kovzol.geogebra-discovery",
+  "keep": true,
+  "category": "mathplus",
+  "who": "O",
+  "name": "GeoGebra Geometry",
+  "what": "Draw shapes and graphs and explore geometry.",
+  "reason": ""
+ },
+ {
+  "id": "io.github.ksharindam.chemcanvas",
+  "keep": false,
+  "category": "",
+  "who": "O",
+  "name": "ChemCanvas",
+  "what": "Chemical structure drawing tool",
+  "reason": "professional science tool"
+ },
+ {
+  "id": "io.github.kyuyrii.meganimus",
+  "keep": false,
+  "category": "",
+  "who": "O",
+  "name": "Meganimus",
+  "what": "A game shortcut creator.",
+  "reason": "game launcher or store"
+ },
+ {
+  "id": "io.github.kyuyrii.zordeer",
+  "keep": false,
+  "category": "",
+  "who": "O",
+  "name": "Zordeer",
+  "what": "A simple Qt game launcher",
+  "reason": "game launcher or store"
+ },
+ {
+  "id": "io.github.labsquare.CutePeaks",
+  "keep": false,
+  "category": "",
+  "who": "O",
+  "name": "CutePeaks",
+  "what": "Standalone Sanger trace viewer",
+  "reason": "professional science tool"
+ },
+ {
+  "id": "io.github.laserlicht.TowerOops",
+  "keep": false,
+  "category": "",
+  "who": "O",
+  "name": "Tower Oops!",
+  "what": "A modern GTK4 port of the classic \"Crazy Towers\" puzzle game.",
+  "reason": "too tiny or obscure"
+ },
+ {
+  "id": "io.github.lawstorant.boxflat",
+  "keep": false,
+  "category": "",
+  "who": "O",
+  "name": "Boxflat",
+  "what": "Configure Moza Racing hardware",
+  "reason": "utility, not a game"
+ },
+ {
+  "id": "io.github.leolost2605.gradebook",
+  "keep": false,
+  "category": "",
+  "who": "O",
+  "name": "Gradebook",
+  "what": "Keep track of your grades",
+  "reason": "not a kids learning app"
+ },
+ {
+  "id": "io.github.lethal_guitar.RigelEngine",
+  "keep": false,
+  "category": "",
+  "who": "O",
+  "name": "RigelEngine",
+  "what": "A modern re-implementation of the classic DOS game Duke Nukem II",
+  "reason": "needs original game files"
+ },
+ {
+  "id": "io.github.letslearn_app.letslearn",
+  "keep": false,
+  "category": "",
+  "who": "O",
+  "name": "Letslearn",
+  "what": "A opensource note application with tidy look",
+  "reason": "not a kids learning app"
+ },
+ {
+  "id": "io.github.lincity_ng.lincity-ng",
+  "keep": true,
+  "category": "build",
+  "who": "O",
+  "name": "LinCity-NG",
+  "what": "Build a city that feeds, powers and grows itself.",
+  "reason": ""
+ },
+ {
+  "id": "io.github.lloura.DuelPy",
+  "keep": false,
+  "category": "",
+  "who": "O",
+  "name": "Duel!",
+  "what": "Epic hand-game duels",
+  "reason": "too tiny or obscure"
+ },
+ {
+  "id": "io.github.lluciocc.Vish",
+  "keep": false,
+  "category": "",
+  "who": "O",
+  "name": "Vish",
+  "what": "Visual Bash Editor",
+  "reason": "developer tool"
+ },
+ {
+  "id": "io.github.loot.loot",
+  "keep": false,
+  "category": "",
+  "who": "O",
+  "name": "LOOT",
+  "what": "Modding utility for Starfield and some Elder Scrolls and Fallout games",
+  "reason": "mod manager or game editor"
+ },
+ {
+  "id": "io.github.lxndr.gswatcher",
+  "keep": false,
+  "category": "",
+  "who": "O",
+  "name": "Game Server Watcher",
+  "what": "Monitor and admin game servers",
+  "reason": "utility, not a game"
+ },
+ {
+  "id": "io.github.meypod.al-quran",
+  "keep": false,
+  "category": "",
+  "who": "O",
+  "name": "Al-Quran - Simple",
+  "what": "A simple open-source Quran reader",
+  "reason": "religious text reader"
+ },
+ {
+  "id": "io.github.mimoguz.TriPeaks-GDX",
+  "keep": false,
+  "category": "",
+  "who": "O",
+  "name": "TriPeaks",
+  "what": "A Tri Peaks solitaire game",
+  "reason": "duplicate of TriPeaks NEUE"
+ },
+ {
+  "id": "io.github.mimoguz.tripeaks_neue",
+  "keep": true,
+  "category": "board",
+  "who": "O",
+  "name": "TriPeaks Solitaire",
+  "what": "Clear three peaks of cards one higher or lower.",
+  "reason": ""
+ },
+ {
+  "id": "io.github.mki1967.mki3dgame",
+  "keep": false,
+  "category": "",
+  "who": "O",
+  "name": "MKI3D Game",
+  "what": "A simple OpenGL game of searching for tokens in 3D stages",
+  "reason": "too tiny or obscure"
+ },
+ {
+  "id": "io.github.mlm_games.asteroids_revenge",
+  "keep": false,
+  "category": "",
+  "who": "O",
+  "name": "Asteroids Revenge",
+  "what": "Evade lasers as an enigmatic entity",
+  "reason": "violent or war themed"
+ },
+ {
+  "id": "io.github.mlm_games.cavern-cravers",
+  "keep": false,
+  "category": "",
+  "who": "O",
+  "name": "Cavern Cravers",
+  "what": "A roguelike turn-based virtual board game",
+  "reason": "too tiny or obscure"
+ },
+ {
+  "id": "io.github.mlm_games.free-the-bugs",
+  "keep": false,
+  "category": "",
+  "who": "O",
+  "name": "FreeTheBugs",
+  "what": "A short game on fixing java bugs",
+  "reason": "developer tool"
+ },
+ {
+  "id": "io.github.mlm_games.plutonic",
+  "keep": true,
+  "category": "shapes",
+  "who": "B",
+  "name": "Plutonic Planet Merge",
+  "what": "Drop planets so matching ones merge into bigger ones.",
+  "reason": ""
+ },
+ {
+  "id": "io.github.mmp.Vice",
+  "keep": false,
+  "category": "",
+  "who": "O",
+  "name": "Vice",
+  "what": "Air Traffic Control Simulator",
+  "reason": "too complex for kids"
+ },
+ {
+  "id": "io.github.mrmyhuang.cbetar2",
+  "keep": false,
+  "category": "",
+  "who": "O",
+  "name": "CBETA 電子佛典閱讀器2(非官方)",
+  "what": "[中文] 一款電子佛典閱讀器，使用 CBETA APIs。[EN] A Buddhist text reader using CBETA.",
+  "reason": "not English"
+ },
+ {
+  "id": "io.github.mrstickypiston.stickyhours",
+  "keep": false,
+  "category": "",
+  "who": "O",
+  "name": "Sticky Hours",
+  "what": "Easily find common schedule gaps",
+  "reason": "utility, not a game"
+ },
+ {
+  "id": "io.github.msx80.DoorsOfDoomOmicron",
+  "keep": false,
+  "category": "",
+  "who": "O",
+  "name": "Doors of Doom",
+  "what": "Adventure into the dungeon of infinite doors! Behind each, a monster.",
+  "reason": "violent or war themed"
+ },
+ {
+  "id": "io.github.msx80.turnsofwar",
+  "keep": true,
+  "category": "strategy",
+  "who": "O",
+  "name": "Turns of War",
+  "what": "Move pixel armies across a map in turn-based battles.",
+  "reason": ""
+ },
+ {
+  "id": "io.github.myst6re.makoureactor",
+  "keep": false,
+  "category": "",
+  "who": "O",
+  "name": "Makou Reactor",
+  "what": "A Field Editor for Final Fantasy VII",
+  "reason": "mod manager or game editor"
+ },
+ {
+  "id": "io.github.nacho.mundi",
+  "keep": true,
+  "category": "geo",
+  "who": "B",
+  "name": "Mundi Geography",
+  "what": "Learn countries, flags and capitals by quiz.",
+  "reason": ""
+ },
+ {
+  "id": "io.github.nacho.teclas",
+  "keep": true,
+  "category": "typing",
+  "who": "O",
+  "name": "Teclas Typing",
+  "what": "Practise touch typing with simple lessons.",
+  "reason": ""
+ },
+ {
+  "id": "io.github.narunlifescience.AlphaPlot",
+  "keep": false,
+  "category": "",
+  "who": "O",
+  "name": "AlphaPlot",
+  "what": "AlphaPlot is a free application for Scientific Data Analysis and Visu.",
+  "reason": "professional science tool"
+ },
+ {
+  "id": "io.github.nearinfinitybrowser.nearinfinity",
+  "keep": false,
+  "category": "",
+  "who": "O",
+  "name": "Near Infinity",
+  "what": "Infinity Engine Resource Editor",
+  "reason": "mod manager or game editor"
+ },
+ {
+  "id": "io.github.neil_morrison44.pocket-sync",
+  "keep": false,
+  "category": "",
+  "who": "O",
+  "name": "Pocket Sync",
+  "what": "A GUI to do stuff with the Analogue Pocket",
+  "reason": "utility, not a game"
+ },
+ {
+  "id": "io.github.nelson_lang.Nelson",
+  "keep": false,
+  "category": "",
+  "who": "O",
+  "name": "Nelson",
+  "what": "Extensible and Modern numerical computing environment",
+  "reason": "professional science tool"
+ },
+ {
+  "id": "io.github.nest_desktop.nest-desktop",
+  "keep": false,
+  "category": "",
+  "who": "O",
+  "name": "NEST Desktop",
+  "what": "Simulate spiking neuronal networks",
+  "reason": "professional science tool"
+ },
+ {
+  "id": "io.github.nokse22.Exhibit",
+  "keep": false,
+  "category": "",
+  "who": "O",
+  "name": "Exhibit",
+  "what": "Preview your 3D models",
+  "reason": "professional science tool"
+ },
+ {
+  "id": "io.github.nokse22.trivia-quiz",
+  "keep": true,
+  "category": "words",
+  "who": "O",
+  "name": "Trivia Quiz",
+  "what": "Answer endless general-knowledge questions.",
+  "reason": ""
+ },
+ {
+  "id": "io.github.nokse22.ultimate-tic-tac-toe",
+  "keep": true,
+  "category": "board",
+  "who": "O",
+  "name": "Ultimate Tic Tac Toe",
+  "what": "Play nine noughts and crosses boards at once.",
+  "reason": ""
+ },
+ {
+  "id": "io.github.noxworld_dev.OpenNox",
+  "keep": false,
+  "category": "",
+  "who": "O",
+  "name": "OpenNox",
+  "what": "OpenNox is a modern implementation of a Nox game engine",
+  "reason": "needs original game files"
+ },
+ {
+  "id": "io.github.nroduit.Weasis",
+  "keep": false,
+  "category": "",
+  "who": "O",
+  "name": "Weasis",
+  "what": "Free medical DICOM viewer",
+  "reason": "professional science tool"
+ },
+ {
+  "id": "io.github.openlf2.OpenLF2",
+  "keep": false,
+  "category": "",
+  "who": "O",
+  "name": "OpenLF2",
+  "what": "Fight together in Little Fighter 2",
+  "reason": "violent or war themed"
+ },
+ {
+  "id": "io.github.paulwedeck.settlers-remake",
+  "keep": false,
+  "category": "",
+  "who": "O",
+  "name": "JSettlers",
+  "what": "A Remake of \"The Settlers III\" for Windows, Linux, Mac and Android",
+  "reason": "needs original game files"
+ },
+ {
+  "id": "io.github.pemsley.Alexandria",
+  "keep": false,
+  "category": "",
+  "who": "O",
+  "name": "Alexandria",
+  "what": "Personal library of scientific PDFs",
+  "reason": "professional science tool"
+ },
+ {
+  "id": "io.github.pemsley.coot",
+  "keep": false,
+  "category": "",
+  "who": "O",
+  "name": "Coot",
+  "what": "Macromolecular model builder",
+  "reason": "professional science tool"
+ },
+ {
+  "id": "io.github.petitlapin.Li-ri",
+  "keep": true,
+  "category": "arcade",
+  "who": "B",
+  "name": "Li-Ri Toy Train",
+  "what": "Drive a wooden toy train to pick up carriages.",
+  "reason": ""
+ },
+ {
+  "id": "io.github.pleromix.IceBox",
+  "keep": false,
+  "category": "",
+  "who": "O",
+  "name": "IceBox",
+  "what": "PDF Maker",
+  "reason": "utility, not a game"
+ },
+ {
+  "id": "io.github.ptitSeb.hydracastlelabyrinth",
+  "keep": true,
+  "category": "adventure",
+  "who": "O",
+  "name": "Hydra Castle Labyrinth",
+  "what": "Explore a castle maze and find new powers.",
+  "reason": ""
+ },
+ {
+  "id": "io.github.punesemu.puNES",
+  "keep": false,
+  "category": "",
+  "who": "O",
+  "name": "puNES",
+  "what": "Nintendo Entertaiment System emulator",
+  "reason": "emulator"
+ },
+ {
+  "id": "io.github.pyfa_org.Pyfa",
+  "keep": false,
+  "category": "",
+  "who": "O",
+  "name": "Pyfa",
+  "what": "Python fitting assistant for EVE: Online",
+  "reason": "utility, not a game"
+ },
+ {
+  "id": "io.github.qcanvas.QCanvasApp",
+  "keep": false,
+  "category": "",
+  "who": "O",
+  "name": "QCanvas",
+  "what": "View courses from Canvas LMS",
+  "reason": "not a kids learning app"
+ },
+ {
+  "id": "io.github.quantum_mutnauq.fast_reader_gtk",
+  "keep": false,
+  "category": "",
+  "who": "O",
+  "name": "Fast Reader",
+  "what": "Reading one word at a time",
+  "reason": "not a kids learning app"
+ },
+ {
+  "id": "io.github.ra3xdh.qucs_s",
+  "keep": false,
+  "category": "",
+  "who": "O",
+  "name": "Qucs-S",
+  "what": "Quite universal circuit simulator with SPICE",
+  "reason": "professional science tool"
+ },
+ {
+  "id": "io.github.retux_game.retux",
+  "keep": true,
+  "category": "adventure",
+  "who": "B",
+  "name": "ReTux",
+  "what": "Run and jump through levels as Tux the penguin.",
+  "reason": ""
+ },
+ {
+  "id": "io.github.riftr.intelpy",
+  "keep": false,
+  "category": "",
+  "who": "O",
+  "name": "IntelPy",
+  "what": "IntelPy is a cross-platform chat log monitor and alert system for the.",
+  "reason": "utility, not a game"
+ },
+ {
+  "id": "io.github.rinigus.OSMScoutServer",
+  "keep": false,
+  "category": "",
+  "who": "O",
+  "name": "OSM Scout Server",
+  "what": "Maps server providing tiles, geocoder, and router",
+  "reason": "utility, not a game"
+ },
+ {
+  "id": "io.github.rinigus.PureMaps",
+  "keep": false,
+  "category": "",
+  "who": "O",
+  "name": "Pure Maps",
+  "what": "Maps and navigation",
+  "reason": "not a kids learning app"
+ },
+ {
+  "id": "io.github.ripose_jp.Memento",
+  "keep": false,
+  "category": "",
+  "who": "O",
+  "name": "memento",
+  "what": "An mpv-based video player for studying Japanese",
+  "reason": "not a kids learning app"
+ },
+ {
+  "id": "io.github.ronniedroid.concessio",
+  "keep": false,
+  "category": "",
+  "who": "O",
+  "name": "Concessio",
+  "what": "Understand file permissions",
+  "reason": "utility, not a game"
+ },
+ {
+  "id": "io.github.rsvzz.csven",
+  "keep": false,
+  "category": "",
+  "who": "O",
+  "name": "csven",
+  "what": "Order English words",
+  "reason": "too tiny or obscure"
+ },
+ {
+  "id": "io.github.ryubing.Ryujinx",
+  "keep": false,
+  "category": "",
+  "who": "O",
+  "name": "Ryujinx (Ryubing)",
+  "what": "Nintendo Switch emulator",
+  "reason": "emulator"
+ },
+ {
+  "id": "io.github.sameboy.SameBoy",
+  "keep": false,
+  "category": "",
+  "who": "O",
+  "name": "SameBoy",
+  "what": "Game Boy and Game Boy Color emulator",
+  "reason": "emulator"
+ },
+ {
+  "id": "io.github.santiagocezar.maniatic-launcher",
+  "keep": false,
+  "category": "",
+  "who": "O",
+  "name": "Maniatic Launcher",
+  "what": "A Retro Engine v5 launcher",
+  "reason": "game launcher or store"
+ },
+ {
+  "id": "io.github.savantsavior.lettersfall",
+  "keep": true,
+  "category": "words",
+  "who": "O",
+  "name": "LettersFall Spelling",
+  "what": "Catch falling letters to spell English words.",
+  "reason": ""
+ },
+ {
+  "id": "io.github.savantsavior.t-crisis4",
+  "keep": true,
+  "category": "arcade",
+  "who": "B",
+  "name": "T-Crisis Blocks",
+  "what": "Stack falling blocks to clear lines.",
+  "reason": ""
+ },
+ {
+  "id": "io.github.savantsavior.t-story",
+  "keep": false,
+  "category": "",
+  "who": "O",
+  "name": "T-Story 110%",
+  "what": "Tetris-style falling blocks puzzle with with a story",
+  "reason": "duplicate of T-Crisis 4"
+ },
+ {
+  "id": "io.github.searchandrescue2.sar2",
+  "keep": false,
+  "category": "",
+  "who": "O",
+  "name": "Search and Rescue II",
+  "what": "Rescue Helicopter Simulator",
+  "reason": "too complex for kids"
+ },
+ {
+  "id": "io.github.seinedkoda.kisel",
+  "keep": false,
+  "category": "",
+  "who": "O",
+  "name": "Kisel",
+  "what": "Efficient launch of Windows programs",
+  "reason": "game launcher or store"
+ },
+ {
+  "id": "io.github.sepehr_rs.Sudoku",
+  "keep": true,
+  "category": "logic",
+  "who": "O",
+  "name": "Sudoku",
+  "what": "Fill the grid so every row, column and box has 1-9.",
+  "reason": ""
+ },
+ {
+  "id": "io.github.sgsaenger.vipster",
+  "keep": false,
+  "category": "",
+  "who": "O",
+  "name": "Vipster",
+  "what": "Visualization of various molecular structure files",
+  "reason": "professional science tool"
+ },
+ {
+  "id": "io.github.sharkwouter.oceanpop",
+  "keep": true,
+  "category": "shapes",
+  "who": "B",
+  "name": "OceanPop",
+  "what": "Match bubbles in a calm underwater puzzle.",
+  "reason": ""
+ },
+ {
+  "id": "io.github.shiiion.primehack",
+  "keep": false,
+  "category": "",
+  "who": "O",
+  "name": "PrimeHack",
+  "what": "Dolphin Emu fork for various Metroid Prime mods",
+  "reason": "emulator"
+ },
+ {
+  "id": "io.github.signus_game.signus",
+  "keep": false,
+  "category": "",
+  "who": "O",
+  "name": "Signus: The Artefact Wars",
+  "what": "Turn-based strategy game",
+  "reason": "violent or war themed"
+ },
+ {
+  "id": "io.github.sithlord48.blackchocobo",
+  "keep": false,
+  "category": "",
+  "who": "O",
+  "name": "Black Chocobo",
+  "what": "Save editor for Final Fantasy VII",
+  "reason": "mod manager or game editor"
+ },
+ {
+  "id": "io.github.snesrev.Zelda3",
+  "keep": false,
+  "category": "",
+  "who": "O",
+  "name": "zelda3",
+  "what": "Zelda3 is a reverse engineered clone of Zelda - A Link to the Past",
+  "reason": "needs original game files"
+ },
+ {
+  "id": "io.github.sniper1720.khushu",
+  "keep": false,
+  "category": "",
+  "who": "O",
+  "name": "Khushu",
+  "what": "An all-in-one Muslim app for Linux",
+  "reason": "religious text reader"
+ },
+ {
+  "id": "io.github.stella_emu.Stella",
+  "keep": false,
+  "category": "",
+  "who": "O",
+  "name": "Stella",
+  "what": "Multi-platform Atari 2600 VCS emulator",
+  "reason": "emulator"
+ },
+ {
+  "id": "io.github.streetpea.Chiaki4deck",
+  "keep": false,
+  "category": "",
+  "who": "O",
+  "name": "chiaki-ng",
+  "what": "Free and Open Source Client for PlayStation Remote Play",
+  "reason": "online or account needed"
+ },
+ {
+  "id": "io.github.strikerx3.ymir",
+  "keep": false,
+  "category": "",
+  "who": "O",
+  "name": "Ymir",
+  "what": "Sega Saturn Emulator",
+  "reason": "emulator"
+ },
+ {
+  "id": "io.github.sugarycandybar.Hosty",
+  "keep": false,
+  "category": "",
+  "who": "O",
+  "name": "Hosty",
+  "what": "Host Minecraft servers",
+  "reason": "utility, not a game"
+ },
+ {
+  "id": "io.github.swordpuffin.hunt",
+  "keep": true,
+  "category": "words",
+  "who": "B",
+  "name": "Hunt Word Search",
+  "what": "Find hidden words in a grid of letters.",
+  "reason": ""
+ },
+ {
+  "id": "io.github.swordpuffin.splices",
+  "keep": false,
+  "category": "",
+  "who": "O",
+  "name": "Splices",
+  "what": "A word making game",
+  "reason": "duplicate of Anagramarama"
+ },
+ {
+  "id": "io.github.teacond.Morse",
+  "keep": true,
+  "category": "words",
+  "who": "O",
+  "name": "Morse Code",
+  "what": "Learn and practise Morse code with sound.",
+  "reason": ""
+ },
+ {
+  "id": "io.github.tfuxu.floodit",
+  "keep": true,
+  "category": "logic",
+  "who": "B",
+  "name": "Flood It",
+  "what": "Fill the board with one colour in few moves.",
+  "reason": ""
+ },
+ {
+  "id": "io.github.timcharper.EmojiClu",
+  "keep": true,
+  "category": "logic",
+  "who": "O",
+  "name": "EmojiClu",
+  "what": "Use clues to work out where each emoji goes.",
+  "reason": ""
+ },
+ {
+  "id": "io.github.tlcfem.suanPan",
+  "keep": false,
+  "category": "",
+  "who": "O",
+  "name": "suanPan",
+  "what": "🧮 An Open Source, Parallel and Heterogeneous Finite Element Analysis.",
+  "reason": "professional science tool"
+ },
+ {
+  "id": "io.github.tobias_bucci.digitales_register",
+  "keep": false,
+  "category": "",
+  "who": "O",
+  "name": "Digitales Register",
+  "what": "Schulregister für Südtirol",
+  "reason": "not English"
+ },
+ {
+  "id": "io.github.tomluchowski.OpenDungeonsPlus",
+  "keep": false,
+  "category": "",
+  "who": "O",
+  "name": "OpenDungeonsPlus",
+  "what": "manage Creatures and Dungeons in the style of Dungeon Keeper",
+  "reason": "horror or dark theme"
+ },
+ {
+  "id": "io.github.trackballs.Trackballs",
+  "keep": true,
+  "category": "arcade",
+  "who": "O",
+  "name": "Trackballs Marble",
+  "what": "Roll a marble through 3D mazes without falling.",
+  "reason": ""
+ },
+ {
+  "id": "io.github.twanvl.MagicSetEditor2",
+  "keep": false,
+  "category": "",
+  "who": "O",
+  "name": "MagicSetEditor",
+  "what": "A program used to make custom cards",
+  "reason": "mod manager or game editor"
+ },
+ {
+  "id": "io.github.unknownskl.greenlight",
+  "keep": false,
+  "category": "",
+  "who": "O",
+  "name": "Greenlight",
+  "what": "Greenlight is an open-source client for xCloud and Xbox home streaming",
+  "reason": "online or account needed"
+ },
+ {
+  "id": "io.github.vallabhvidy.CubeTimer",
+  "keep": false,
+  "category": "",
+  "who": "O",
+  "name": "Cube Timer",
+  "what": "Rubik's Cube timer",
+  "reason": "utility, not a game"
+ },
+ {
+  "id": "io.github.veusz.Veusz",
+  "keep": false,
+  "category": "",
+  "who": "O",
+  "name": "Veusz",
+  "what": "Scientific plotting package",
+  "reason": "professional science tool"
+ },
+ {
+  "id": "io.github.vipaol.mobapp-game",
+  "keep": false,
+  "category": "",
+  "who": "O",
+  "name": "Mobapp Game",
+  "what": "Minimalist physics arcade: speed, flips, built-in editor",
+  "reason": "too tiny or obscure"
+ },
+ {
+  "id": "io.github.weclaw1.ScoreTracker",
+  "keep": false,
+  "category": "",
+  "who": "O",
+  "name": "Score Tracker",
+  "what": "Application for tracking player scores in card and board games",
+  "reason": "utility, not a game"
+ },
+ {
+  "id": "io.github.wesenseged.Amharic-bible",
+  "keep": false,
+  "category": "",
+  "who": "O",
+  "name": "Amharic Bible",
+  "what": "Study scripture",
+  "reason": "religious text reader"
+ },
+ {
+  "id": "io.github.whelanh.scidCommunity",
+  "keep": false,
+  "category": "",
+  "who": "O",
+  "name": "scidCommunity",
+  "what": "Community-enhanced chess database and analysis application",
+  "reason": "too complex for kids"
+ },
+ {
+  "id": "io.github.wivrn.wivrn",
+  "keep": false,
+  "category": "",
+  "who": "O",
+  "name": "WiVRn server",
+  "what": "Play your PC VR games on a standalone headset",
+  "reason": "online or account needed"
+ },
+ {
+  "id": "io.github.wojciech_graj.OrbVis",
+  "keep": true,
+  "category": "space",
+  "who": "O",
+  "name": "OrbVis Satellites",
+  "what": "Watch real satellites orbit a 3D Earth.",
+  "reason": ""
+ },
+ {
+  "id": "io.github.xaos_project.XaoS",
+  "keep": true,
+  "category": "mathplus",
+  "who": "O",
+  "name": "XaoS Fractal Zoom",
+  "what": "Zoom deep into colourful maths fractals.",
+  "reason": ""
+ },
+ {
+  "id": "io.github.xiaoyifang.goldendict_ng",
+  "keep": false,
+  "category": "",
+  "who": "O",
+  "name": "GoldenDict-ng",
+  "what": "Advanced dictionary lookup program",
+  "reason": "utility, not a game"
+ },
+ {
+  "id": "io.github.xyproto.zsnes",
+  "keep": false,
+  "category": "",
+  "who": "O",
+  "name": "ZSNES",
+  "what": "Super Nintendo emulator",
+  "reason": "emulator"
+ },
+ {
+  "id": "io.github.yairm210.unciv",
+  "keep": true,
+  "category": "history",
+  "who": "O",
+  "name": "Unciv Civilisation",
+  "what": "Grow a civilisation from the stone age onward.",
+  "reason": ""
+ },
+ {
+  "id": "io.github.yamanqd.antware",
+  "keep": false,
+  "category": "",
+  "who": "O",
+  "name": "AntWare",
+  "what": "An FPS game.",
+  "reason": "violent or war themed"
+ },
+ {
+  "id": "io.github.yesser_studios.Pong",
+  "keep": false,
+  "category": "",
+  "who": "O",
+  "name": "Pong",
+  "what": "Simple Pong clone",
+  "reason": "too tiny or obscure"
+ },
+ {
+  "id": "io.gitlab.aimtrain.aimtrain",
+  "keep": false,
+  "category": "",
+  "who": "O",
+  "name": "Aim Train",
+  "what": "FPS aim trainer",
+  "reason": "violent or war themed"
+ },
+ {
+  "id": "io.gitlab.ballz.Ballz",
+  "keep": true,
+  "category": "adventure",
+  "who": "O",
+  "name": "B.A.L.L.Z.",
+  "what": "Roll a ball through puzzle platform levels.",
+  "reason": ""
+ },
+ {
+  "id": "io.gitlab.bitseater.kmeteo",
+  "keep": false,
+  "category": "",
+  "who": "O",
+  "name": "KMeteo",
+  "what": "Weather forecasts, maps and data",
+  "reason": "utility, not a game"
+ },
+ {
+  "id": "io.gitlab.cyberphantom52.sudoku_solver",
+  "keep": false,
+  "category": "",
+  "who": "O",
+  "name": "Sudoku Solver",
+  "what": "A simple Sudoku Sovler",
+  "reason": "utility, not a game"
+ },
+ {
+  "id": "io.gitlab.elescoute.spacelaunch",
+  "keep": true,
+  "category": "space",
+  "who": "O",
+  "name": "Space Launch Tracker",
+  "what": "See upcoming real rocket launches and missions.",
+  "reason": ""
+ },
+ {
+  "id": "io.gitlab.jazztickets.choria",
+  "keep": false,
+  "category": "",
+  "who": "O",
+  "name": "choria",
+  "what": "Old school multiplayer RPG",
+  "reason": "online or account needed"
+ },
+ {
+  "id": "io.gitlab.jazztickets.emptyclip",
+  "keep": false,
+  "category": "",
+  "who": "O",
+  "name": "Empty Clip",
+  "what": "Top-down shooter action RPG",
+  "reason": "violent or war themed"
+ },
+ {
+  "id": "io.gitlab.jazztickets.irrlamb",
+  "keep": true,
+  "category": "adventure",
+  "who": "O",
+  "name": "irrlamb 3D Puzzles",
+  "what": "Roll and jump through 3D physics puzzle levels.",
+  "reason": ""
+ },
+ {
+  "id": "io.gitlab.jazztickets.openflap",
+  "keep": true,
+  "category": "arcade",
+  "who": "B",
+  "name": "OpenFlap",
+  "what": "Flap a bird through gaps in the pipes.",
+  "reason": ""
+ },
+ {
+  "id": "io.gitlab.lekernelpanic.sound-probe",
+  "keep": false,
+  "category": "",
+  "who": "O",
+  "name": "Sound Probe",
+  "what": "Discover sounds of space",
+  "reason": "too tiny or obscure"
+ },
+ {
+  "id": "io.itch.domestique_baston.domestique_baston",
+  "keep": false,
+  "category": "",
+  "who": "O",
+  "name": "Domestique Baston",
+  "what": "A 1 vs. 1 fighting game",
+  "reason": "violent or war themed"
+ },
+ {
+  "id": "io.itch.domestique_baston.errore_404_sprint_non_trovato",
+  "keep": false,
+  "category": "",
+  "who": "O",
+  "name": "Errore 404: Sprint Non Trov.",
+  "what": "A glitchy, chaotic survival runner inspired by Tron (1982) and Cube (.",
+  "reason": "horror or dark theme"
+ },
+ {
+  "id": "io.itch.domestique_baston.kindergarten_massaker",
+  "keep": false,
+  "category": "",
+  "who": "O",
+  "name": "Kindergarten Massaker",
+  "what": "An alien lands in a kindergarten where the children quickly turn host.",
+  "reason": "violent or war themed"
+ },
+ {
+  "id": "io.jor.bugdom",
+  "keep": true,
+  "category": "adventure",
+  "who": "B",
+  "name": "Bugdom",
+  "what": "Roll as Rollie the bug to save the bug kingdom.",
+  "reason": ""
+ },
+ {
+  "id": "io.jor.bugdom2",
+  "keep": true,
+  "category": "adventure",
+  "who": "B",
+  "name": "Bugdom 2",
+  "what": "Help a grasshopper find his stolen backpack.",
+  "reason": ""
+ },
+ {
+  "id": "io.jor.cromagrally",
+  "keep": true,
+  "category": "racing",
+  "who": "B",
+  "name": "Cro-Mag Rally",
+  "what": "Race stone-age cars through ancient tracks.",
+  "reason": ""
+ },
+ {
+  "id": "io.jor.mightymike",
+  "keep": true,
+  "category": "arcade",
+  "who": "B",
+  "name": "Mighty Mike",
+  "what": "Rescue bunnies in a toy store gone wild.",
+  "reason": ""
+ },
+ {
+  "id": "io.jor.nanosaur",
+  "keep": true,
+  "category": "adventure",
+  "who": "O",
+  "name": "Nanosaur",
+  "what": "Fly a dino to collect eggs before a meteor hits.",
+  "reason": ""
+ }
+]

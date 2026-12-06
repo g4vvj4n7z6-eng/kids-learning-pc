@@ -1,0 +1,11 @@
+#!/usr/bin/env bash
+# Rebuild the library from finished downloads only (a file with an .aria2 control file is still downloading).
+set -u
+tmp=$(mktemp -p "/media/Media/Library" .library-XXXXXX.xml)  # same folder: kiwix-manage stores relative paths
+rm -f "$tmp"
+for zim in /media/Media/Library/zim/*.zim; do
+    [ -e "$zim" ] || continue
+    [ -e "$zim.aria2" ] && continue
+    kiwix-manage "$tmp" add "$zim" >/dev/null 2>&1 || echo "could not add $zim" >&2
+done
+[ -e "$tmp" ] && mv "$tmp" "/media/Media/Library/library.xml" && chmod 644 "/media/Media/Library/library.xml"

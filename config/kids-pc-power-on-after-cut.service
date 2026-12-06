@@ -1,0 +1,11 @@
+[Unit]
+Description=Mac mini: switch back on by itself when power returns after a power cut
+# Bit 0 of register 0xA4 on the LPC bridge (AFTERG3_EN) = stay off after power loss; clear it.
+# For a handover to someone who will not know where the power button is.
+
+[Service]
+Type=oneshot
+ExecStart=/bin/sh -c "v=$(setpci -s 0:1f.0 0xa4.b); setpci -s 0:1f.0 0xa4.b=$(printf %%02x $((0x$v & 0xfe)))"
+
+[Install]
+WantedBy=multi-user.target

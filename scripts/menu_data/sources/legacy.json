@@ -1,0 +1,2357 @@
+[
+ {
+  "cat": "little",
+  "name": "JClic",
+  "who": "B",
+  "what": "Do school puzzles, matching and word activities",
+  "app": "cat.xtec.clic.JClic.jclic.desktop"
+ },
+ {
+  "activity": "enumerate",
+  "name": "Counting",
+  "who": "Y",
+  "what": "Count the objects and type the number",
+  "legacy_folder": "maths"
+ },
+ {
+  "activity": "learn_additions",
+  "name": "Adding",
+  "who": "Y",
+  "what": "Learn to add with pictures",
+  "legacy_folder": "maths"
+ },
+ {
+  "activity": "learn_subtractions",
+  "name": "Taking Away",
+  "who": "Y",
+  "what": "Learn to subtract with pictures",
+  "legacy_folder": "maths"
+ },
+ {
+  "activity": "magic-hat-plus",
+  "name": "Magic Hat Adding",
+  "who": "Y",
+  "what": "Count the stars that go into the hat",
+  "legacy_folder": "maths"
+ },
+ {
+  "activity": "comparator",
+  "name": "Bigger or Smaller",
+  "who": "Y",
+  "what": "Compare numbers with <, > and =",
+  "legacy_folder": "maths"
+ },
+ {
+  "activity": "ordering_numbers",
+  "name": "Numbers in Order",
+  "who": "Y",
+  "what": "Put the numbers in order",
+  "legacy_folder": "maths"
+ },
+ {
+  "activity": "numbers-odd-even",
+  "name": "Odd or Even",
+  "who": "Y",
+  "what": "Sort odd and even numbers",
+  "legacy_folder": "maths"
+ },
+ {
+  "activity": "tens_complement_find",
+  "name": "Make Ten",
+  "who": "Y",
+  "what": "Find pairs of numbers that make ten",
+  "legacy_folder": "maths"
+ },
+ {
+  "activity": "clockgame",
+  "name": "Tell the Time",
+  "who": "Y",
+  "what": "Set the clock hands to the time shown",
+  "legacy_folder": "maths"
+ },
+ {
+  "activity": "vertical_addition",
+  "name": "Column Adding",
+  "who": "Y",
+  "what": "Add numbers written one under the other",
+  "legacy_folder": "maths"
+ },
+ {
+  "cat": "arith",
+  "name": "Maths Game",
+  "who": "B",
+  "what": "Shoot down the sums before they land (Tux Math)",
+  "app": "tuxmath.desktop"
+ },
+ {
+  "cat": "mathplus",
+  "name": "Fractions",
+  "who": "O",
+  "what": "Fraction exercises",
+  "app": "org.kde.kbruch.desktop"
+ },
+ {
+  "activity": "guess24",
+  "name": "Make 24",
+  "who": "O",
+  "what": "Use the four numbers to make 24",
+  "legacy_folder": "maths"
+ },
+ {
+  "activity": "gnumch-primes",
+  "name": "Prime Number Muncher",
+  "who": "O",
+  "what": "Eat only the prime numbers",
+  "legacy_folder": "maths"
+ },
+ {
+  "activity": "gnumch-factors",
+  "name": "Factor Muncher",
+  "who": "O",
+  "what": "Eat the factors of the number",
+  "legacy_folder": "maths"
+ },
+ {
+  "activity": "gnumch-multiples",
+  "name": "Multiples Muncher",
+  "who": "O",
+  "what": "Eat the multiples of the number",
+  "legacy_folder": "maths"
+ },
+ {
+  "activity": "learn_decimals",
+  "name": "Decimals",
+  "who": "O",
+  "what": "Show decimal numbers with blocks",
+  "legacy_folder": "maths"
+ },
+ {
+  "activity": "roman_numerals",
+  "name": "Roman Numerals",
+  "who": "O",
+  "what": "Convert to and from Roman numerals",
+  "legacy_folder": "maths"
+ },
+ {
+  "activity": "graduated_line_read",
+  "name": "Number Line",
+  "who": "O",
+  "what": "Read values on a number line",
+  "legacy_folder": "maths"
+ },
+ {
+  "activity": "calcudoku",
+  "name": "Calcudoku",
+  "who": "O",
+  "what": "Sudoku with sums in each cage",
+  "legacy_folder": "maths"
+ },
+ {
+  "cat": "logic",
+  "name": "KenKen",
+  "who": "O",
+  "what": "Number grid where each cage makes its total",
+  "app": "sgt-keen.desktop"
+ },
+ {
+  "cat": "mathplus",
+  "name": "Geometry",
+  "who": "O",
+  "what": "Draw and explore geometry constructions",
+  "app": "org.kde.kig.desktop"
+ },
+ {
+  "cat": "mathplus",
+  "name": "Graphs & Geometry",
+  "who": "O",
+  "what": "GeoGebra: graphs, geometry and algebra",
+  "app": "org.geogebra.GeoGebra.desktop"
+ },
+ {
+  "cat": "logic",
+  "name": "2048",
+  "who": "O",
+  "what": "Slide tiles to double numbers up to 2048",
+  "app": "org.gnome.TwentyFortyEight.desktop"
+ },
+ {
+  "cat": "board",
+  "name": "Dice Game",
+  "who": "B",
+  "what": "Yahtzee-style dice game: add up your scores",
+  "app": "org.gnome.Tali.desktop"
+ },
+ {
+  "activity": "baby_tangram",
+  "name": "Shape Puzzle",
+  "who": "Y",
+  "what": "Fit the shapes into the picture",
+  "legacy_folder": "puzzles"
+ },
+ {
+  "activity": "maze",
+  "name": "Maze",
+  "who": "Y",
+  "what": "Help Tux out of the maze",
+  "legacy_folder": "puzzles"
+ },
+ {
+  "activity": "hanoi",
+  "name": "Tower of Hanoi",
+  "who": "Y",
+  "what": "Move the tower one disc at a time",
+  "legacy_folder": "puzzles"
+ },
+ {
+  "activity": "fifteen",
+  "name": "Sliding Picture",
+  "who": "Y",
+  "what": "Slide the pieces back into order",
+  "legacy_folder": "puzzles"
+ },
+ {
+  "cat": "shapes",
+  "name": "Jigsaw Puzzles",
+  "who": "B",
+  "what": "Put together jigsaw puzzles",
+  "app": "org.kde.palapeli.desktop"
+ },
+ {
+  "cat": "adventure",
+  "name": "Pingus",
+  "who": "B",
+  "what": "Guide the penguins safely home",
+  "app": "pingus.desktop"
+ },
+ {
+  "cat": "logic",
+  "name": "Lights Off",
+  "who": "B",
+  "what": "Turn all the lights off",
+  "app": "org.gnome.LightsOff.desktop"
+ },
+ {
+  "activity": "superbrain",
+  "name": "Code Breaker",
+  "who": "B",
+  "what": "Guess the secret colour code",
+  "legacy_folder": "puzzles"
+ },
+ {
+  "activity": "tangram",
+  "name": "Tangram",
+  "who": "O",
+  "what": "Make the shape from the seven pieces",
+  "legacy_folder": "puzzles"
+ },
+ {
+  "cat": "logic",
+  "name": "Sudoku",
+  "who": "O",
+  "what": "Classic number puzzle",
+  "app": "org.gnome.Sudoku.desktop"
+ },
+ {
+  "cat": "logic",
+  "name": "Picture Logic",
+  "who": "O",
+  "what": "Colour the squares to reveal a picture",
+  "app": "org.kde.picmi.desktop"
+ },
+ {
+  "cat": "shapes",
+  "name": "Mahjongg",
+  "who": "O",
+  "what": "Remove matching tiles",
+  "app": "org.gnome.Mahjongg.desktop"
+ },
+ {
+  "cat": "shapes",
+  "name": "Tile Pairs",
+  "who": "O",
+  "what": "Connect matching tiles (Shisen-Sho)",
+  "app": "org.kde.kshisen.desktop"
+ },
+ {
+  "cat": "logic",
+  "name": "Pipe Connect",
+  "who": "O",
+  "what": "Turn the pipes to connect every computer",
+  "app": "org.kde.knetwalk.desktop"
+ },
+ {
+  "cat": "shapes",
+  "name": "Molecule Puzzle",
+  "who": "O",
+  "what": "Slide atoms to build molecules",
+  "app": "org.kde.katomic.desktop"
+ },
+ {
+  "cat": "shapes",
+  "name": "Rubik's Cube",
+  "who": "O",
+  "what": "Solve the cube",
+  "app": "org.kde.kubrick.desktop"
+ },
+ {
+  "cat": "shapes",
+  "name": "Sliding Blocks",
+  "who": "O",
+  "what": "Get the big block out",
+  "app": "org.gnome.Klotski.desktop"
+ },
+ {
+  "cat": "logic",
+  "name": "Tetravex",
+  "who": "O",
+  "what": "Place the tiles so touching numbers match",
+  "app": "org.gnome.Tetravex.desktop"
+ },
+ {
+  "cat": "logic",
+  "name": "Hitori",
+  "who": "O",
+  "what": "Shade squares so no number repeats",
+  "app": "org.gnome.Hitori.desktop"
+ },
+ {
+  "cat": "shapes",
+  "name": "Enigma",
+  "who": "O",
+  "what": "Roll the marble to solve each level",
+  "app": "enigma.desktop"
+ },
+ {
+  "cat": "logic",
+  "name": "Hex-a-Hop",
+  "who": "O",
+  "what": "Hop across every hexagon tile",
+  "app": "hex-a-hop.desktop"
+ },
+ {
+  "cat": "board",
+  "name": "Blokus",
+  "who": "B",
+  "what": "Fit your pieces on the board (Pentobi)",
+  "app": "io.sourceforge.pentobi.desktop"
+ },
+ {
+  "cat": "coding",
+  "name": "Program the Ant",
+  "who": "O",
+  "what": "Write small programs to guide an ant (Laby)",
+  "app": "laby.desktop"
+ },
+ {
+  "cat": "logic",
+  "name": "Bridges",
+  "who": "O",
+  "what": "Connect the islands with bridges",
+  "app": "sgt-bridges.desktop"
+ },
+ {
+  "cat": "logic",
+  "name": "Tents",
+  "who": "O",
+  "what": "Put a tent next to every tree",
+  "app": "sgt-tents.desktop"
+ },
+ {
+  "cat": "logic",
+  "name": "Light Up",
+  "who": "O",
+  "what": "Place bulbs to light every square",
+  "app": "sgt-lightup.desktop"
+ },
+ {
+  "cat": "logic",
+  "name": "Loopy",
+  "who": "O",
+  "what": "Draw one loop around the numbers",
+  "app": "sgt-loopy.desktop"
+ },
+ {
+  "cat": "logic",
+  "name": "Flood",
+  "who": "O",
+  "what": "Fill the grid with one colour",
+  "app": "sgt-flood.desktop"
+ },
+ {
+  "cat": "logic",
+  "name": "Untangle",
+  "who": "O",
+  "what": "Move the points until no lines cross",
+  "app": "sgt-untangle.desktop"
+ },
+ {
+  "cat": "logic",
+  "name": "Unequal",
+  "who": "O",
+  "what": "Number grid with greater-than signs",
+  "app": "sgt-unequal.desktop"
+ },
+ {
+  "cat": "logic",
+  "name": "Signpost",
+  "who": "O",
+  "what": "Link the squares in order following the arrows",
+  "app": "sgt-signpost.desktop"
+ },
+ {
+  "cat": "logic",
+  "name": "Map Colouring",
+  "who": "O",
+  "what": "Colour the map so neighbours differ",
+  "app": "sgt-map.desktop"
+ },
+ {
+  "cat": "logic",
+  "name": "Peg Solitaire",
+  "who": "O",
+  "what": "Jump pegs until one is left",
+  "app": "sgt-pegs.desktop"
+ },
+ {
+  "cat": "memory",
+  "name": "Memory Game",
+  "who": "B",
+  "what": "Repeat the lights and sounds (Simon)",
+  "app": "org.kde.blinken.desktop"
+ },
+ {
+  "activity": "memory",
+  "name": "Picture Pairs",
+  "who": "Y",
+  "what": "Turn over cards to find matching pictures",
+  "legacy_folder": "memory"
+ },
+ {
+  "activity": "memory-tux",
+  "name": "Picture Pairs vs Tux",
+  "who": "Y",
+  "what": "Find the pairs before Tux does",
+  "legacy_folder": "memory"
+ },
+ {
+  "activity": "memory-sound",
+  "name": "Sound Pairs",
+  "who": "Y",
+  "what": "Find cards that make the same sound",
+  "legacy_folder": "memory"
+ },
+ {
+  "activity": "memory-enumerate",
+  "name": "Counting Pairs",
+  "who": "Y",
+  "what": "Match pictures to their numbers",
+  "legacy_folder": "memory"
+ },
+ {
+  "activity": "memory-wordnumber",
+  "name": "Number Word Pairs",
+  "who": "Y",
+  "what": "Match numbers to their words",
+  "legacy_folder": "memory"
+ },
+ {
+  "activity": "memory-case-association",
+  "name": "Capital Letter Pairs",
+  "who": "Y",
+  "what": "Match capital and small letters",
+  "legacy_folder": "memory"
+ },
+ {
+  "activity": "memory-math-add",
+  "name": "Adding Pairs",
+  "who": "Y",
+  "what": "Match each sum to its answer",
+  "legacy_folder": "memory"
+ },
+ {
+  "activity": "memory-math-minus",
+  "name": "Taking-Away Pairs",
+  "who": "Y",
+  "what": "Match each subtraction to its answer",
+  "legacy_folder": "memory"
+ },
+ {
+  "activity": "memory-math-mult",
+  "name": "Times-Table Pairs",
+  "who": "B",
+  "what": "Match each multiplication to its answer",
+  "legacy_folder": "memory"
+ },
+ {
+  "activity": "memory-math-div",
+  "name": "Division Pairs",
+  "who": "O",
+  "what": "Match each division to its answer",
+  "legacy_folder": "memory"
+ },
+ {
+  "activity": "memory-math-add-minus-mult-div-tux",
+  "name": "Mixed Sums vs Tux",
+  "who": "O",
+  "what": "All four operations, against Tux",
+  "legacy_folder": "memory"
+ },
+ {
+  "activity": "melody",
+  "name": "Remember the Tune",
+  "who": "B",
+  "what": "Play back the notes you hear",
+  "legacy_folder": "memory"
+ },
+ {
+  "activity": "photo_hunter",
+  "name": "Spot the Difference",
+  "who": "B",
+  "what": "Find the differences between two pictures",
+  "legacy_folder": "memory"
+ },
+ {
+  "cat": "memory",
+  "name": "Brain Teasers",
+  "who": "O",
+  "what": "Logic, maths and memory training (gbrainy)",
+  "app": "gbrainy.desktop"
+ },
+ {
+  "cat": "library",
+  "name": "Library Home",
+  "who": "B",
+  "what": "Every offline book and video collection",
+  "command": "/usr/local/bin/library-open ",
+  "icon": "accessories-dictionary"
+ },
+ {
+  "cat": "library",
+  "name": "Wikipedia",
+  "who": "O",
+  "what": "The whole English Wikipedia with pictures",
+  "command": "/usr/local/bin/library-open wikipedia_en_all",
+  "icon": "accessories-dictionary"
+ },
+ {
+  "cat": "library",
+  "name": "Simple Wikipedia",
+  "who": "B",
+  "what": "Wikipedia in simple English",
+  "command": "/usr/local/bin/library-open wikipedia_en-simple_all",
+  "icon": "accessories-dictionary"
+ },
+ {
+  "cat": "library",
+  "name": "Marathi Wikipedia",
+  "who": "O",
+  "what": "मराठी विकिपीडिया",
+  "command": "/usr/local/bin/library-open wikipedia_mr_all",
+  "icon": "accessories-dictionary"
+ },
+ {
+  "cat": "library",
+  "name": "Hindi Wikipedia",
+  "who": "O",
+  "what": "हिन्दी विकिपीडिया",
+  "command": "/usr/local/bin/library-open wikipedia_hi_all",
+  "icon": "accessories-dictionary"
+ },
+ {
+  "cat": "library",
+  "name": "Dictionary (offline)",
+  "who": "O",
+  "what": "English dictionary (Wiktionary)",
+  "command": "/usr/local/bin/library-open wiktionary_en_all",
+  "icon": "accessories-dictionary"
+ },
+ {
+  "cat": "library",
+  "name": "Classic Story Books",
+  "who": "B",
+  "what": "Children's books and classic stories (Project Gutenberg)",
+  "command": "/usr/local/bin/library-open gutenberg_en_lcc-pz",
+  "icon": "accessories-dictionary"
+ },
+ {
+  "cat": "library",
+  "name": "TED-Ed Lessons",
+  "who": "O",
+  "what": "Short animated lessons on everything",
+  "command": "/usr/local/bin/library-open ted_mul_ted-ed",
+  "icon": "video-x-generic"
+ },
+ {
+  "cat": "library",
+  "name": "Crash Course",
+  "who": "O",
+  "what": "Video courses: science, history, literature",
+  "command": "/usr/local/bin/library-open crashcourse_en_all",
+  "icon": "video-x-generic"
+ },
+ {
+  "cat": "library",
+  "name": "Textbooks (Wikibooks)",
+  "who": "O",
+  "what": "Open textbooks, including Wikijunior for children",
+  "command": "/usr/local/bin/library-open wikibooks_en_all",
+  "icon": "accessories-dictionary"
+ },
+ {
+  "cat": "library",
+  "name": "Science Sims (offline)",
+  "who": "B",
+  "what": "PhET science and maths simulations",
+  "command": "/usr/local/bin/library-open phet_en_all",
+  "icon": "applications-science"
+ },
+ {
+  "cat": "school",
+  "name": "Std 1 Videos",
+  "who": "Y",
+  "what": "State-board Std 1 lessons: English, Maths, Marathi",
+  "command": "firefox --new-window \"file:///media/Media/Lessons/Std 1 - {STATE} (DIKSHA)/index.html\"",
+  "icon": "video-x-generic"
+ },
+ {
+  "cat": "school",
+  "name": "Std 2 Videos",
+  "who": "Y",
+  "what": "State-board Std 2 lessons",
+  "command": "firefox --new-window \"file:///media/Media/Lessons/Std 2 - {STATE} (DIKSHA)/index.html\"",
+  "icon": "video-x-generic"
+ },
+ {
+  "cat": "school",
+  "name": "Std 3 Videos",
+  "who": "Y",
+  "what": "State-board Std 3 lessons, for next years",
+  "command": "firefox --new-window \"file:///media/Media/Lessons/Std 3 - {STATE} (DIKSHA)/index.html\"",
+  "icon": "video-x-generic"
+ },
+ {
+  "cat": "school",
+  "name": "Std 4 Videos",
+  "who": "Y",
+  "what": "State-board Std 4 lessons, for next years",
+  "command": "firefox --new-window \"file:///media/Media/Lessons/Std 4 - {STATE} (DIKSHA)/index.html\"",
+  "icon": "video-x-generic"
+ },
+ {
+  "cat": "school",
+  "name": "Std 5 Videos",
+  "who": "B",
+  "what": "State-board Std 5 lessons",
+  "command": "firefox --new-window \"file:///media/Media/Lessons/Std 5 - {STATE} (DIKSHA)/index.html\"",
+  "icon": "video-x-generic"
+ },
+ {
+  "cat": "school",
+  "name": "Std 6 Videos",
+  "who": "O",
+  "what": "State-board Std 6 lessons, for revision",
+  "command": "firefox --new-window \"file:///media/Media/Lessons/Std 6 - {STATE} (DIKSHA)/index.html\"",
+  "icon": "video-x-generic"
+ },
+ {
+  "cat": "school",
+  "name": "Std 7 Videos",
+  "who": "O",
+  "what": "State-board Std 7 lessons",
+  "command": "firefox --new-window \"file:///media/Media/Lessons/Std 7 - {STATE} (DIKSHA)/index.html\"",
+  "icon": "video-x-generic"
+ },
+ {
+  "cat": "school",
+  "name": "Std 8 Videos",
+  "who": "O",
+  "what": "State-board Std 8 lessons, for next year",
+  "command": "firefox --new-window \"file:///media/Media/Lessons/Std 8 - {STATE} (DIKSHA)/index.html\"",
+  "icon": "video-x-generic"
+ },
+ {
+  "cat": "school",
+  "name": "Std 9 Videos",
+  "who": "O",
+  "what": "State-board Std 9 lessons, for later",
+  "command": "firefox --new-window \"file:///media/Media/Lessons/Std 9 - {STATE} (DIKSHA)/index.html\"",
+  "icon": "video-x-generic"
+ },
+ {
+  "cat": "school",
+  "name": "Std 10 Videos",
+  "who": "O",
+  "what": "State-board Std 10 lessons, for later",
+  "command": "firefox --new-window \"file:///media/Media/Lessons/Std 10 - {STATE} (DIKSHA)/index.html\"",
+  "icon": "video-x-generic"
+ },
+ {
+  "cat": "mathplus",
+  "name": "Graph Plotter",
+  "who": "O",
+  "what": "Draw graphs of equations (KmPlot)",
+  "app": "org.kde.kmplot.desktop"
+ },
+ {
+  "cat": "mathplus",
+  "name": "Algebra Calculator",
+  "who": "O",
+  "what": "Calculate, solve and plot (KAlgebra)",
+  "app": "org.kde.kalgebra.desktop"
+ },
+ {
+  "cat": "adventure",
+  "name": "Fish Fillets",
+  "who": "O",
+  "what": "Two fish push objects to escape each room",
+  "app": "fillets-ng.desktop"
+ },
+ {
+  "cat": "shapes",
+  "name": "Match Three",
+  "who": "B",
+  "what": "Swap jewels to make rows of three (KDiamond)",
+  "app": "org.kde.kdiamond.desktop"
+ },
+ {
+  "cat": "shapes",
+  "name": "Colour Lines",
+  "who": "O",
+  "what": "Line up five balls of one colour",
+  "app": "org.kde.klines.desktop"
+ },
+ {
+  "cat": "shapes",
+  "name": "Swell Foop",
+  "who": "B",
+  "what": "Clear the board in as few moves as you can",
+  "app": "org.gnome.SwellFoop.desktop"
+ },
+ {
+  "cat": "shapes",
+  "name": "Five or More",
+  "who": "O",
+  "what": "Move balls to make lines of five",
+  "app": "org.gnome.five-or-more.desktop"
+ },
+ {
+  "cat": "shapes",
+  "name": "Hexalate",
+  "who": "O",
+  "what": "Rotate the hexagon rings to match the colours",
+  "app": "hexalate.desktop"
+ },
+ {
+  "cat": "logic",
+  "name": "Galaxies",
+  "who": "O",
+  "what": "Divide the grid into symmetric shapes",
+  "app": "sgt-galaxies.desktop"
+ },
+ {
+  "cat": "logic",
+  "name": "Dominosa",
+  "who": "O",
+  "what": "Find where every domino lies",
+  "app": "sgt-dominosa.desktop"
+ },
+ {
+  "cat": "logic",
+  "name": "Skyscrapers",
+  "who": "O",
+  "what": "Fill the grid with towers seen from the edges",
+  "app": "sgt-towers.desktop"
+ },
+ {
+  "cat": "logic",
+  "name": "Train Tracks",
+  "who": "O",
+  "what": "Lay a track that matches the counts",
+  "app": "sgt-tracks.desktop"
+ },
+ {
+  "cat": "logic",
+  "name": "Magnets",
+  "who": "O",
+  "what": "Place magnets so like poles never touch",
+  "app": "sgt-magnets.desktop"
+ },
+ {
+  "cat": "logic",
+  "name": "Range",
+  "who": "O",
+  "what": "Shade squares so each number sees the right count",
+  "app": "sgt-range.desktop"
+ },
+ {
+  "cat": "logic",
+  "name": "Pearl",
+  "who": "O",
+  "what": "Draw one loop through the black and white pearls",
+  "app": "sgt-pearl.desktop"
+ },
+ {
+  "cat": "logic",
+  "name": "Slant",
+  "who": "O",
+  "what": "Draw diagonals with no closed loops",
+  "app": "sgt-slant.desktop"
+ },
+ {
+  "cat": "logic",
+  "name": "Filling",
+  "who": "O",
+  "what": "Fill regions so each holds its own number",
+  "app": "sgt-filling.desktop"
+ },
+ {
+  "cat": "logic",
+  "name": "Ghosts & Mirrors",
+  "who": "O",
+  "what": "Place ghosts, vampires and zombies using mirrors",
+  "app": "sgt-undead.desktop"
+ },
+ {
+  "cat": "logic",
+  "name": "Unruly",
+  "who": "O",
+  "what": "Black and white squares, never three in a row",
+  "app": "sgt-unruly.desktop"
+ },
+ {
+  "cat": "logic",
+  "name": "Mosaic",
+  "who": "O",
+  "what": "Shade squares from the number clues",
+  "app": "sgt-mosaic.desktop"
+ },
+ {
+  "cat": "logic",
+  "name": "Palisade",
+  "who": "O",
+  "what": "Split the grid into equal regions",
+  "app": "sgt-palisade.desktop"
+ },
+ {
+  "cat": "logic",
+  "name": "Singles",
+  "who": "O",
+  "what": "Black out numbers so none repeats",
+  "app": "sgt-singles.desktop"
+ },
+ {
+  "cat": "logic",
+  "name": "Inertia",
+  "who": "O",
+  "what": "Slide to collect every gem without hitting mines",
+  "app": "sgt-inertia.desktop"
+ },
+ {
+  "cat": "logic",
+  "name": "Black Box",
+  "who": "O",
+  "what": "Find hidden balls by firing light rays",
+  "app": "sgt-blackbox.desktop"
+ },
+ {
+  "cat": "logic",
+  "name": "Rectangles",
+  "who": "O",
+  "what": "Split the grid into rectangles of the right size",
+  "app": "sgt-rect.desktop"
+ },
+ {
+  "cat": "logic",
+  "name": "Network",
+  "who": "O",
+  "what": "Rotate tiles to connect the network",
+  "app": "sgt-net.desktop"
+ },
+ {
+  "cat": "memory",
+  "name": "Memory Cards",
+  "who": "Y",
+  "what": "Classic picture memory cards",
+  "app": "lmemory.desktop"
+ },
+ {
+  "cat": "history",
+  "name": "0 A.D. Ancient Empires",
+  "who": "O",
+  "what": "Build an ancient civilisation: Mauryan India, Rome, Egypt and more",
+  "app": "0ad.desktop"
+ },
+ {
+  "cat": "history",
+  "name": "Civilisation",
+  "who": "O",
+  "what": "Grow a civilisation from the Stone Age to space travel (Freeciv)",
+  "app": "org.freeciv.gtk322.desktop"
+ },
+ {
+  "cat": "build",
+  "name": "Transport Tycoon",
+  "who": "O",
+  "what": "Run a transport company: trains, buses, ships and planes (OpenTTD)",
+  "app": "openttd.desktop"
+ },
+ {
+  "cat": "build",
+  "name": "Simutrans",
+  "who": "O",
+  "what": "Connect towns with bus, train and ship lines",
+  "app": "simutrans.desktop"
+ },
+ {
+  "cat": "build",
+  "name": "Widelands",
+  "who": "O",
+  "what": "Build a settlement where every good must be produced",
+  "app": "org.widelands.Widelands.desktop"
+ },
+ {
+  "cat": "strategy",
+  "name": "Battle for Wesnoth",
+  "who": "O",
+  "what": "Turn-based strategy with story campaigns",
+  "app": "org.wesnoth.Wesnoth-1.16.desktop"
+ },
+ {
+  "cat": "build",
+  "name": "City Planner",
+  "who": "O",
+  "what": "Plan a city: jobs, power, pollution and money (LinCity)",
+  "app": "lincity-ng.desktop"
+ },
+ {
+  "cat": "build",
+  "name": "Luanti Block World",
+  "who": "B",
+  "what": "Build anything in a world of blocks, offline",
+  "app": "org.luanti.luanti.desktop"
+ },
+ {
+  "cat": "adventure",
+  "name": "OpenClonk",
+  "who": "O",
+  "what": "Mine, build and explore with a team of clonks",
+  "app": "openclonk.desktop"
+ },
+ {
+  "cat": "space",
+  "name": "Planetarium",
+  "who": "B",
+  "what": "See the night sky, planets and stars (Stellarium)",
+  "app": "org.stellarium.Stellarium.desktop"
+ },
+ {
+  "cat": "space",
+  "name": "Star Atlas",
+  "who": "O",
+  "what": "Look up stars, planets and comets (KStars)",
+  "app": "org.kde.kstars.desktop"
+ },
+ {
+  "cat": "physics",
+  "name": "Physics Lab",
+  "who": "O",
+  "what": "Build experiments with forces, springs and gravity (Step)",
+  "app": "org.kde.step.desktop"
+ },
+ {
+  "cat": "chembio",
+  "name": "Periodic Table",
+  "who": "O",
+  "what": "Explore every chemical element (Kalzium)",
+  "app": "org.kde.kalzium.desktop"
+ },
+ {
+  "cat": "physics",
+  "name": "Powder Toy",
+  "who": "B",
+  "what": "Physics and chemistry sandbox: fire, water, electricity",
+  "app": "uk.co.powdertoy.tpt.desktop"
+ },
+ {
+  "cat": "physics",
+  "name": "Draw Physics",
+  "who": "B",
+  "what": "Draw shapes that fall and roll to solve each level",
+  "app": "numptyphysics.desktop"
+ },
+ {
+  "cat": "geo",
+  "name": "World Globe",
+  "who": "B",
+  "what": "Spin a 3D globe and read maps of the world",
+  "app": "org.kde.marble.desktop"
+ },
+ {
+  "cat": "geo",
+  "name": "Map Quiz",
+  "who": "B",
+  "what": "Countries, capitals and flags quiz (KGeography)",
+  "app": "org.kde.kgeography.desktop"
+ },
+ {
+  "cat": "space",
+  "name": "Endless Sky",
+  "who": "O",
+  "what": "Fly a starship: explore, trade and discover the galaxy",
+  "app": "io.github.endless_sky.endless_sky.desktop"
+ },
+ {
+  "cat": "coding",
+  "name": "Scratch",
+  "who": "B",
+  "what": "Make games and animations with code blocks",
+  "app": "edu.mit.Scratch.desktop"
+ },
+ {
+  "cat": "coding",
+  "name": "Blockly Games",
+  "who": "B",
+  "what": "Coding puzzles: maze, bird, turtle, music (offline)",
+  "command": "firefox --new-window \"file:///media/Media/Lessons/Blockly Games/blockly-games/en/index.html\"",
+  "icon": "applications-development"
+ },
+ {
+  "cat": "coding",
+  "name": "Robot Coding",
+  "who": "O",
+  "what": "Program robots to explore a planet (Colobot)",
+  "app": "colobot.desktop"
+ },
+ {
+  "cat": "coding",
+  "name": "Turtle Drawing",
+  "who": "B",
+  "what": "Draw pictures by giving the turtle commands (KTurtle)",
+  "app": "org.kde.kturtle.desktop"
+ },
+ {
+  "cat": "coding",
+  "name": "Python Coding",
+  "who": "O",
+  "what": "Write real Python programs (Thonny)",
+  "app": "org.thonny.Thonny.desktop"
+ },
+ {
+  "cat": "music",
+  "name": "Code Music",
+  "who": "O",
+  "what": "Write code that plays music (Sonic Pi)",
+  "app": "net.sonic_pi.SonicPi.desktop"
+ },
+ {
+  "cat": "music",
+  "name": "Ear Training",
+  "who": "O",
+  "what": "Recognise notes, intervals and chords (Minuet)",
+  "app": "org.kde.minuet.desktop"
+ },
+ {
+  "cat": "music",
+  "name": "Piano Lessons",
+  "who": "B",
+  "what": "Play along with songs on screen (Piano Booster)",
+  "app": "pianobooster.desktop"
+ },
+ {
+  "cat": "art",
+  "name": "Tux Paint",
+  "who": "Y",
+  "what": "Drawing with stamps and sound effects",
+  "app": "tuxpaint.desktop"
+ },
+ {
+  "cat": "art",
+  "name": "Krita Painting",
+  "who": "O",
+  "what": "Digital painting with real brushes",
+  "app": "org.kde.krita.desktop"
+ },
+ {
+  "cat": "art",
+  "name": "Animation Studio",
+  "who": "O",
+  "what": "Draw cartoons frame by frame (Pencil2D)",
+  "app": "org.pencil2d.Pencil2D.desktop"
+ },
+ {
+  "cat": "typing",
+  "name": "Typing Tutor",
+  "who": "O",
+  "what": "Learn to touch type, lesson by lesson (KTouch)",
+  "app": "org.kde.ktouch.desktop"
+ },
+ {
+  "cat": "typing",
+  "name": "Typing Game",
+  "who": "Y",
+  "what": "Type the letters to catch the fish (Tux Typing)",
+  "app": "tuxtype.desktop"
+ },
+ {
+  "cat": "typing",
+  "name": "Typing Course",
+  "who": "O",
+  "what": "Typing course with speed tests (Klavaro)",
+  "app": "klavaro.desktop"
+ },
+ {
+  "cat": "words",
+  "name": "Hangman",
+  "who": "B",
+  "what": "Guess the word letter by letter",
+  "app": "org.kde.khangman.desktop"
+ },
+ {
+  "cat": "words",
+  "name": "Anagrams",
+  "who": "O",
+  "what": "Unscramble the letters to find the word",
+  "app": "org.kde.kanagram.desktop"
+ },
+ {
+  "cat": "words",
+  "name": "Flashcards",
+  "who": "O",
+  "what": "Quiz yourself with flashcards (KWordQuiz)",
+  "app": "org.kde.kwordquiz.desktop"
+ },
+ {
+  "cat": "words",
+  "name": "Vocabulary Trainer",
+  "who": "O",
+  "what": "Learn words in another language (Parley)",
+  "app": "org.kde.parley.desktop"
+ },
+ {
+  "cat": "reading",
+  "name": "Letters and Sounds",
+  "who": "Y",
+  "what": "Hear a letter and type it (KLettres)",
+  "app": "org.kde.klettres.desktop"
+ },
+ {
+  "cat": "board",
+  "name": "Chess",
+  "who": "B",
+  "what": "Play chess against the computer",
+  "app": "org.gnome.Chess.desktop"
+ },
+ {
+  "cat": "board",
+  "name": "Go",
+  "who": "O",
+  "what": "The ancient board game of territory (Kigo)",
+  "app": "org.kde.kigo.desktop"
+ },
+ {
+  "cat": "board",
+  "name": "Reversi",
+  "who": "B",
+  "what": "Flip your opponent's pieces",
+  "app": "org.gnome.Reversi.desktop"
+ },
+ {
+  "cat": "board",
+  "name": "Four in a Row",
+  "who": "B",
+  "what": "Drop discs to make a line of four",
+  "app": "org.gnome.Four-in-a-row.desktop"
+ },
+ {
+  "cat": "board",
+  "name": "Five in a Row",
+  "who": "B",
+  "what": "Noughts and crosses on a big board (Bovo)",
+  "app": "org.kde.bovo.desktop"
+ },
+ {
+  "cat": "board",
+  "name": "Naval Battle",
+  "who": "B",
+  "what": "Find and sink the hidden ships",
+  "app": "org.kde.knavalbattle.desktop"
+ },
+ {
+  "cat": "board",
+  "name": "Dots and Boxes",
+  "who": "B",
+  "what": "Join dots to close boxes",
+  "app": "org.kde.ksquares.desktop"
+ },
+ {
+  "cat": "board",
+  "name": "Jumping Cubes",
+  "who": "O",
+  "what": "Take over the board square by square",
+  "app": "org.kde.kjumpingcube.desktop"
+ },
+ {
+  "cat": "board",
+  "name": "Minesweeper",
+  "who": "O",
+  "what": "Clear the field using the number clues",
+  "app": "org.gnome.Mines.desktop"
+ },
+ {
+  "cat": "board",
+  "name": "Robots",
+  "who": "B",
+  "what": "Lure the robots into crashing into each other",
+  "app": "org.gnome.Robots.desktop"
+ },
+ {
+  "cat": "adventure",
+  "name": "SuperTux",
+  "who": "B",
+  "what": "Run and jump through the levels",
+  "app": "supertux2.desktop"
+ },
+ {
+  "cat": "racing",
+  "name": "Kart Racing",
+  "who": "B",
+  "what": "Race karts on fun tracks (SuperTuxKart)",
+  "app": "supertuxkart.desktop"
+ },
+ {
+  "cat": "racing",
+  "name": "Pixel Wheels",
+  "who": "B",
+  "what": "Top-down car racing",
+  "app": "com.agateau.PixelWheels.desktop"
+ },
+ {
+  "cat": "adventure",
+  "name": "Frogatto",
+  "who": "B",
+  "what": "Adventure as a frog through a cartoon world",
+  "app": "frogatto.desktop"
+ },
+ {
+  "cat": "racing",
+  "name": "Tux Racer",
+  "who": "B",
+  "what": "Slide the penguin downhill and grab fish",
+  "app": "net.sourceforge.extremetuxracer.desktop"
+ },
+ {
+  "cat": "arcade",
+  "name": "Frozen Bubble",
+  "who": "B",
+  "what": "Shoot bubbles to pop groups of three",
+  "app": "frozen-bubble.desktop"
+ },
+ {
+  "cat": "arcade",
+  "name": "Neverball",
+  "who": "B",
+  "what": "Tilt the floor to roll the ball to the goal",
+  "app": "neverball.desktop"
+ },
+ {
+  "cat": "racing",
+  "name": "Mini Golf 3D",
+  "who": "B",
+  "what": "Mini golf with real slopes (Neverputt)",
+  "app": "neverputt.desktop"
+ },
+ {
+  "cat": "racing",
+  "name": "Mini Golf",
+  "who": "B",
+  "what": "Mini golf courses (Kolf)",
+  "app": "org.kde.kolf.desktop"
+ },
+ {
+  "cat": "racing",
+  "name": "Pool and Snooker",
+  "who": "O",
+  "what": "Pool with real ball physics (FooBillard)",
+  "app": "foobillardplus.desktop"
+ },
+ {
+  "cat": "arcade",
+  "name": "Brick Breaker",
+  "who": "B",
+  "what": "Bounce the ball to break every brick",
+  "app": "org.kde.kbreakout.desktop"
+ },
+ {
+  "cat": "arcade",
+  "name": "Falling Blocks",
+  "who": "B",
+  "what": "Fit the falling blocks into full rows",
+  "app": "org.kde.kblocks.desktop"
+ },
+ {
+  "cat": "arcade",
+  "name": "Kapman",
+  "who": "B",
+  "what": "Eat the dots and avoid the ghosts",
+  "app": "org.kde.kapman.desktop"
+ },
+ {
+  "cat": "racing",
+  "name": "Air Hockey",
+  "who": "B",
+  "what": "Air hockey against the computer (TuxPuck)",
+  "app": "tuxpuck.desktop"
+ },
+ {
+  "cat": "adventure",
+  "name": "Gold Runner",
+  "who": "B",
+  "what": "Collect the gold, dig traps for the enemies",
+  "app": "org.kde.kgoldrunner.desktop"
+ },
+ {
+  "cat": "shapes",
+  "name": "Toy Train",
+  "who": "B",
+  "what": "Lay the track for the toy train (Li-ri)",
+  "app": "io.github.petitlapin.Li-ri.desktop"
+ },
+ {
+  "cat": "arcade",
+  "name": "Bounce",
+  "who": "B",
+  "what": "Build walls to trap the bouncing balls",
+  "app": "org.kde.kbounce.desktop"
+ },
+ {
+  "cat": "arcade",
+  "name": "Dodge",
+  "who": "B",
+  "what": "Dodge the red balls as long as you can (Kollision)",
+  "app": "org.kde.kollision.desktop"
+ },
+ {
+  "cat": "little",
+  "name": "Potato Guy",
+  "who": "Y",
+  "what": "Dress up the potato with stickers",
+  "app": "org.kde.ktuberling.desktop"
+ },
+ {
+  "cat": "arcade",
+  "name": "Snake",
+  "who": "B",
+  "what": "Eat to grow, don't crash (Nibbles)",
+  "app": "org.gnome.Nibbles.desktop"
+ },
+ {
+  "cat": "web",
+  "name": "Code.org",
+  "who": "B",
+  "what": "Online coding lessons and Hour of Code games",
+  "command": "firefox --new-window https://code.org/",
+  "icon": "web-browser"
+ },
+ {
+  "cat": "web",
+  "name": "NASA Space Place",
+  "who": "B",
+  "what": "NASA's space and Earth science site for kids",
+  "command": "firefox --new-window https://spaceplace.nasa.gov/",
+  "icon": "web-browser"
+ },
+ {
+  "cat": "web",
+  "name": "Nat Geo Kids",
+  "who": "B",
+  "what": "Animals, places and science from National Geographic",
+  "command": "firefox --new-window https://kids.nationalgeographic.com/",
+  "icon": "web-browser"
+ },
+ {
+  "cat": "web",
+  "name": "PBS Kids",
+  "who": "Y",
+  "what": "Learning games and videos for young children",
+  "command": "firefox --new-window https://pbskids.org/",
+  "icon": "web-browser"
+ },
+ {
+  "cat": "web",
+  "name": "Starfall",
+  "who": "Y",
+  "what": "Learn to read with phonics games and songs",
+  "command": "firefox --new-window https://www.starfall.com/h/",
+  "icon": "web-browser"
+ },
+ {
+  "cat": "web",
+  "name": "StoryWeaver",
+  "who": "B",
+  "what": "Free picture storybooks, including Marathi and Hindi",
+  "command": "firefox --new-window https://storyweaver.org.in/",
+  "icon": "web-browser"
+ },
+ {
+  "cat": "web",
+  "name": "Typing.com",
+  "who": "O",
+  "what": "Online typing lessons and tests",
+  "command": "firefox --new-window https://www.typing.com/",
+  "icon": "web-browser"
+ },
+ {
+  "cat": "web",
+  "name": "Scratch Online",
+  "who": "O",
+  "what": "Scratch on the web: share and remix projects",
+  "command": "firefox --new-window https://scratch.mit.edu/",
+  "icon": "web-browser"
+ },
+ {
+  "cat": "web",
+  "name": "DIKSHA {STATE}",
+  "who": "O",
+  "what": "State-board lessons and quizzes online",
+  "command": "firefox --new-window https://diksha.gov.in/",
+  "icon": "web-browser"
+ },
+ {
+  "cat": "logic",
+  "name": "KSudoku",
+  "who": "O",
+  "what": "Sudoku in many shapes and sizes",
+  "app": "org.kde.ksudoku.desktop"
+ },
+ {
+  "cat": "shapes",
+  "name": "Rolling Cube",
+  "who": "O",
+  "what": "Roll the cube to collect the blue squares",
+  "app": "sgt-cube.desktop"
+ },
+ {
+  "cat": "shapes",
+  "name": "Flip",
+  "who": "O",
+  "what": "Flip squares to make the grid all one colour",
+  "app": "sgt-flip.desktop"
+ },
+ {
+  "cat": "shapes",
+  "name": "Twiddle",
+  "who": "O",
+  "what": "Rotate blocks of numbers back into order",
+  "app": "sgt-twiddle.desktop"
+ },
+ {
+  "cat": "shapes",
+  "name": "Netslide",
+  "who": "O",
+  "what": "Slide rows to reconnect the network",
+  "app": "sgt-netslide.desktop"
+ },
+ {
+  "cat": "shapes",
+  "name": "Same Game",
+  "who": "B",
+  "what": "Clear groups of the same colour for big scores",
+  "app": "sgt-samegame.desktop"
+ },
+ {
+  "cat": "build",
+  "name": "Block World: Classic",
+  "who": "B",
+  "what": "Mine, craft and build in a peaceful world (Minetest Game)",
+  "command": "/usr/bin/flatpak run org.luanti.luanti --go --gameid minetest_game --world /home/user/.var/app/org.luanti.luanti/.minetest/worlds/kids-minetest_game",
+  "icon": "org.luanti.luanti"
+ },
+ {
+  "cat": "build",
+  "name": "Block World: VoxeLibre",
+  "who": "O",
+  "what": "Minecraft-style survival: farm, build and explore",
+  "command": "/usr/bin/flatpak run org.luanti.luanti --go --gameid mineclone2 --world /home/user/.var/app/org.luanti.luanti/.minetest/worlds/kids-mineclone2",
+  "icon": "org.luanti.luanti"
+ },
+ {
+  "cat": "build",
+  "name": "Block World: Repixture",
+  "who": "B",
+  "what": "Gentle survival in green, mostly peaceful lands",
+  "command": "/usr/bin/flatpak run org.luanti.luanti --go --gameid repixture --world /home/user/.var/app/org.luanti.luanti/.minetest/worlds/kids-repixture",
+  "icon": "org.luanti.luanti"
+ },
+ {
+  "cat": "build",
+  "name": "Block World: Asuna",
+  "who": "B",
+  "what": "Explore beautiful biomes, then build and create",
+  "command": "/usr/bin/flatpak run org.luanti.luanti --go --gameid asuna --world /home/user/.var/app/org.luanti.luanti/.minetest/worlds/kids-asuna",
+  "icon": "org.luanti.luanti"
+ },
+ {
+  "cat": "build",
+  "name": "Block World: Build a City",
+  "who": "O",
+  "what": "Build roads and shops and grow your own city",
+  "command": "/usr/bin/flatpak run org.luanti.luanti --go --gameid buildacity --world /home/user/.var/app/org.luanti.luanti/.minetest/worlds/kids-buildacity",
+  "icon": "org.luanti.luanti"
+ },
+ {
+  "cat": "build",
+  "name": "Block World: Tutorial",
+  "who": "B",
+  "what": "Learn to move, dig and build in Luanti step by step",
+  "command": "/usr/bin/flatpak run org.luanti.luanti --go --gameid tutorial --world /home/user/.var/app/org.luanti.luanti/.minetest/worlds/kids-tutorial",
+  "icon": "org.luanti.luanti"
+ },
+ {
+  "cat": "logic",
+  "name": "NodeCore",
+  "who": "O",
+  "what": "Discover how this strange world works and invent tools",
+  "command": "/usr/bin/flatpak run org.luanti.luanti --go --gameid nodecore --world /home/user/.var/app/org.luanti.luanti/.minetest/worlds/kids-nodecore",
+  "icon": "org.luanti.luanti"
+ },
+ {
+  "cat": "logic",
+  "name": "Laser Puzzles (Lazarr)",
+  "who": "O",
+  "what": "Point the lasers at the targets to open each level",
+  "command": "/usr/bin/flatpak run org.luanti.luanti --go --gameid lazarr --world /home/user/.var/app/org.luanti.luanti/.minetest/worlds/kids-lazarr",
+  "icon": "org.luanti.luanti"
+ },
+ {
+  "cat": "logic",
+  "name": "Block Maze",
+  "who": "B",
+  "what": "Find your way out of 3D mazes",
+  "command": "/usr/bin/flatpak run org.luanti.luanti --go --gameid labyrinth --world /home/user/.var/app/org.luanti.luanti/.minetest/worlds/kids-labyrinth",
+  "icon": "org.luanti.luanti"
+ },
+ {
+  "cat": "logic",
+  "name": "Colour Hop",
+  "who": "B",
+  "what": "Hop the blobs across the board to bring back colour",
+  "command": "/usr/bin/flatpak run org.luanti.luanti --go --gameid colourhop --world /home/user/.var/app/org.luanti.luanti/.minetest/worlds/kids-colourhop",
+  "icon": "org.luanti.luanti"
+ },
+ {
+  "cat": "logic",
+  "name": "Sokoblox",
+  "who": "O",
+  "what": "Roll blocks onto their targets",
+  "command": "/usr/bin/flatpak run org.luanti.luanti --go --gameid sokoblox_game --world /home/user/.var/app/org.luanti.luanti/.minetest/worlds/kids-sokoblox_game",
+  "icon": "org.luanti.luanti"
+ },
+ {
+  "cat": "logic",
+  "name": "Boxworld 3D",
+  "who": "O",
+  "what": "Push boxes onto the marbles, avoid the obstacles",
+  "command": "/usr/bin/flatpak run org.luanti.luanti --go --gameid boxworld3d --world /home/user/.var/app/org.luanti.luanti/.minetest/worlds/kids-boxworld3d",
+  "icon": "org.luanti.luanti"
+ },
+ {
+  "cat": "logic",
+  "name": "Slide Space",
+  "who": "B",
+  "what": "Slide until you stop: plan your path to the goal",
+  "command": "/usr/bin/flatpak run org.luanti.luanti --go --gameid slide_space --world /home/user/.var/app/org.luanti.luanti/.minetest/worlds/kids-slide_space",
+  "icon": "org.luanti.luanti"
+ },
+ {
+  "cat": "logic",
+  "name": "Citadel",
+  "who": "O",
+  "what": "Time-travel puzzles: work with your past self",
+  "command": "/usr/bin/flatpak run org.luanti.luanti --go --gameid citadel --world /home/user/.var/app/org.luanti.luanti/.minetest/worlds/kids-citadel",
+  "icon": "org.luanti.luanti"
+ },
+ {
+  "cat": "shapes",
+  "name": "Klots Sliding Blocks",
+  "who": "O",
+  "what": "Sliding block puzzles in a 3D world",
+  "command": "/usr/bin/flatpak run org.luanti.luanti --go --gameid klots --world /home/user/.var/app/org.luanti.luanti/.minetest/worlds/kids-klots",
+  "icon": "org.luanti.luanti"
+ },
+ {
+  "cat": "adventure",
+  "name": "Little Ladybug",
+  "who": "Y",
+  "what": "Be a little ladybug exploring a big garden",
+  "command": "/usr/bin/flatpak run org.luanti.luanti --go --gameid littlelady --world /home/user/.var/app/org.luanti.luanti/.minetest/worlds/kids-littlelady",
+  "icon": "org.luanti.luanti"
+ },
+ {
+  "cat": "adventure",
+  "name": "Glitch",
+  "who": "O",
+  "what": "Jump through cyberspace collecting electrons",
+  "command": "/usr/bin/flatpak run org.luanti.luanti --go --gameid glitch --world /home/user/.var/app/org.luanti.luanti/.minetest/worlds/kids-glitch",
+  "icon": "org.luanti.luanti"
+ },
+ {
+  "cat": "adventure",
+  "name": "Piranesi",
+  "who": "O",
+  "what": "Explore a house whose rooms bend space",
+  "command": "/usr/bin/flatpak run org.luanti.luanti --go --gameid piranesi_redo --world /home/user/.var/app/org.luanti.luanti/.minetest/worlds/kids-piranesi_redo",
+  "icon": "org.luanti.luanti"
+ },
+ {
+  "cat": "adventure",
+  "name": "Cave Story",
+  "who": "O",
+  "what": "Explore caves and save the gentle Mimiga villagers",
+  "flatpak": "com.gitlab.coringao.cavestory-nx"
+ },
+ {
+  "cat": "adventure",
+  "name": "Shattered Pixel Dungeon",
+  "who": "O",
+  "what": "Explore a dungeon, find gear and outsmart the bosses",
+  "flatpak": "com.shatteredpixel.shatteredpixeldungeon"
+ },
+ {
+  "cat": "adventure",
+  "name": "Karambola",
+  "who": "B",
+  "what": "Rescue fruit friends lost in the four seasons",
+  "flatpak": "com.agatanawrot.karambola"
+ },
+ {
+  "cat": "adventure",
+  "name": "Dragon's Apprentice",
+  "who": "O",
+  "what": "Wake the dragon and save the city of Ovun",
+  "flatpak": "com.endlessnetwork.dragonsapprentice"
+ },
+ {
+  "cat": "adventure",
+  "name": "The Passage",
+  "who": "O",
+  "what": "Hack the world to find a hidden map on a strange planet",
+  "flatpak": "com.endlessnetwork.passage"
+ },
+ {
+  "cat": "adventure",
+  "name": "Midnightmare Teddy",
+  "who": "O",
+  "what": "Fight off toys in a dream; Math Mode turns sums into power",
+  "flatpak": "com.endlessnetwork.MidnightmareTeddy"
+ },
+ {
+  "cat": "reading",
+  "name": "Fablemaker",
+  "who": "B",
+  "what": "Read Aesop's fables, then change the characters and words",
+  "flatpak": "com.endlessnetwork.fablemaker"
+ },
+ {
+  "cat": "adventure",
+  "name": "Little Adventure",
+  "who": "B",
+  "what": "Help Gordon find the pieces to fix the village well",
+  "flatpak": "org.dupot.littleadventure"
+ },
+ {
+  "cat": "adventure",
+  "name": "Beneath a Steel Sky",
+  "who": "O",
+  "what": "Point and click: escape a city in the sky with robot Joey",
+  "app": "beneath-a-steel-sky.desktop"
+ },
+ {
+  "cat": "adventure",
+  "name": "Flight of the Amazon Queen",
+  "who": "O",
+  "what": "Point and click: a pilot's jungle adventure",
+  "app": "flight-of-the-amazon-queen.desktop"
+ },
+ {
+  "cat": "adventure",
+  "name": "Lure of the Temptress",
+  "who": "O",
+  "what": "Point and click: free a medieval town",
+  "app": "lure-of-the-temptress.desktop"
+ },
+ {
+  "cat": "adventure",
+  "name": "Mr. Rescue",
+  "who": "B",
+  "what": "Be a firefighter and save people from burning buildings",
+  "app": "mrrescue.desktop"
+ },
+ {
+  "cat": "adventure",
+  "name": "Abe's Amazing Adventure",
+  "who": "B",
+  "what": "Explore an ancient tomb full of traps and treasure",
+  "app": "abe.desktop"
+ },
+ {
+  "cat": "adventure",
+  "name": "Rocks'n'Diamonds",
+  "who": "B",
+  "what": "Dig for diamonds and dodge the falling rocks",
+  "app": "rocksndiamonds.desktop"
+ },
+ {
+  "cat": "adventure",
+  "name": "Text Adventure: Lost Pig",
+  "who": "O",
+  "what": "Type commands to help Grunk the orc find a lost pig",
+  "command": "/usr/bin/flatpak run io.github.garglk.Gargoyle /home/user/Games/TextAdventures/LostPig.z8",
+  "icon": "io.github.garglk.Gargoyle"
+ },
+ {
+  "cat": "adventure",
+  "name": "Text Adventure: The Dreamhold",
+  "who": "O",
+  "what": "Explore a wizard's tower; teaches how text adventures work",
+  "command": "/usr/bin/flatpak run io.github.garglk.Gargoyle /home/user/Games/TextAdventures/dreamhold.z8",
+  "icon": "io.github.garglk.Gargoyle"
+ },
+ {
+  "cat": "adventure",
+  "name": "Text Adventure: Bronze",
+  "who": "O",
+  "what": "Beauty and the Beast as a story you type your way through",
+  "command": "/usr/bin/flatpak run io.github.garglk.Gargoyle /home/user/Games/TextAdventures/Bronze.zblorb",
+  "icon": "io.github.garglk.Gargoyle"
+ },
+ {
+  "cat": "build",
+  "name": "Block World: Mineclonia",
+  "who": "O",
+  "what": "Minecraft-style survival, closest to today's Minecraft",
+  "command": "/usr/bin/flatpak run org.luanti.luanti --go --gameid mineclonia --world /home/user/.var/app/org.luanti.luanti/.minetest/worlds/kids-mineclonia",
+  "icon": "org.luanti.luanti"
+ },
+ {
+  "cat": "build",
+  "name": "Block World: Circuits",
+  "who": "O",
+  "what": "Redstone-style wires, switches, lamps, pistons and a code block (creative)",
+  "command": "/usr/bin/flatpak run org.luanti.luanti --go --gameid minetest_game --world /home/user/.var/app/org.luanti.luanti/.minetest/worlds/kids-circuits",
+  "icon": "org.luanti.luanti"
+ },
+ {
+  "cat": "art",
+  "name": "Goxel Block Builder",
+  "who": "B",
+  "what": "Plan a build block by block in 3D before making it in the game",
+  "flatpak": "io.github.guillaumechereau.Goxel"
+ },
+ {
+  "cat": "art",
+  "name": "Blockbench",
+  "who": "O",
+  "what": "Make Minecraft-style skins, block models and textures",
+  "flatpak": "net.blockbench.Blockbench"
+ },
+ {
+  "cat": "web",
+  "name": "Code.org Minecraft",
+  "who": "B",
+  "what": "Coding puzzles with Steve, Alex and creepers (online)",
+  "command": "firefox --new-window https://code.org/minecraft",
+  "icon": "web-browser"
+ },
+ {
+  "cat": "logic",
+  "name": "Atom4",
+  "who": "O",
+  "what": "Mix colours on a grid to make four in a row",
+  "command": "/usr/games/atom4",
+  "icon": "applications-games"
+ },
+ {
+  "cat": "logic",
+  "name": "Groundhog",
+  "who": "B",
+  "what": "Turn pipes to guide balls into matching holes",
+  "command": "/usr/games/groundhog",
+  "icon": "applications-games"
+ },
+ {
+  "cat": "arcade",
+  "name": "Komi the Space Frog",
+  "who": "B",
+  "what": "Swing on your tongue to collect coins in space",
+  "command": "/usr/games/komi",
+  "icon": "applications-games"
+ },
+ {
+  "cat": "adventure",
+  "name": "Magic Maze",
+  "who": "B",
+  "what": "Find your way through a maze to rescue the princess",
+  "command": "/usr/games/magicmaze",
+  "icon": "applications-games"
+ },
+ {
+  "cat": "adventure",
+  "name": "The Maze of Galious",
+  "who": "O",
+  "what": "Explore a castle maze in a retro platform quest",
+  "command": "/usr/games/mog",
+  "icon": "applications-games"
+ },
+ {
+  "cat": "adventure",
+  "name": "Pachi el Marciano",
+  "who": "B",
+  "what": "Jump through rooms with Pachi the little alien",
+  "command": "/usr/games/pachi",
+  "icon": "applications-games"
+ },
+ {
+  "cat": "strategy",
+  "name": "Qonk",
+  "who": "B",
+  "what": "Send ships to win planets in a simple space game",
+  "command": "/usr/games/qonk",
+  "icon": "applications-games"
+ },
+ {
+  "cat": "board",
+  "name": "Shogi Variants",
+  "who": "O",
+  "what": "Play Japanese chess and its variants with the computer",
+  "command": "/usr/games/shogivar",
+  "icon": "applications-games"
+ },
+ {
+  "cat": "arcade",
+  "name": "XBlast TNT",
+  "who": "B",
+  "what": "Bomberman-style party game for friends",
+  "command": "/usr/games/xblast-tnt",
+  "icon": "applications-games"
+ },
+ {
+  "cat": "arcade",
+  "name": "XBubble",
+  "who": "B",
+  "what": "Shoot bubbles to pop groups of the same colour",
+  "command": "/usr/games/xbubble",
+  "icon": "applications-games"
+ },
+ {
+  "cat": "board",
+  "name": "XChain",
+  "who": "O",
+  "what": "Build chain reactions to win the board",
+  "command": "/usr/games/xchain",
+  "icon": "applications-games"
+ },
+ {
+  "cat": "board",
+  "name": "XGammon Backgammon",
+  "who": "O",
+  "what": "Race your checkers home in backgammon",
+  "command": "/usr/games/xgammon",
+  "icon": "applications-games"
+ },
+ {
+  "cat": "arcade",
+  "name": "XInvaders 3D",
+  "who": "O",
+  "what": "Stop space invaders coming at you in 3D",
+  "command": "/usr/games/xinv3d",
+  "icon": "applications-games"
+ },
+ {
+  "cat": "typing",
+  "name": "XLetters",
+  "who": "B",
+  "what": "Type falling words before they land",
+  "command": "/usr/games/xletters",
+  "icon": "applications-games"
+ },
+ {
+  "cat": "board",
+  "name": "XPat2 Patience",
+  "who": "O",
+  "what": "Play many kinds of patience card games",
+  "command": "/usr/games/xpat2",
+  "icon": "applications-games"
+ },
+ {
+  "cat": "racing",
+  "name": "XRacer",
+  "who": "O",
+  "what": "Race futuristic hover ships on fast tracks",
+  "command": "/usr/games/xracer",
+  "icon": "applications-games"
+ },
+ {
+  "cat": "arcade",
+  "name": "XTron",
+  "who": "B",
+  "what": "Ride a light trail and trap your opponent",
+  "command": "/usr/games/xtron",
+  "icon": "applications-games"
+ },
+ {
+  "cat": "board",
+  "name": "XVier Four in a Row",
+  "who": "B",
+  "what": "Drop pieces to get four in a row",
+  "command": "/usr/games/xvier",
+  "icon": "applications-games"
+ },
+ {
+  "cat": "arcade",
+  "name": "Zatacka",
+  "who": "B",
+  "what": "Steer a growing line and avoid all the others",
+  "command": "/usr/games/zatacka",
+  "icon": "applications-games"
+ },
+ {
+  "cat": "library",
+  "name": "Space Picture of the Day",
+  "who": "B",
+  "what": "NASA's astronomy picture of every day since 1995, explained",
+  "command": "/usr/local/bin/library-open apod.nasa.gov_en_all",
+  "icon": "accessories-dictionary"
+ },
+ {
+  "cat": "reading",
+  "name": "Picture Story Books",
+  "who": "Y",
+  "what": "Free illustrated story books for young readers (Book Dash)",
+  "command": "/usr/local/bin/library-open booksdash_en_all",
+  "icon": "accessories-dictionary"
+ },
+ {
+  "cat": "reading",
+  "name": "African Story Book",
+  "who": "Y",
+  "what": "Hundreds of short picture stories for early readers",
+  "command": "/usr/local/bin/library-open africanstorybook.org_mul_all",
+  "icon": "accessories-dictionary"
+ },
+ {
+  "cat": "library",
+  "name": "VOA Learning English",
+  "who": "O",
+  "what": "News and stories in slow, simple English with audio",
+  "command": "/usr/local/bin/library-open voa_learning_en_all",
+  "icon": "accessories-dictionary"
+ },
+ {
+  "cat": "library",
+  "name": "Vikidia Kids Encyclopedia",
+  "who": "B",
+  "what": "An encyclopedia written for children aged 8 to 13",
+  "command": "/usr/local/bin/library-open vikidia_en_all_maxi",
+  "icon": "accessories-dictionary"
+ },
+ {
+  "cat": "music",
+  "name": "Sheet Music Library",
+  "who": "O",
+  "what": "Free classical sheet music to read and play (Mutopia)",
+  "command": "/usr/local/bin/library-open mutopiaproject.org_en_all",
+  "icon": "accessories-dictionary"
+ },
+ {
+  "cat": "geo",
+  "name": "World Map (offline)",
+  "who": "O",
+  "what": "Zoom into any country, city or street with no internet",
+  "command": "/usr/local/bin/library-open maps_en_all",
+  "icon": "accessories-dictionary"
+ },
+ {
+  "cat": "library",
+  "name": "Science Books (Gutenberg)",
+  "who": "O",
+  "what": "Classic books on maths, physics, chemistry and nature",
+  "command": "/usr/local/bin/library-open gutenberg_en_lcc-q",
+  "icon": "accessories-dictionary"
+ },
+ {
+  "cat": "library",
+  "name": "Geography Books (Gutenberg)",
+  "who": "O",
+  "what": "Classic books on geography, peoples and travel",
+  "command": "/usr/local/bin/library-open gutenberg_en_lcc-g",
+  "icon": "accessories-dictionary"
+ },
+ {
+  "cat": "library",
+  "name": "History Books (Gutenberg)",
+  "who": "O",
+  "what": "Classic books on world history and civilisations",
+  "command": "/usr/local/bin/library-open gutenberg_en_lcc-cdef",
+  "icon": "accessories-dictionary"
+ },
+ {
+  "cat": "library",
+  "name": "Art Books (Gutenberg)",
+  "who": "O",
+  "what": "Classic books on painting, drawing and architecture",
+  "command": "/usr/local/bin/library-open gutenberg_en_lcc-n",
+  "icon": "accessories-dictionary"
+ },
+ {
+  "cat": "library",
+  "name": "English Literature",
+  "who": "O",
+  "what": "Classic English novels, poems and plays",
+  "command": "/usr/local/bin/library-open gutenberg_en_lcc-pr",
+  "icon": "accessories-dictionary"
+ },
+ {
+  "cat": "library",
+  "name": "American Literature",
+  "who": "O",
+  "what": "Classic American novels and stories",
+  "command": "/usr/local/bin/library-open gutenberg_en_lcc-ps",
+  "icon": "accessories-dictionary"
+ },
+ {
+  "cat": "library",
+  "name": "Encyclopedias (Gutenberg)",
+  "who": "O",
+  "what": "Old encyclopedias and general reference books",
+  "command": "/usr/local/bin/library-open gutenberg_en_lcc-a",
+  "icon": "accessories-dictionary"
+ },
+ {
+  "cat": "library",
+  "name": "Technology Books (Gutenberg)",
+  "who": "O",
+  "what": "Classic books on engineering, crafts and how things are made",
+  "command": "/usr/local/bin/library-open gutenberg_en_lcc-t",
+  "icon": "accessories-dictionary"
+ },
+ {
+  "cat": "library",
+  "name": "Society Books (Gutenberg)",
+  "who": "O",
+  "what": "Classic books on money, trade and how societies work",
+  "command": "/usr/local/bin/library-open gutenberg_en_lcc-h",
+  "icon": "accessories-dictionary"
+ },
+ {
+  "cat": "music",
+  "name": "Music Books (Gutenberg)",
+  "who": "O",
+  "what": "Classic books about music and musicians",
+  "command": "/usr/local/bin/library-open gutenberg_en_lcc-m",
+  "icon": "accessories-dictionary"
+ },
+ {
+  "cat": "library",
+  "name": "Farming & Nature Books",
+  "who": "O",
+  "what": "Classic books on farming, gardening and animals",
+  "command": "/usr/local/bin/library-open gutenberg_en_lcc-s",
+  "icon": "accessories-dictionary"
+ },
+ {
+  "cat": "library",
+  "name": "Wikisource Classics",
+  "who": "O",
+  "what": "Original texts: famous speeches, poems and documents",
+  "command": "/usr/local/bin/library-open wikisource_en_all_maxi",
+  "icon": "accessories-dictionary"
+ },
+ {
+  "cat": "history",
+  "name": "Women in History",
+  "who": "O",
+  "what": "Stories of women who changed history (Smithsonian)",
+  "command": "/usr/local/bin/library-open womenshistory.si.edu_en_all",
+  "icon": "accessories-dictionary"
+ },
+ {
+  "cat": "library",
+  "name": "Humanities Textbooks",
+  "who": "O",
+  "what": "Free textbooks on art, music, languages and philosophy",
+  "command": "/usr/local/bin/library-open libretexts.org_en_human",
+  "icon": "accessories-dictionary"
+ },
+ {
+  "cat": "chembio",
+  "name": "Environment Encyclopedia",
+  "who": "O",
+  "what": "Climate, oceans, forests and ecosystems explained",
+  "command": "/usr/local/bin/library-open encyclopedie-environnement.org_en_all",
+  "icon": "accessories-dictionary"
+ },
+ {
+  "cat": "coding",
+  "name": "Python Manual (offline)",
+  "who": "O",
+  "what": "The full Python language guide and tutorial",
+  "command": "/usr/local/bin/library-open docs.python.org_en_all",
+  "icon": "accessories-dictionary"
+ },
+ {
+  "cat": "physics",
+  "name": "Fix-It Guides (iFixit)",
+  "who": "O",
+  "what": "Step-by-step photo guides to repairing real things",
+  "command": "/usr/local/bin/library-open ifixit_en_all",
+  "icon": "accessories-dictionary"
+ },
+ {
+  "cat": "chembio",
+  "name": "Wikispecies",
+  "who": "O",
+  "what": "Every living thing, sorted by family tree",
+  "command": "/usr/local/bin/library-open wikispecies_en_all_maxi",
+  "icon": "accessories-dictionary"
+ },
+ {
+  "cat": "library",
+  "name": "Open Textbooks",
+  "who": "O",
+  "what": "Free textbooks on every school subject",
+  "command": "/usr/local/bin/library-open open-textbook-library_en_all",
+  "icon": "accessories-dictionary"
+ },
+ {
+  "cat": "library",
+  "name": "TED Talks: Science",
+  "who": "O",
+  "what": "Short talks about science, with subtitles",
+  "command": "/usr/local/bin/library-open ted_mul_science",
+  "icon": "video-x-generic"
+ },
+ {
+  "cat": "library",
+  "name": "TED Talks: Animation",
+  "who": "O",
+  "what": "Short talks about animation, with subtitles",
+  "command": "/usr/local/bin/library-open ted_mul_animation",
+  "icon": "video-x-generic"
+ },
+ {
+  "cat": "library",
+  "name": "TED Talks: Biology",
+  "who": "O",
+  "what": "Short talks about biology, with subtitles",
+  "command": "/usr/local/bin/library-open ted_mul_biology",
+  "icon": "video-x-generic"
+ },
+ {
+  "cat": "library",
+  "name": "TED Talks: The Brain",
+  "who": "O",
+  "what": "Short talks about the brain, with subtitles",
+  "command": "/usr/local/bin/library-open ted_mul_brain",
+  "icon": "video-x-generic"
+ },
+ {
+  "cat": "library",
+  "name": "TED Talks: Music",
+  "who": "O",
+  "what": "Short talks about music, with subtitles",
+  "command": "/usr/local/bin/library-open ted_mul_music",
+  "icon": "video-x-generic"
+ },
+ {
+  "cat": "library",
+  "name": "TED Talks: History",
+  "who": "O",
+  "what": "Short talks about history, with subtitles",
+  "command": "/usr/local/bin/library-open ted_mul_history",
+  "icon": "video-x-generic"
+ },
+ {
+  "cat": "library",
+  "name": "TED Talks: Art",
+  "who": "O",
+  "what": "Short talks about art, with subtitles",
+  "command": "/usr/local/bin/library-open ted_mul_art",
+  "icon": "video-x-generic"
+ },
+ {
+  "cat": "library",
+  "name": "TED Talks: Creativity",
+  "who": "O",
+  "what": "Short talks about creativity, with subtitles",
+  "command": "/usr/local/bin/library-open ted_mul_creativity",
+  "icon": "video-x-generic"
+ },
+ {
+  "cat": "library",
+  "name": "TED Talks: Environment",
+  "who": "O",
+  "what": "Short talks about environment, with subtitles",
+  "command": "/usr/local/bin/library-open ted_mul_environment",
+  "icon": "video-x-generic"
+ },
+ {
+  "cat": "library",
+  "name": "TED Talks: Climate Change",
+  "who": "O",
+  "what": "Short talks about climate change, with subtitles",
+  "command": "/usr/local/bin/library-open ted_mul_climate-change",
+  "icon": "video-x-generic"
+ },
+ {
+  "cat": "library",
+  "name": "TED Talks: Innovation",
+  "who": "O",
+  "what": "Short talks about innovation, with subtitles",
+  "command": "/usr/local/bin/library-open ted_mul_innovation",
+  "icon": "video-x-generic"
+ },
+ {
+  "cat": "library",
+  "name": "TED Talks: The Future",
+  "who": "O",
+  "what": "Short talks about the future, with subtitles",
+  "command": "/usr/local/bin/library-open ted_mul_future",
+  "icon": "video-x-generic"
+ },
+ {
+  "cat": "library",
+  "name": "TED Talks: Humanity",
+  "who": "O",
+  "what": "Short talks about humanity, with subtitles",
+  "command": "/usr/local/bin/library-open ted_mul_humanity",
+  "icon": "video-x-generic"
+ },
+ {
+  "cat": "library",
+  "name": "TED Talks: Technology",
+  "who": "O",
+  "what": "Short talks about technology, with subtitles",
+  "command": "/usr/local/bin/library-open ted_mul_technology",
+  "icon": "video-x-generic"
+ },
+ {
+  "cat": "library",
+  "name": "TED Talks: Culture",
+  "who": "O",
+  "what": "Short talks about culture, with subtitles",
+  "command": "/usr/local/bin/library-open ted_mul_culture",
+  "icon": "video-x-generic"
+ },
+ {
+  "cat": "library",
+  "name": "TED Talks: Education",
+  "who": "O",
+  "what": "Short talks about education, with subtitles",
+  "command": "/usr/local/bin/library-open ted_mul_education",
+  "icon": "video-x-generic"
+ },
+ {
+  "cat": "library",
+  "name": "TED Talks: Health",
+  "who": "O",
+  "what": "Short talks about health, with subtitles",
+  "command": "/usr/local/bin/library-open ted_mul_health",
+  "icon": "video-x-generic"
+ },
+ {
+  "cat": "library",
+  "name": "TED Talks: Design",
+  "who": "O",
+  "what": "Short talks about design, with subtitles",
+  "command": "/usr/local/bin/library-open ted_mul_design",
+  "icon": "video-x-generic"
+ },
+ {
+  "cat": "library",
+  "name": "TED Talks: Psychology",
+  "who": "O",
+  "what": "Short talks about psychology, with subtitles",
+  "command": "/usr/local/bin/library-open ted_mul_psychology",
+  "icon": "video-x-generic"
+ },
+ {
+  "cat": "library",
+  "name": "TED Talks: Economics",
+  "who": "O",
+  "what": "Short talks about economics, with subtitles",
+  "command": "/usr/local/bin/library-open ted_mul_economics",
+  "icon": "video-x-generic"
+ },
+ {
+  "cat": "library",
+  "name": "TED Talks: Kids",
+  "who": "B",
+  "what": "Talks about growing up, learning and play, with subtitles",
+  "command": "/usr/local/bin/library-open ted_mul_kids",
+  "icon": "video-x-generic"
+ },
+ {
+  "cat": "library",
+  "name": "TED Talks: AI",
+  "who": "O",
+  "what": "Short talks about ai, with subtitles",
+  "command": "/usr/local/bin/library-open ted_mul_ai",
+  "icon": "video-x-generic"
+ },
+ {
+  "cat": "library",
+  "name": "TED Talks: Storytelling",
+  "who": "O",
+  "what": "Short talks about storytelling, with subtitles",
+  "command": "/usr/local/bin/library-open ted_mul_storytelling",
+  "icon": "video-x-generic"
+ },
+ {
+  "cat": "library",
+  "name": "TED Talks: Nature",
+  "who": "O",
+  "what": "Short talks about nature, with subtitles",
+  "command": "/usr/local/bin/library-open ted_mul_nature",
+  "icon": "video-x-generic"
+ },
+ {
+  "cat": "library",
+  "name": "TED Talks: Animals",
+  "who": "O",
+  "what": "Short talks about animals, with subtitles",
+  "command": "/usr/local/bin/library-open ted_mul_animals",
+  "icon": "video-x-generic"
+ },
+ {
+  "cat": "library",
+  "name": "TED Talks: Computers",
+  "who": "O",
+  "what": "Short talks about computers, with subtitles",
+  "command": "/usr/local/bin/library-open ted_mul_computers",
+  "icon": "video-x-generic"
+ },
+ {
+  "cat": "library",
+  "name": "TED Talks: Invention",
+  "who": "O",
+  "what": "Short talks about invention, with subtitles",
+  "command": "/usr/local/bin/library-open ted_mul_invention",
+  "icon": "video-x-generic"
+ },
+ {
+  "cat": "music",
+  "name": "Chopin Sheet Music",
+  "who": "O",
+  "what": "Every Chopin piano piece as sheet music, from the University of Chicago",
+  "command": "/usr/local/bin/library-open chopin.lib.uchicago.edu_en_all",
+  "icon": "accessories-dictionary"
+ },
+ {
+  "cat": "mathplus",
+  "name": "Maths Questions & Answers",
+  "who": "O",
+  "what": "Millions of solved maths questions, from easy to hard",
+  "command": "/usr/local/bin/library-open math.stackexchange.com_en_all",
+  "icon": "accessories-dictionary"
+ }
+]

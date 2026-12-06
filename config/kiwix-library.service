@@ -1,0 +1,14 @@
+[Unit]
+Description=Offline Library (Kiwix) for this computer only
+RequiresMountsFor=/media/Media
+After=local-fs.target
+
+[Service]
+User=user
+ExecStartPre=/usr/local/bin/kiwix-library-refresh
+ExecStart=/usr/bin/kiwix-serve --library /media/Media/Library/library.xml --monitorLibrary --address=127.0.0.1 --port=8090
+Restart=on-failure
+RestartSec=10
+
+[Install]
+WantedBy=multi-user.target

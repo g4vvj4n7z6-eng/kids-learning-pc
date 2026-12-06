@@ -1,0 +1,7 @@
+#!/bin/sh
+# Kids PC (Mac mini 2014, i5-4308U): Apple firmware sets the package limit to 100 W, so the
+# CPU runs full turbo until 100 C. In a 36 C room that means throttling. 20 W sustained (28 W for ~28 s
+# bursts) measured 71-74 C instead of 83-84 C at 27 C ambient, at 3.0 GHz instead of 3.3 GHz.
+R=/sys/class/powercap/intel-rapl:0
+echo 20000000 > $R/constraint_0_power_limit_uw
+echo 28000000 > $R/constraint_1_power_limit_uw

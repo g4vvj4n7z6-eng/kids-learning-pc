@@ -1,0 +1,66 @@
+# Traps (each one cost real time on a real build)
+
+## Testing without hurting the child's session
+
+| Trap | Fix |
+|---|---|
+| Launch tests on `:0` | Hidden `Xvfb :91..` screens + metacity. `hang_test.py` and `run_offscreen.sh` do this. |
+| Hidden screen on the child's **real** session bus | Apps reach the real desktop: `cinnamon-dbus-command ToggleKeyboard` opened the on-screen keyboard (icons shifted), and a crashing Flatpak's portal showed an "Open With ErrorLog.txt" box on the child's screen. Give each hidden screen its own `dbus-daemon` (hang_test.py default). |
+| `dbus-run-session` breaks some Flatpaks (document-portal fuse error) | They look broken when they are not. Retest those with the shared bus only if you must, and watch `:0` passively. |
+| Test games left running | `critter` and `etw` ate 2 of 4 cores for 11 h. Two `gravitywars` ran headless at 85 % CPU each and pushed the CPU to 90 °C. **Gravity Wars is setgid `games`, so `/proc/PID/environ` is unreadable and a DISPLAY-based sweep misses it.** Sweep with `ps -eo pid,ni,args \| awk '$2==15'` (tests run at nice 15) AND by DISPLAY. |
+| `pkill -f X` or `pgrep -f X` inside `ssh 'host' '...'` | The pattern is in the SSH shell's own command line, so it kills your session (exit 255). Use `pgrep -f '[X]...'` or put the commands in a script file. |
+| Never `flatpak kill` every instance | The child may have one open. Diff `flatpak ps` before and after and kill only yours. |
+| Off-screen screenshot looks right, the real screen doesn't | The off-screen test starts a fresh Cinnamon; the live one has not loaded the change. Grab `:0` passively (`PIL.ImageGrab.grab(xdisplay=":0")`, `XAUTHORITY=~/.Xauthority`) before saying how it looks. |
+| A memory-guard test fills swap | The child's apps get swapped out. Afterwards run `sudo swapoff -a && sudo swapon -a`. |
+| Timeouts of 20 s | GCompris needs ~18 s on first start; Stellarium has a splash screen and then a main window. Close in rounds. |
+
+## Child-proofing
+
+| Trap | Fix |
+|---|---|
+| Double-click = two copies | Two GCompris froze together on the splash screen. lg-run refuses a repeat within 10 s and keeps one game at a time. |
+| Games ignore the red dot (`WM_DELETE_WINDOW`) | 18 of 1,100 did, many SDL1 games ignore SIGTERM too (Air Hockey/TuxPuck). Mark them `force_close`; lg-run strips the protocol so the WM kills the client. Never for apps that save data (Anki, BlueJ): drop those instead. |
+| Full-screen games | No title bar, no red dot. lg-run's watcher un-full-screens and maximizes them. Do not set games to full-screen on purpose. |
+| Flatpak windows report a sandbox PID (`_NET_WM_PID` = 2) | Find the real owner with the X-Resource extension (`python3-xlib`, `res_query_client_ids`), as lg-run does. |
+| Tray apps keep running (Zoom ~1 GB) | `X-LG-QuitWhenClosed` + `quit_when_closed.sh`; block their own autostart with `Hidden=true` files. |
+| A game that never opens a window keeps running | lg-run ends it after 150 s, but drop it: Gravity Wars, KBall and Pfeilspiel never showed a reliable window. |
+| `apt remove` of a library pulls games with it | `libglut3.12` removal took raincat and stormbaancoureur. Always `apt-get remove -s` first. |
+
+## Menu and desktop
+
+| Trap | Fix |
+|---|---|
+| `&` in a folder name in the `.menu` XML | Cinnamon drops ALL the custom folders. Escape it (learning_menus.py does). |
+| KDE `Exec=... -qwindowtitle %c` | `%c` must become the title, or Step opens a file called "step". |
+| Cinnamon main menu is dark or unreadable on some themes | Cinnamon 6.6 uses `appmenu-*` classes that the theme lacks; `light_menu.sh` adds a light theme layer. |
+| Cinnamon menu never wider than 900 px | `POPUP_MAX_WIDTH` in applet.js; `wide_menu_patch.sh` keeps a patched user copy, re-checked by an apt hook. Takes effect only after a Cinnamon restart. |
+| Dock (plank) pushes windows near the bottom up | Its strut reserves the bottom; place the screen-time widget above it. |
+| `scp file "host:/path/With Space/"` | SFTP mode makes a folder literally named `With\ Space`. Use `ssh host 'cat > "/path/With Space/f"' < f`. |
+| CRLF in an id list written on Windows | Every `flatpak install` fails "Invalid id". `sed -i 's/\r$//'` first. |
+
+## Content
+
+| Trap | Fix |
+|---|---|
+| Curriculum from the wrong board | A 13-year-old on a state board got 170 GB of CBSE (NCERT) videos and Khan Academy; all removed. Ask the board first. |
+| YouTube licence | Download only items whose licence is CC on both DIKSHA and YouTube; about a third fail. |
+| `kiwix-manage` stores relative paths | Build `library.xml` in the library's own folder (`kiwix-library-refresh` does). |
+| aria2 stalls on DNS mid-download | `--async-dns=false`, resume with `-c`. Overlapping Gutenberg sets (lcc-f is inside lcc-cdef): skip duplicates. |
+| SuperTuxKart with all add-on karts | OOM-kill at 7 GB on 8 GB RAM; keep about 40 karts. |
+| Gaia Sky texture packs in `dataFiles` | Crash at start; leave them out. |
+| A Flathub sweep re-adds apps you removed | Keep removals in `overrides.json` → `drop`, and reinstall nothing it lists. |
+
+## Hardware, sound, remote
+
+| Trap | Fix |
+|---|---|
+| "Tested" HDMI sound with `pactl set-card-profile` | WirePlumber stores `default-profile` = off and never switches HDMI on for the TV. Delete `~/.local/state/wireplumber/default-profile`, restart wireplumber. |
+| Built-in speaker muted at 0 % | Check `pactl list sinks`; unmute at 70 %. |
+| HDMI loses to the analog speaker | `config/51-prefer-hdmi.lua` raises HDMI nodes to priority 2000 (analog ~1009). |
+| Mac mini firmware power limit 100 W | Full turbo until 100 °C. Cap with `config/kids-pc-power-cap` (20 W sustained, 28 W bursts). |
+| The parent's description of the devices is wrong | "Wireless keyboard + Bluetooth mouse" was a Bluetooth keyboard + 2.4 GHz USB-receiver mouse; the Bluetooth mouse was never paired. Check `bluetoothctl info` (Paired vs Trusted) and `/proc/bus/input/devices`. |
+| Tailscale approved in the wrong account | The browser was signed in to another identity (Apple ID vs GitHub), so a separate tailnet. Compare `tailscale status --json` LoginName on both ends. |
+| `tailscale up` with defaults | MagicDNS replaces the family DNS filter. Always `--accept-dns=false`. Disable key expiry for the device, or it drops off after 180 days. |
+| SSH password logins still on | On a strange network anyone can guess. `config/50-kids-pc.conf`: keys only. |
+| Old Timeshift snapshots at handover | They contain the setup sudo file and the Wi-Fi passwords. Delete them all after the lock-down, then take a fresh one. |
+| Timeshift crashes after rsync (`free(): invalid pointer`) | Delete the partial snapshot directory and run it again. |

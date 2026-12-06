@@ -1,0 +1,1550 @@
+[
+ {
+  "id": "3dchess",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "3dchess",
+  "what": "Play chess across 3 boards!",
+  "reason": "dated, kids won't enjoy"
+ },
+ {
+  "id": "a7xpg",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "a7xpg",
+  "what": "chase action game",
+  "reason": "dated, kids won't enjoy"
+ },
+ {
+  "id": "ace-of-penguins",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "ace-of-penguins",
+  "what": "penguin-themed solitaire games",
+  "reason": "duplicate of better pick"
+ },
+ {
+  "id": "adonthell",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "adonthell",
+  "what": "2D graphical roleplaying game",
+  "reason": "dated, kids won't enjoy"
+ },
+ {
+  "id": "antigravitaattori",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "antigravitaattori",
+  "what": "Multiplayer flying saucer racing game",
+  "reason": "dated, kids won't enjoy"
+ },
+ {
+  "id": "ardentryst",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "ardentryst",
+  "what": "Action/RPG sidescoller, focused on story and character development",
+  "reason": "dated, kids won't enjoy"
+ },
+ {
+  "id": "atom4",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "atom4",
+  "what": "Original two-player color puzzle game",
+  "reason": "dated, kids won't enjoy"
+ },
+ {
+  "id": "auralquiz",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "auralquiz",
+  "what": "simple music quiz game using your own music files",
+  "reason": "dated, kids won't enjoy"
+ },
+ {
+  "id": "berusky",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "berusky",
+  "what": "Logic game based on Sokoban",
+  "reason": "duplicate of better pick"
+ },
+ {
+  "id": "bloboats",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "bloboats",
+  "what": "Boat racing game",
+  "reason": "dated, kids won't enjoy"
+ },
+ {
+  "id": "bomberclone",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "bomberclone",
+  "what": "free Bomberman clone",
+  "reason": "duplicate of better pick"
+ },
+ {
+  "id": "briquolo",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "briquolo",
+  "what": "fast paced 3d Breakout game",
+  "reason": "duplicate of better pick"
+ },
+ {
+  "id": "brutalchess",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "brutalchess",
+  "what": "3D chess game with reflection of the chessmen",
+  "reason": "duplicate of better pick"
+ },
+ {
+  "id": "bumprace",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "bumprace",
+  "what": "1 or 2 players race through a multi-level maze",
+  "reason": "dated, kids won't enjoy"
+ },
+ {
+  "id": "ceferino",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "ceferino",
+  "what": "action game similar to Super Pang",
+  "reason": "duplicate of better pick"
+ },
+ {
+  "id": "cgoban",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "cgoban",
+  "what": "complete Go board",
+  "reason": "duplicate of better pick"
+ },
+ {
+  "id": "colorcode",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "colorcode",
+  "what": "advanced clone of the MasterMind code-breaking game",
+  "reason": "duplicate of better pick"
+ },
+ {
+  "id": "crack-attack",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "crack-attack",
+  "what": "multiplayer OpenGL puzzle game like \"Tetris Attack\"",
+  "reason": "duplicate of better pick"
+ },
+ {
+  "id": "criticalmass",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "criticalmass",
+  "what": "Shoot-em-up a la galaxian",
+  "reason": "dated, kids won't enjoy"
+ },
+ {
+  "id": "crrcsim",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "crrcsim",
+  "what": "Model-Airplane Flight Simulator",
+  "reason": "dated, kids won't enjoy"
+ },
+ {
+  "id": "cultivation",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "cultivation",
+  "what": "game about the interactions within a gardening community",
+  "reason": "dated, kids won't enjoy"
+ },
+ {
+  "id": "dangen",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "dangen",
+  "what": "shoot 'em up game where accurate shooting matters",
+  "reason": "dated, kids won't enjoy"
+ },
+ {
+  "id": "dodgindiamond2",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "dodgindiamond2",
+  "what": "Little shoot-'em-up arcade game for one or two players",
+  "reason": "dated, kids won't enjoy"
+ },
+ {
+  "id": "dreamchess",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "dreamchess",
+  "what": "3D chess game",
+  "reason": "duplicate of better pick"
+ },
+ {
+  "id": "el-ixir",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "el-ixir",
+  "what": "two-player board game with randomness",
+  "reason": "dated, kids won't enjoy"
+ },
+ {
+  "id": "epiphany",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "epiphany",
+  "what": "clone of Boulder Dash game",
+  "reason": "duplicate of better pick"
+ },
+ {
+  "id": "etw",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "etw",
+  "what": "arcade-style soccer game",
+  "reason": "duplicate of better pick"
+ },
+ {
+  "id": "excellent-bifurcation",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "excellent-bifurcation",
+  "what": "abstract vertical shooter with two sides to play on",
+  "reason": "dated, kids won't enjoy"
+ },
+ {
+  "id": "explosive-c4",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "explosive-c4",
+  "what": "Four in a row game",
+  "reason": "duplicate of better pick"
+ },
+ {
+  "id": "fanwor",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "fanwor",
+  "what": "top-down action-adventure game similar to Zelda",
+  "reason": "dated, kids won't enjoy"
+ },
+ {
+  "id": "filler",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "filler",
+  "what": "simple game where two players try to capture half the board",
+  "reason": "dated, kids won't enjoy"
+ },
+ {
+  "id": "flobopuyo",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "flobopuyo",
+  "what": "Clone of the PuyoPuyo game",
+  "reason": "duplicate of better pick"
+ },
+ {
+  "id": "fltk1.3-games",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "fltk1.3-games",
+  "what": "Fast Light Toolkit - example games: checkers, sudoku",
+  "reason": "dated, kids won't enjoy"
+ },
+ {
+  "id": "freealchemist",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "freealchemist",
+  "what": "simpler figure block game",
+  "reason": "dated, kids won't enjoy"
+ },
+ {
+  "id": "freeorion",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "freeorion",
+  "what": "turn-based space empire and galactic conquest game",
+  "reason": "too complex for kids"
+ },
+ {
+  "id": "funnyboat",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "funnyboat",
+  "what": "side scrolling arcade shooter game on a steamboat",
+  "reason": "dated, kids won't enjoy"
+ },
+ {
+  "id": "galois",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "galois",
+  "what": "falling blocks game with blocks of various shapes and sizes",
+  "reason": "duplicate of better pick"
+ },
+ {
+  "id": "gamazons",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "gamazons",
+  "what": "Amazons boardgame for GNOME",
+  "reason": "dated, kids won't enjoy"
+ },
+ {
+  "id": "garden-of-coloured-lights",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "garden-of-coloured-lights",
+  "what": "abstract vertical shooter with music elements",
+  "reason": "dated, kids won't enjoy"
+ },
+ {
+  "id": "gav",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "gav",
+  "what": "GPL Arcade Volleyball",
+  "reason": "duplicate of better pick"
+ },
+ {
+  "id": "gearhead-sdl",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "gearhead-sdl",
+  "what": "roguelike mecha role playing game, SDL version",
+  "reason": "dated, kids won't enjoy"
+ },
+ {
+  "id": "gearhead2-sdl",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "gearhead2-sdl",
+  "what": "roguelike mecha role playing game in space",
+  "reason": "dated, kids won't enjoy"
+ },
+ {
+  "id": "geki2",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "geki2",
+  "what": "Xenon-like vertical shoot'em-up",
+  "reason": "dated, kids won't enjoy"
+ },
+ {
+  "id": "geki3",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "geki3",
+  "what": "R-Type-like horizontal shoot'em-up",
+  "reason": "dated, kids won't enjoy"
+ },
+ {
+  "id": "gemdropx",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "gemdropx",
+  "what": "Gem Drop X is an interesting one-player puzzle game for X11",
+  "reason": "dated, kids won't enjoy"
+ },
+ {
+  "id": "gfpoken",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "gfpoken",
+  "what": "Recreate a grid of mirrors from clues given by tests",
+  "reason": "dated, kids won't enjoy"
+ },
+ {
+  "id": "ghextris",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "ghextris",
+  "what": "Tetris-like game on a hexagonal grid",
+  "reason": "duplicate of better pick"
+ },
+ {
+  "id": "glhack",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "glhack",
+  "what": "Fullscreen SDL/OpenGL version of NetHack",
+  "reason": "dated, kids won't enjoy"
+ },
+ {
+  "id": "glpeces",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "glpeces",
+  "what": "Tangram (puzzle) game clone",
+  "reason": "duplicate of better pick"
+ },
+ {
+  "id": "gltron",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "gltron",
+  "what": "3D lightcycle game",
+  "reason": "duplicate of better pick"
+ },
+ {
+  "id": "gnome-breakout",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "gnome-breakout",
+  "what": "Clone of the classic game Breakout, written for GNOME",
+  "reason": "duplicate of better pick"
+ },
+ {
+  "id": "gnujump",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "gnujump",
+  "what": "platform game where you have to jump up to survive",
+  "reason": "duplicate of better pick"
+ },
+ {
+  "id": "gomoku.app",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "gomoku.app",
+  "what": "Extended TicTacToe game for GNUstep",
+  "reason": "duplicate of better pick"
+ },
+ {
+  "id": "gravitywars",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "gravitywars",
+  "what": "clone of Gravity Force",
+  "reason": "dated, kids won't enjoy"
+ },
+ {
+  "id": "grhino",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "grhino",
+  "what": "othello/reversi boardgame",
+  "reason": "duplicate of better pick"
+ },
+ {
+  "id": "gridlock.app",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "gridlock.app",
+  "what": "Collection of grid-based board games for GNUstep",
+  "reason": "dated, kids won't enjoy"
+ },
+ {
+  "id": "groundhog",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "groundhog",
+  "what": "simple logic game",
+  "reason": "dated, kids won't enjoy"
+ },
+ {
+  "id": "gtkballs",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "gtkballs",
+  "what": "simple logic game",
+  "reason": "duplicate of better pick"
+ },
+ {
+  "id": "gunroar",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "gunroar",
+  "what": "360-degree gunboat shooter",
+  "reason": "dated, kids won't enjoy"
+ },
+ {
+  "id": "heroes",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "heroes",
+  "what": "Collect powerups and avoid your opponents' trails",
+  "reason": "dated, kids won't enjoy"
+ },
+ {
+  "id": "ii-esu",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "ii-esu",
+  "what": "shooter game",
+  "reason": "dated, kids won't enjoy"
+ },
+ {
+  "id": "ironseed",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "ironseed",
+  "what": "science-fiction exploration/strategy adventure game in space",
+  "reason": "dated, kids won't enjoy"
+ },
+ {
+  "id": "jester",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "jester",
+  "what": "board game similar to Othello",
+  "reason": "duplicate of better pick"
+ },
+ {
+  "id": "kajongg",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "kajongg",
+  "what": "classical Mah Jongg game",
+  "reason": "too complex for kids"
+ },
+ {
+  "id": "kball",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "kball",
+  "what": "game of skill and reflexes for all the family",
+  "reason": "duplicate of better pick"
+ },
+ {
+  "id": "ketm",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "ketm",
+  "what": "old school 2D-scrolling shooter",
+  "reason": "dated, kids won't enjoy"
+ },
+ {
+  "id": "kgames",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "kgames",
+  "what": "Venerable selection of Xaw-based games",
+  "reason": "dated, kids won't enjoy"
+ },
+ {
+  "id": "komi",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "komi",
+  "what": "Single player arcade game with Komi the Space Frog!",
+  "reason": "dated, kids won't enjoy"
+ },
+ {
+  "id": "koules",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "koules",
+  "what": "abstract space action game",
+  "reason": "dated, kids won't enjoy"
+ },
+ {
+  "id": "kraptor",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "kraptor",
+  "what": "Classic shoot 'em up scroller game",
+  "reason": "dated, kids won't enjoy"
+ },
+ {
+  "id": "late",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "late",
+  "what": "simple game of capturing balls",
+  "reason": "dated, kids won't enjoy"
+ },
+ {
+  "id": "lightyears",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "lightyears",
+  "what": "single player real-time strategy game with steampunk sci-fi",
+  "reason": "dated, kids won't enjoy"
+ },
+ {
+  "id": "lincity",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "lincity",
+  "what": "build & maintain a city/country",
+  "reason": "duplicate of better pick"
+ },
+ {
+  "id": "littlewizard",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "littlewizard",
+  "what": "development environment for children",
+  "reason": "dated, kids won't enjoy"
+ },
+ {
+  "id": "luola",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "luola",
+  "what": "multiplayer cave-flying game",
+  "reason": "dated, kids won't enjoy"
+ },
+ {
+  "id": "madbomber",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "madbomber",
+  "what": "Kaboom! clone",
+  "reason": "dated, kids won't enjoy"
+ },
+ {
+  "id": "magicmaze",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "magicmaze",
+  "what": "rescue the maiden while avoiding the monsters",
+  "reason": "dated, kids won't enjoy"
+ },
+ {
+  "id": "mancala",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "mancala",
+  "what": "Implementation of the simple board game called Mancala",
+  "reason": "dated, kids won't enjoy"
+ },
+ {
+  "id": "mazeofgalious",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "mazeofgalious",
+  "what": "The Maze of Galious",
+  "reason": "dated, kids won't enjoy"
+ },
+ {
+  "id": "mokomaze",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "mokomaze",
+  "what": "Ball in labyrinth game for the OpenMoko FreeRunner",
+  "reason": "dated, kids won't enjoy"
+ },
+ {
+  "id": "monsterz",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "monsterz",
+  "what": "arcade puzzle game",
+  "reason": "duplicate of better pick"
+ },
+ {
+  "id": "mousetrap",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "mousetrap",
+  "what": "Simple game of ball chasing",
+  "reason": "dated, kids won't enjoy"
+ },
+ {
+  "id": "mrboom",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "mrboom",
+  "what": "8 player Bomberman",
+  "reason": "duplicate of better pick"
+ },
+ {
+  "id": "mu-cade",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "mu-cade",
+  "what": "physics centipede invasion, smashup waggly shmup",
+  "reason": "dated, kids won't enjoy"
+ },
+ {
+  "id": "nethack-qt",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "nethack-qt",
+  "what": "dungeon crawl game - Qt interface",
+  "reason": "dated, kids won't enjoy"
+ },
+ {
+  "id": "nethack-x11",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "nethack-x11",
+  "what": "dungeon crawl game - X11 interface",
+  "reason": "dated, kids won't enjoy"
+ },
+ {
+  "id": "njam",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "njam",
+  "what": "pacman-like game with multiplayer support",
+  "reason": "duplicate of better pick"
+ },
+ {
+  "id": "oneisenough",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "oneisenough",
+  "what": "2D platform game about the epic struggle of balls",
+  "reason": "dated, kids won't enjoy"
+ },
+ {
+  "id": "opencity",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "opencity",
+  "what": "3D city simulator game",
+  "reason": "duplicate of better pick"
+ },
+ {
+  "id": "openmrac",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "openmrac",
+  "what": "split-screen multiplayer 3D racing game",
+  "reason": "duplicate of better pick"
+ },
+ {
+  "id": "openyahtzee",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "openyahtzee",
+  "what": "classic dice game of Yahtzee",
+  "reason": "duplicate of better pick"
+ },
+ {
+  "id": "overgod",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "overgod",
+  "what": "bi-directional scrolling arcade game",
+  "reason": "dated, kids won't enjoy"
+ },
+ {
+  "id": "pachi",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "pachi",
+  "what": "Platform game featuring Pachi el marciano",
+  "reason": "dated, kids won't enjoy"
+ },
+ {
+  "id": "pacman",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "pacman",
+  "what": "Chase Monsters in a Labyrinth",
+  "reason": "duplicate of better pick"
+ },
+ {
+  "id": "parolottero",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "parolottero",
+  "what": "Compose words using a 4x4 grid of letters",
+  "reason": "duplicate of better pick"
+ },
+ {
+  "id": "parsec47",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "parsec47",
+  "what": "retromodern hispeed shmup",
+  "reason": "dated, kids won't enjoy"
+ },
+ {
+  "id": "pathogen",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "pathogen",
+  "what": "Puzzle game about matching 3D model structures",
+  "reason": "dated, kids won't enjoy"
+ },
+ {
+  "id": "pax-britannica",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "pax-britannica",
+  "what": "one-button multi-player real-time strategy game",
+  "reason": "dated, kids won't enjoy"
+ },
+ {
+  "id": "peg-solitaire",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "peg-solitaire",
+  "what": "Board game for one player with pegs",
+  "reason": "duplicate of better pick"
+ },
+ {
+  "id": "pegsolitaire",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "pegsolitaire",
+  "what": "education game similar to Hi-Q",
+  "reason": "duplicate of better pick"
+ },
+ {
+  "id": "pente",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "pente",
+  "what": "five in a row game for X and the console",
+  "reason": "dated, kids won't enjoy"
+ },
+ {
+  "id": "performous",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "performous",
+  "what": "karaoke game that allows user supplied songs",
+  "reason": "duplicate of better pick"
+ },
+ {
+  "id": "petris",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "petris",
+  "what": "Peter's Tetris - a Tetris(TM) clone",
+  "reason": "duplicate of better pick"
+ },
+ {
+  "id": "pinball",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "pinball",
+  "what": "Emilia Pinball Emulator",
+  "reason": "duplicate of better pick"
+ },
+ {
+  "id": "pipenightdreams",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "pipenightdreams",
+  "what": "connect pipes to get the water flowing from inlet to outlet",
+  "reason": "duplicate of better pick"
+ },
+ {
+  "id": "plee-the-bear",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "plee-the-bear",
+  "what": "2D platform game",
+  "reason": "dated, kids won't enjoy"
+ },
+ {
+  "id": "pong2",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "pong2",
+  "what": "Remake of old arcade classic in OpenGL",
+  "reason": "dated, kids won't enjoy"
+ },
+ {
+  "id": "primrose",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "primrose",
+  "what": "compelling tile-placement puzzle game",
+  "reason": "dated, kids won't enjoy"
+ },
+ {
+  "id": "projectl",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "projectl",
+  "what": "sword action shooting",
+  "reason": "dated, kids won't enjoy"
+ },
+ {
+  "id": "puzzle-jigsaw",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "puzzle-jigsaw",
+  "what": "tile puzzle game",
+  "reason": "duplicate of better pick"
+ },
+ {
+  "id": "pybik",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "pybik",
+  "what": "Rubik's cube game",
+  "reason": "duplicate of better pick"
+ },
+ {
+  "id": "pyracerz",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "pyracerz",
+  "what": "multiplayer top view 2D racing game",
+  "reason": "dated, kids won't enjoy"
+ },
+ {
+  "id": "qgo",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "qgo",
+  "what": "Go client and full featured SGF editor",
+  "reason": "duplicate of better pick"
+ },
+ {
+  "id": "qonk",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "qonk",
+  "what": "Small build-and-conquer strategy game with very simple rules",
+  "reason": "duplicate of better pick"
+ },
+ {
+  "id": "rafkill",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "rafkill",
+  "what": "vertical shoot'em-up similar to Raptor: Call of the Shadows",
+  "reason": "dated, kids won't enjoy"
+ },
+ {
+  "id": "rockdodger",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "rockdodger",
+  "what": "Fly through an asteroid field avoiding rocks and greeblies",
+  "reason": "dated, kids won't enjoy"
+ },
+ {
+  "id": "shogivar",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "shogivar",
+  "what": "UI to play many shogi variants, with builtin computer player",
+  "reason": "too complex for kids"
+ },
+ {
+  "id": "slashem-sdl",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "slashem-sdl",
+  "what": "variant of Nethack (SDL window port)",
+  "reason": "dated, kids won't enjoy"
+ },
+ {
+  "id": "slashem-x11",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "slashem-x11",
+  "what": "variant of Nethack (X11 window port)",
+  "reason": "dated, kids won't enjoy"
+ },
+ {
+  "id": "slimevolley",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "slimevolley",
+  "what": "unrealistic 2D volleyball simulation",
+  "reason": "duplicate of better pick"
+ },
+ {
+  "id": "snake4",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "snake4",
+  "what": "Snake game",
+  "reason": "duplicate of better pick"
+ },
+ {
+  "id": "spacearyarya",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "spacearyarya",
+  "what": "third person shooter in pseudo-3D",
+  "reason": "dated, kids won't enjoy"
+ },
+ {
+  "id": "spout",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "spout",
+  "what": "Tiny abstract black and white 2D cave-shooter",
+  "reason": "dated, kids won't enjoy"
+ },
+ {
+  "id": "starvoyager",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "starvoyager",
+  "what": "2D space arcade game, themed around 'Star Trek' - binary",
+  "reason": "dated, kids won't enjoy"
+ },
+ {
+  "id": "stax",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "stax",
+  "what": "collection of puzzle games similar to Tetris Attack",
+  "reason": "duplicate of better pick"
+ },
+ {
+  "id": "supertransball2",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "supertransball2",
+  "what": "Thrust type of game",
+  "reason": "dated, kids won't enjoy"
+ },
+ {
+  "id": "tagua",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "tagua",
+  "what": "Board-game frontend for playing chess variants and other games",
+  "reason": "too complex for kids"
+ },
+ {
+  "id": "tatan",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "tatan",
+  "what": "pointing STG shooter game",
+  "reason": "dated, kids won't enjoy"
+ },
+ {
+  "id": "tecnoballz",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "tecnoballz",
+  "what": "breaking block game ported from the Amiga platform",
+  "reason": "duplicate of better pick"
+ },
+ {
+  "id": "tenmado",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "tenmado",
+  "what": "hard-core shoot 'em up game in blue-or-red world",
+  "reason": "dated, kids won't enjoy"
+ },
+ {
+  "id": "titanion",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "titanion",
+  "what": "strike down super high-velocity swooping insects",
+  "reason": "dated, kids won't enjoy"
+ },
+ {
+  "id": "torus-trooper",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "torus-trooper",
+  "what": "speeding ship sailing through barrage",
+  "reason": "dated, kids won't enjoy"
+ },
+ {
+  "id": "transcend",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "transcend",
+  "what": "retro-style, abstract 2D shooter",
+  "reason": "dated, kids won't enjoy"
+ },
+ {
+  "id": "tumiki-fighters",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "tumiki-fighters",
+  "what": "sticky 2D shooter",
+  "reason": "dated, kids won't enjoy"
+ },
+ {
+  "id": "val-and-rick",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "val-and-rick",
+  "what": "shooter game",
+  "reason": "dated, kids won't enjoy"
+ },
+ {
+  "id": "vectoroids",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "vectoroids",
+  "what": "vector-based rock-shooting",
+  "reason": "duplicate of better pick"
+ },
+ {
+  "id": "viruskiller",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "viruskiller",
+  "what": "Game about viruses invading your computer",
+  "reason": "dated, kids won't enjoy"
+ },
+ {
+  "id": "vonsh",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "vonsh",
+  "what": "Snake-like game with line of people running around to get more food",
+  "reason": "duplicate of better pick"
+ },
+ {
+  "id": "vor",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "vor",
+  "what": "2D action game about dodging rocks in space",
+  "reason": "dated, kids won't enjoy"
+ },
+ {
+  "id": "wing",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "wing",
+  "what": "Galaga-like arcade game",
+  "reason": "duplicate of better pick"
+ },
+ {
+  "id": "wordwarvi",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "wordwarvi",
+  "what": "retro-styled side-scrolling shoot'em up arcade game",
+  "reason": "dated, kids won't enjoy"
+ },
+ {
+  "id": "xbill",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "xbill",
+  "what": "Get rid of those Wingdows Viruses!",
+  "reason": "dated, kids won't enjoy"
+ },
+ {
+  "id": "xblast-tnt",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "xblast-tnt",
+  "what": "multiplayer blast-the-others game inspired by Dynablaster",
+  "reason": "duplicate of better pick"
+ },
+ {
+  "id": "xboard",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "xboard",
+  "what": "X Window System Chess Board",
+  "reason": "duplicate of better pick"
+ },
+ {
+  "id": "xbomb",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "xbomb",
+  "what": "'minesweeper' game with squares, hexagons or triangles",
+  "reason": "duplicate of better pick"
+ },
+ {
+  "id": "xbubble",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "xbubble",
+  "what": "A nice Puzzle Bubble clone",
+  "reason": "duplicate of better pick"
+ },
+ {
+  "id": "xchain",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "xchain",
+  "what": "strategy game for 2-4 players",
+  "reason": "dated, kids won't enjoy"
+ },
+ {
+  "id": "xdemineur",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "xdemineur",
+  "what": "Yet another minesweeper for X",
+  "reason": "duplicate of better pick"
+ },
+ {
+  "id": "xfrisk",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "xfrisk",
+  "what": "Server and X11 client for playing Risk with humans or AIs",
+  "reason": "duplicate of better pick"
+ },
+ {
+  "id": "xgalaga",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "xgalaga",
+  "what": "X version of the famous Galaga game",
+  "reason": "duplicate of better pick"
+ },
+ {
+  "id": "xgalaga++",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "xgalaga++",
+  "what": "classic single screen vertical shooter, inspired by xgalaga",
+  "reason": "duplicate of better pick"
+ },
+ {
+  "id": "xgammon",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "xgammon",
+  "what": "Implementation of backgammon under X",
+  "reason": "duplicate of better pick"
+ },
+ {
+  "id": "xinv3d",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "xinv3d",
+  "what": "3D space invaders for X",
+  "reason": "duplicate of better pick"
+ },
+ {
+  "id": "xletters",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "xletters",
+  "what": "Type falling words before they land",
+  "reason": "duplicate of better pick"
+ },
+ {
+  "id": "xmahjongg",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "xmahjongg",
+  "what": "tile-based solitaire game",
+  "reason": "duplicate of better pick"
+ },
+ {
+  "id": "xmpuzzles",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "xmpuzzles",
+  "what": "collection of puzzles for X (Motif version)",
+  "reason": "dated, kids won't enjoy"
+ },
+ {
+  "id": "xonix",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "xonix",
+  "what": "game to carve up the screen whilst dodging monsters",
+  "reason": "dated, kids won't enjoy"
+ },
+ {
+  "id": "xpat2",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "xpat2",
+  "what": "Generic patience game for X11",
+  "reason": "duplicate of better pick"
+ },
+ {
+  "id": "xpuzzles",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "xpuzzles",
+  "what": "collection of puzzles for X (plain X version)",
+  "reason": "dated, kids won't enjoy"
+ },
+ {
+  "id": "xracer",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "xracer",
+  "what": "Futuristic racing game",
+  "reason": "dated, kids won't enjoy"
+ },
+ {
+  "id": "xscavenger",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "xscavenger",
+  "what": "Lode-runner-like platform game for X",
+  "reason": "duplicate of better pick"
+ },
+ {
+  "id": "xshisen",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "xshisen",
+  "what": "Shisen-sho puzzle game for X11",
+  "reason": "duplicate of better pick"
+ },
+ {
+  "id": "xshogi",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "xshogi",
+  "what": "X11 frontend to gnushogi",
+  "reason": "too complex for kids"
+ },
+ {
+  "id": "xsok",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "xsok",
+  "what": "generic Sokoban game for X11",
+  "reason": "duplicate of better pick"
+ },
+ {
+  "id": "xsol",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "xsol",
+  "what": "Solitaire game for the X Window system",
+  "reason": "duplicate of better pick"
+ },
+ {
+  "id": "xsoldier",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "xsoldier",
+  "what": "shoot 'em up game with the \"not shooting\" bonus",
+  "reason": "duplicate of better pick"
+ },
+ {
+  "id": "xtron",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "xtron",
+  "what": "Tron game for X11",
+  "reason": "duplicate of better pick"
+ },
+ {
+  "id": "xvier",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "xvier",
+  "what": "\"four in a row\" game",
+  "reason": "duplicate of better pick"
+ },
+ {
+  "id": "xwelltris",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "xwelltris",
+  "what": "3D Tetris like popular game similar to Welltris",
+  "reason": "duplicate of better pick"
+ },
+ {
+  "id": "xye",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "xye",
+  "what": "puzzle game - get all the gems in the room",
+  "reason": "duplicate of better pick"
+ },
+ {
+  "id": "zatacka",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "zatacka",
+  "what": "arcade multiplayer game like nibbles",
+  "reason": "dated, kids won't enjoy"
+ },
+ {
+  "id": "zec",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "zec",
+  "what": "Z-Shell Empire client",
+  "reason": "dated, kids won't enjoy"
+ }
+]

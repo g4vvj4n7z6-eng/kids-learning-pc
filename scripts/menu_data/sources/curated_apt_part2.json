@@ -1,0 +1,1550 @@
+[
+ {
+  "id": "3dchess",
+  "keep": true,
+  "category": "board",
+  "who": "O",
+  "name": "3D Chess",
+  "what": "Play chess across three stacked boards",
+  "reason": ""
+ },
+ {
+  "id": "a7xpg",
+  "keep": true,
+  "category": "arcade",
+  "who": "O",
+  "name": "A7Xpg",
+  "what": "Zoom around grabbing gold before the chasers get you",
+  "reason": ""
+ },
+ {
+  "id": "ace-of-penguins",
+  "keep": true,
+  "category": "board",
+  "who": "B",
+  "name": "Penguin Solitaire Games",
+  "what": "Play solitaire and card puzzles with penguin cards",
+  "reason": ""
+ },
+ {
+  "id": "adonthell",
+  "keep": false,
+  "category": "adventure",
+  "who": "O",
+  "name": "Adonthell: Waste's Edge",
+  "what": "Explore a fantasy island and solve a mystery",
+  "reason": "no .desktop file; launcher is in legacy.json"
+ },
+ {
+  "id": "antigravitaattori",
+  "keep": true,
+  "category": "racing",
+  "who": "B",
+  "name": "Antigravitaattori",
+  "what": "Race flying saucers against friends",
+  "reason": ""
+ },
+ {
+  "id": "ardentryst",
+  "keep": true,
+  "category": "adventure",
+  "who": "O",
+  "name": "Ardentryst",
+  "what": "Side-scrolling fantasy quest with a story to follow",
+  "reason": ""
+ },
+ {
+  "id": "atom4",
+  "keep": false,
+  "category": "logic",
+  "who": "O",
+  "name": "Atom4",
+  "what": "Mix colours on a grid to make four in a row",
+  "reason": "no .desktop file; launcher is in legacy.json"
+ },
+ {
+  "id": "auralquiz",
+  "keep": true,
+  "category": "music",
+  "who": "O",
+  "name": "Auralquiz",
+  "what": "Guess the song or artist from your own music",
+  "reason": ""
+ },
+ {
+  "id": "berusky",
+  "keep": true,
+  "category": "logic",
+  "who": "B",
+  "name": "Berusky",
+  "what": "Help a ladybird push boxes to reach the exit",
+  "reason": ""
+ },
+ {
+  "id": "bloboats",
+  "keep": true,
+  "category": "racing",
+  "who": "B",
+  "name": "Bloboats",
+  "what": "Steer a little boat through a race course",
+  "reason": ""
+ },
+ {
+  "id": "bomberclone",
+  "keep": true,
+  "category": "arcade",
+  "who": "B",
+  "name": "BomberClone",
+  "what": "Drop bombs in a maze to clear blocks and win",
+  "reason": ""
+ },
+ {
+  "id": "briquolo",
+  "keep": true,
+  "category": "arcade",
+  "who": "B",
+  "name": "Briquolo",
+  "what": "Bounce a ball to smash 3D bricks",
+  "reason": ""
+ },
+ {
+  "id": "brutalchess",
+  "keep": true,
+  "category": "board",
+  "who": "O",
+  "name": "Brutal Chess",
+  "what": "Play chess on a shiny 3D board",
+  "reason": ""
+ },
+ {
+  "id": "bumprace",
+  "keep": true,
+  "category": "racing",
+  "who": "B",
+  "name": "BumpRace",
+  "what": "Fly a ship through a maze without bumping",
+  "reason": ""
+ },
+ {
+  "id": "ceferino",
+  "keep": true,
+  "category": "arcade",
+  "who": "B",
+  "name": "Don Ceferino Hazana",
+  "what": "Pop bouncing balloons before they hit you",
+  "reason": ""
+ },
+ {
+  "id": "cgoban",
+  "keep": true,
+  "category": "board",
+  "who": "O",
+  "name": "CGoban Go Board",
+  "what": "Play the board game Go against a friend or computer",
+  "reason": ""
+ },
+ {
+  "id": "colorcode",
+  "keep": true,
+  "category": "logic",
+  "who": "B",
+  "name": "ColorCode",
+  "what": "Crack the secret colour code in a few guesses",
+  "reason": ""
+ },
+ {
+  "id": "crack-attack",
+  "keep": true,
+  "category": "arcade",
+  "who": "B",
+  "name": "Crack Attack!",
+  "what": "Swap coloured blocks to make lines vanish",
+  "reason": ""
+ },
+ {
+  "id": "criticalmass",
+  "keep": true,
+  "category": "arcade",
+  "who": "O",
+  "name": "Critical Mass",
+  "what": "Fly a ship and blast alien waves",
+  "reason": ""
+ },
+ {
+  "id": "crrcsim",
+  "keep": true,
+  "category": "simphys",
+  "who": "O",
+  "name": "CRRCSim Model Plane Flight",
+  "what": "Fly a model airplane in a flight simulator",
+  "reason": ""
+ },
+ {
+  "id": "cultivation",
+  "keep": true,
+  "category": "build",
+  "who": "O",
+  "name": "Cultivation",
+  "what": "Grow a garden and help your plant family thrive",
+  "reason": ""
+ },
+ {
+  "id": "dangen",
+  "keep": true,
+  "category": "arcade",
+  "who": "O",
+  "name": "Dangen",
+  "what": "Dodge bullets and aim carefully to beat each stage",
+  "reason": ""
+ },
+ {
+  "id": "dodgindiamond2",
+  "keep": true,
+  "category": "arcade",
+  "who": "O",
+  "name": "Dodgin' Diamond 2",
+  "what": "Fly a ship and blast space enemies, alone or with a friend",
+  "reason": ""
+ },
+ {
+  "id": "dreamchess",
+  "keep": true,
+  "category": "board",
+  "who": "B",
+  "name": "DreamChess",
+  "what": "Play chess on a 3D board with friendly levels",
+  "reason": ""
+ },
+ {
+  "id": "el-ixir",
+  "keep": false,
+  "category": "board",
+  "who": "O",
+  "name": "El-ixir",
+  "what": "Grab squares in a two-player board game with dice",
+  "reason": "no .desktop file; launcher is in legacy.json"
+ },
+ {
+  "id": "epiphany",
+  "keep": true,
+  "category": "arcade",
+  "who": "B",
+  "name": "Epiphany",
+  "what": "Dig tunnels and collect gems without getting squashed",
+  "reason": ""
+ },
+ {
+  "id": "etw",
+  "keep": true,
+  "category": "racing",
+  "who": "B",
+  "name": "Eat The Whistle Football",
+  "what": "Play arcade football matches",
+  "reason": ""
+ },
+ {
+  "id": "excellent-bifurcation",
+  "keep": true,
+  "category": "arcade",
+  "who": "O",
+  "name": "Excellent Bifurcation",
+  "what": "Switch between two sides to dodge and shoot",
+  "reason": ""
+ },
+ {
+  "id": "explosive-c4",
+  "keep": true,
+  "category": "board",
+  "who": "B",
+  "name": "Explosive C4",
+  "what": "Drop discs to get four in a row",
+  "reason": ""
+ },
+ {
+  "id": "fanwor",
+  "keep": true,
+  "category": "adventure",
+  "who": "O",
+  "name": "Fanwor",
+  "what": "Explore a top-down fantasy world like Zelda",
+  "reason": ""
+ },
+ {
+  "id": "filler",
+  "keep": true,
+  "category": "board",
+  "who": "B",
+  "name": "Filler",
+  "what": "Flood colours to capture more of the board",
+  "reason": ""
+ },
+ {
+  "id": "flobopuyo",
+  "keep": true,
+  "category": "arcade",
+  "who": "B",
+  "name": "FloboPuyo",
+  "what": "Match falling blobs of the same colour",
+  "reason": ""
+ },
+ {
+  "id": "fltk1.3-games",
+  "keep": true,
+  "category": "board",
+  "who": "B",
+  "name": "FLTK Checkers, Sudoku and Blocks",
+  "what": "Play checkers, sudoku and a block-clearing game",
+  "reason": ""
+ },
+ {
+  "id": "freealchemist",
+  "keep": true,
+  "category": "arcade",
+  "who": "B",
+  "name": "FreeAlchemist",
+  "what": "Combine falling blocks into bigger ones",
+  "reason": ""
+ },
+ {
+  "id": "freeorion",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "FreeOrion",
+  "what": "Turn-based space empire game",
+  "reason": "war-themed galactic conquest"
+ },
+ {
+  "id": "funnyboat",
+  "keep": true,
+  "category": "arcade",
+  "who": "O",
+  "name": "Funny Boat",
+  "what": "Steer a steamboat over waves and dodge trouble",
+  "reason": ""
+ },
+ {
+  "id": "galois",
+  "keep": true,
+  "category": "arcade",
+  "who": "B",
+  "name": "Galois",
+  "what": "Fit falling blocks of many shapes into lines",
+  "reason": ""
+ },
+ {
+  "id": "gamazons",
+  "keep": true,
+  "category": "board",
+  "who": "O",
+  "name": "Gamazons",
+  "what": "Trap your opponent's queens in Game of the Amazons",
+  "reason": ""
+ },
+ {
+  "id": "garden-of-coloured-lights",
+  "keep": true,
+  "category": "arcade",
+  "who": "O",
+  "name": "Garden of Coloured Lights",
+  "what": "Fly through colourful waves that move to music",
+  "reason": ""
+ },
+ {
+  "id": "gav",
+  "keep": true,
+  "category": "racing",
+  "who": "B",
+  "name": "GPL Arcade Volleyball",
+  "what": "Play volleyball against a friend or computer",
+  "reason": ""
+ },
+ {
+  "id": "gearhead-sdl",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "GearHead",
+  "what": "Roguelike mecha role-playing game",
+  "reason": "war-themed mecha combat RPG"
+ },
+ {
+  "id": "gearhead2-sdl",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "GearHead 2",
+  "what": "Roguelike mecha role-playing game in space",
+  "reason": "war-themed mecha combat RPG"
+ },
+ {
+  "id": "geki2",
+  "keep": true,
+  "category": "arcade",
+  "who": "O",
+  "name": "Geki2",
+  "what": "Fly upward and blast enemy ships",
+  "reason": ""
+ },
+ {
+  "id": "geki3",
+  "keep": true,
+  "category": "arcade",
+  "who": "O",
+  "name": "Geki3",
+  "what": "Fly sideways and blast enemy ships",
+  "reason": ""
+ },
+ {
+  "id": "gemdropx",
+  "keep": true,
+  "category": "arcade",
+  "who": "B",
+  "name": "Gem Drop X",
+  "what": "Grab and throw gems to match three colours",
+  "reason": ""
+ },
+ {
+  "id": "gfpoken",
+  "keep": true,
+  "category": "logic",
+  "who": "O",
+  "name": "Gfpoken Mirror Puzzle",
+  "what": "Work out hidden mirrors by firing test beams",
+  "reason": ""
+ },
+ {
+  "id": "ghextris",
+  "keep": true,
+  "category": "arcade",
+  "who": "O",
+  "name": "Ghextris",
+  "what": "Stack falling hexagon pieces into lines",
+  "reason": ""
+ },
+ {
+  "id": "glhack",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "glHack",
+  "what": "OpenGL NetHack",
+  "reason": "duplicate build of NetHack (nethack-qt kept)"
+ },
+ {
+  "id": "glpeces",
+  "keep": true,
+  "category": "shapes",
+  "who": "B",
+  "name": "Tangram (gPeces)",
+  "what": "Arrange seven shapes to copy a picture",
+  "reason": ""
+ },
+ {
+  "id": "gltron",
+  "keep": true,
+  "category": "arcade",
+  "who": "O",
+  "name": "GLTron",
+  "what": "Ride a light cycle and trap the others",
+  "reason": ""
+ },
+ {
+  "id": "gnome-breakout",
+  "keep": true,
+  "category": "arcade",
+  "who": "B",
+  "name": "GNOME Breakout",
+  "what": "Bounce a ball to break all the bricks",
+  "reason": ""
+ },
+ {
+  "id": "gnujump",
+  "keep": true,
+  "category": "arcade",
+  "who": "B",
+  "name": "GNUjump",
+  "what": "Jump up from ledge to ledge before the floor rises",
+  "reason": ""
+ },
+ {
+  "id": "gomoku.app",
+  "keep": true,
+  "category": "board",
+  "who": "B",
+  "name": "Gomoku",
+  "what": "Get five in a row before the computer",
+  "reason": ""
+ },
+ {
+  "id": "gravitywars",
+  "keep": true,
+  "category": "arcade",
+  "who": "O",
+  "name": "Gravity Wars",
+  "what": "Steer a gravity-pulled ship through caves",
+  "reason": ""
+ },
+ {
+  "id": "grhino",
+  "keep": false,
+  "category": "board",
+  "who": "O",
+  "name": "GRhino Reversi",
+  "what": "Flip discs to own the board in Reversi",
+  "reason": "only a GTP engine, no window"
+ },
+ {
+  "id": "gridlock.app",
+  "keep": true,
+  "category": "board",
+  "who": "O",
+  "name": "Gridlock Board Games",
+  "what": "Play a set of grid board games against the computer",
+  "reason": ""
+ },
+ {
+  "id": "groundhog",
+  "keep": false,
+  "category": "logic",
+  "who": "B",
+  "name": "Groundhog",
+  "what": "Turn pipes to guide balls into matching holes",
+  "reason": "no .desktop file; launcher is in legacy.json"
+ },
+ {
+  "id": "gtkballs",
+  "keep": true,
+  "category": "logic",
+  "who": "B",
+  "name": "GtkBalls",
+  "what": "Line up five balls of one colour to clear them",
+  "reason": ""
+ },
+ {
+  "id": "gunroar",
+  "keep": true,
+  "category": "arcade",
+  "who": "O",
+  "name": "Gunroar",
+  "what": "Steer a boat in all directions and dodge fire",
+  "reason": ""
+ },
+ {
+  "id": "heroes",
+  "keep": true,
+  "category": "arcade",
+  "who": "B",
+  "name": "Heroes",
+  "what": "Grab power-ups and avoid the other players' trails",
+  "reason": ""
+ },
+ {
+  "id": "ii-esu",
+  "keep": true,
+  "category": "arcade",
+  "who": "O",
+  "name": "ii-esu",
+  "what": "Aim and dodge in a fast space shooter",
+  "reason": ""
+ },
+ {
+  "id": "ironseed",
+  "keep": true,
+  "category": "strategy",
+  "who": "O",
+  "name": "Ironseed",
+  "what": "Explore space, meet aliens and run a starship",
+  "reason": ""
+ },
+ {
+  "id": "jester",
+  "keep": true,
+  "category": "board",
+  "who": "O",
+  "name": "Jester",
+  "what": "Flip pieces to win in an Othello-style game",
+  "reason": ""
+ },
+ {
+  "id": "kajongg",
+  "keep": true,
+  "category": "board",
+  "who": "O",
+  "name": "Kajongg Mah Jongg",
+  "what": "Play classic four-player Mah Jongg with tiles",
+  "reason": ""
+ },
+ {
+  "id": "kball",
+  "keep": true,
+  "category": "arcade",
+  "who": "B",
+  "name": "KBall",
+  "what": "Roll a ball through mazes using skill",
+  "reason": ""
+ },
+ {
+  "id": "ketm",
+  "keep": true,
+  "category": "arcade",
+  "who": "O",
+  "name": "KETM",
+  "what": "Fly a ship in an old-school scrolling shooter",
+  "reason": ""
+ },
+ {
+  "id": "kgames",
+  "keep": true,
+  "category": "board",
+  "who": "B",
+  "name": "KGames Classic Collection",
+  "what": "Play solitaire, dominoes and other classic games",
+  "reason": ""
+ },
+ {
+  "id": "komi",
+  "keep": false,
+  "category": "arcade",
+  "who": "B",
+  "name": "Komi the Space Frog",
+  "what": "Swing on your tongue to collect coins in space",
+  "reason": "no .desktop file; launcher is in legacy.json"
+ },
+ {
+  "id": "koules",
+  "keep": true,
+  "category": "arcade",
+  "who": "O",
+  "name": "Koules",
+  "what": "Push bouncing balls off the edge of space",
+  "reason": ""
+ },
+ {
+  "id": "kraptor",
+  "keep": true,
+  "category": "arcade",
+  "who": "O",
+  "name": "Kraptor",
+  "what": "Fly upward and blast enemy ships",
+  "reason": ""
+ },
+ {
+  "id": "late",
+  "keep": true,
+  "category": "arcade",
+  "who": "B",
+  "name": "Late",
+  "what": "Capture moving balls before time runs out",
+  "reason": ""
+ },
+ {
+  "id": "lightyears",
+  "keep": true,
+  "category": "strategy",
+  "who": "O",
+  "name": "20,000 Light Years Into Space",
+  "what": "Build a steam network and keep your city running",
+  "reason": ""
+ },
+ {
+  "id": "lincity",
+  "keep": true,
+  "category": "build",
+  "who": "O",
+  "name": "LinCity",
+  "what": "Build and run your own city",
+  "reason": ""
+ },
+ {
+  "id": "littlewizard",
+  "keep": true,
+  "category": "coding",
+  "who": "B",
+  "name": "Little Wizard",
+  "what": "Learn to program with pictures and simple steps",
+  "reason": ""
+ },
+ {
+  "id": "luola",
+  "keep": true,
+  "category": "arcade",
+  "who": "O",
+  "name": "Luola",
+  "what": "Fly ships through caves against friends",
+  "reason": ""
+ },
+ {
+  "id": "madbomber",
+  "keep": true,
+  "category": "arcade",
+  "who": "B",
+  "name": "Mad Bomber",
+  "what": "Catch falling bombs in buckets",
+  "reason": ""
+ },
+ {
+  "id": "magicmaze",
+  "keep": false,
+  "category": "adventure",
+  "who": "B",
+  "name": "Magic Maze",
+  "what": "Find your way through a maze to rescue the princess",
+  "reason": "no .desktop file; launcher is in legacy.json"
+ },
+ {
+  "id": "mancala",
+  "keep": true,
+  "category": "board",
+  "who": "B",
+  "name": "Mancala",
+  "what": "Sow seeds around the board to capture the most",
+  "reason": ""
+ },
+ {
+  "id": "mazeofgalious",
+  "keep": false,
+  "category": "adventure",
+  "who": "O",
+  "name": "The Maze of Galious",
+  "what": "Explore a castle maze in a retro platform quest",
+  "reason": "no .desktop file; launcher is in legacy.json"
+ },
+ {
+  "id": "mokomaze",
+  "keep": true,
+  "category": "arcade",
+  "who": "B",
+  "name": "MokoMaze",
+  "what": "Roll a ball through a labyrinth past the holes",
+  "reason": ""
+ },
+ {
+  "id": "monsterz",
+  "keep": true,
+  "category": "arcade",
+  "who": "B",
+  "name": "Monsterz",
+  "what": "Swap cute monsters to line up three",
+  "reason": ""
+ },
+ {
+  "id": "mousetrap",
+  "keep": true,
+  "category": "arcade",
+  "who": "B",
+  "name": "Mousetrap",
+  "what": "Chase and catch balls around the screen",
+  "reason": ""
+ },
+ {
+  "id": "mrboom",
+  "keep": true,
+  "category": "arcade",
+  "who": "B",
+  "name": "Mr. Boom",
+  "what": "Bomberman party game for up to 8 players",
+  "reason": ""
+ },
+ {
+  "id": "mu-cade",
+  "keep": true,
+  "category": "arcade",
+  "who": "O",
+  "name": "Mu-cade",
+  "what": "Push a wiggly centipede ship around the arena",
+  "reason": ""
+ },
+ {
+  "id": "nethack-qt",
+  "keep": true,
+  "category": "adventure",
+  "who": "O",
+  "name": "NetHack",
+  "what": "Explore a dungeon to find the Amulet of Yendor",
+  "reason": ""
+ },
+ {
+  "id": "nethack-x11",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "NetHack X11",
+  "what": "NetHack with X11 interface",
+  "reason": "duplicate build of NetHack (nethack-qt kept)"
+ },
+ {
+  "id": "njam",
+  "keep": true,
+  "category": "arcade",
+  "who": "B",
+  "name": "Njam",
+  "what": "Eat all the dots while dodging the ghosts",
+  "reason": ""
+ },
+ {
+  "id": "oneisenough",
+  "keep": true,
+  "category": "adventure",
+  "who": "B",
+  "name": "One Is Enough",
+  "what": "Roll a ball through a 2D platform world",
+  "reason": ""
+ },
+ {
+  "id": "opencity",
+  "keep": true,
+  "category": "build",
+  "who": "O",
+  "name": "OpenCity",
+  "what": "Build and run a 3D city",
+  "reason": ""
+ },
+ {
+  "id": "openmrac",
+  "keep": true,
+  "category": "racing",
+  "who": "B",
+  "name": "OpenMRac",
+  "what": "Race cars with a friend on a split screen",
+  "reason": ""
+ },
+ {
+  "id": "openyahtzee",
+  "keep": true,
+  "category": "board",
+  "who": "B",
+  "name": "Open Yahtzee",
+  "what": "Roll five dice and score the best combos",
+  "reason": ""
+ },
+ {
+  "id": "overgod",
+  "keep": true,
+  "category": "arcade",
+  "who": "O",
+  "name": "Overgod",
+  "what": "Fly through a scrolling arena and blast enemies",
+  "reason": ""
+ },
+ {
+  "id": "pachi",
+  "keep": false,
+  "category": "adventure",
+  "who": "B",
+  "name": "Pachi el Marciano",
+  "what": "Jump through rooms with Pachi the little alien",
+  "reason": "no .desktop file; launcher is in legacy.json"
+ },
+ {
+  "id": "pacman",
+  "keep": true,
+  "category": "arcade",
+  "who": "B",
+  "name": "Pac-Man",
+  "what": "Eat the dots in the maze and dodge the ghosts",
+  "reason": ""
+ },
+ {
+  "id": "parolottero",
+  "keep": true,
+  "category": "words",
+  "who": "O",
+  "name": "Parolottero",
+  "what": "Find words in a 4x4 grid of letters",
+  "reason": ""
+ },
+ {
+  "id": "parsec47",
+  "keep": true,
+  "category": "arcade",
+  "who": "O",
+  "name": "PARSEC47",
+  "what": "Fly fast and dodge waves of enemy fire",
+  "reason": ""
+ },
+ {
+  "id": "pathogen",
+  "keep": true,
+  "category": "logic",
+  "who": "O",
+  "name": "Pathogen",
+  "what": "Match 3D model structures to solve each puzzle",
+  "reason": ""
+ },
+ {
+  "id": "pax-britannica",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "Pax Britannica",
+  "what": "One-button real-time strategy game",
+  "reason": "war-themed naval battle game"
+ },
+ {
+  "id": "peg-solitaire",
+  "keep": true,
+  "category": "logic",
+  "who": "B",
+  "name": "Peg Solitaire",
+  "what": "Jump pegs over each other until one is left",
+  "reason": ""
+ },
+ {
+  "id": "pegsolitaire",
+  "keep": true,
+  "category": "logic",
+  "who": "B",
+  "name": "Hi-Q Peg Solitaire",
+  "what": "Jump pegs to clear the board, Hi-Q style",
+  "reason": ""
+ },
+ {
+  "id": "pente",
+  "keep": true,
+  "category": "board",
+  "who": "B",
+  "name": "Pente",
+  "what": "Get five stones in a row or capture pairs",
+  "reason": ""
+ },
+ {
+  "id": "performous",
+  "keep": true,
+  "category": "music",
+  "who": "B",
+  "name": "Performous Karaoke",
+  "what": "Sing, drum or dance along and get a score",
+  "reason": ""
+ },
+ {
+  "id": "petris",
+  "keep": true,
+  "category": "arcade",
+  "who": "B",
+  "name": "Petris",
+  "what": "Stack falling blocks to clear lines",
+  "reason": ""
+ },
+ {
+  "id": "pinball",
+  "keep": true,
+  "category": "arcade",
+  "who": "B",
+  "name": "Emilia Pinball",
+  "what": "Flip the ball around a pinball table",
+  "reason": ""
+ },
+ {
+  "id": "pipenightdreams",
+  "keep": true,
+  "category": "logic",
+  "who": "B",
+  "name": "Pipe Night Dreams",
+  "what": "Lay pipes so the water reaches the outlet",
+  "reason": ""
+ },
+ {
+  "id": "plee-the-bear",
+  "keep": true,
+  "category": "adventure",
+  "who": "B",
+  "name": "Plee the Bear",
+  "what": "Jump and run through levels as a bear",
+  "reason": ""
+ },
+ {
+  "id": "pong2",
+  "keep": true,
+  "category": "arcade",
+  "who": "B",
+  "name": "Pong2",
+  "what": "Play 3D table tennis Pong with a friend",
+  "reason": ""
+ },
+ {
+  "id": "primrose",
+  "keep": true,
+  "category": "logic",
+  "who": "O",
+  "name": "Primrose",
+  "what": "Place coloured tiles to clear rows in patterns",
+  "reason": ""
+ },
+ {
+  "id": "projectl",
+  "keep": true,
+  "category": "arcade",
+  "who": "O",
+  "name": "ProjectL",
+  "what": "Fight in a fast sword-and-shooting arcade game",
+  "reason": ""
+ },
+ {
+  "id": "puzzle-jigsaw",
+  "keep": true,
+  "category": "shapes",
+  "who": "B",
+  "name": "Jigsaw Puzzle",
+  "what": "Put picture tiles back together",
+  "reason": ""
+ },
+ {
+  "id": "pybik",
+  "keep": true,
+  "category": "logic",
+  "who": "O",
+  "name": "Pybik Rubik's Cube",
+  "what": "Twist a 3D Rubik's cube until it is solved",
+  "reason": ""
+ },
+ {
+  "id": "pyracerz",
+  "keep": true,
+  "category": "racing",
+  "who": "B",
+  "name": "pyRacerz",
+  "what": "Race top-down cars around tracks",
+  "reason": ""
+ },
+ {
+  "id": "qgo",
+  "keep": true,
+  "category": "board",
+  "who": "O",
+  "name": "qGo",
+  "what": "Play Go against the computer and save games",
+  "reason": ""
+ },
+ {
+  "id": "qonk",
+  "keep": false,
+  "category": "strategy",
+  "who": "B",
+  "name": "Qonk",
+  "what": "Send ships to win planets in a simple space game",
+  "reason": "no .desktop file; launcher is in legacy.json"
+ },
+ {
+  "id": "rafkill",
+  "keep": false,
+  "category": "arcade",
+  "who": "O",
+  "name": "Rafkill",
+  "what": "Fly upward and blast robot enemies",
+  "reason": "no .desktop file; launcher is in legacy.json"
+ },
+ {
+  "id": "rockdodger",
+  "keep": true,
+  "category": "arcade",
+  "who": "B",
+  "name": "Rock Dodger",
+  "what": "Fly through an asteroid field without crashing",
+  "reason": ""
+ },
+ {
+  "id": "shogivar",
+  "keep": false,
+  "category": "board",
+  "who": "O",
+  "name": "Shogi Variants",
+  "what": "Play Japanese chess and its variants with the computer",
+  "reason": "no .desktop file; launcher is in legacy.json"
+ },
+ {
+  "id": "slashem-sdl",
+  "keep": true,
+  "category": "adventure",
+  "who": "O",
+  "name": "Slash'EM",
+  "what": "Explore a bigger NetHack-style dungeon",
+  "reason": ""
+ },
+ {
+  "id": "slashem-x11",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "Slash'EM X11",
+  "what": "Slash'EM with X11 interface",
+  "reason": "duplicate build of Slash'EM (slashem-sdl kept)"
+ },
+ {
+  "id": "slimevolley",
+  "keep": true,
+  "category": "racing",
+  "who": "B",
+  "name": "Slime Volleyball",
+  "what": "Play silly blob volleyball with a friend",
+  "reason": ""
+ },
+ {
+  "id": "snake4",
+  "keep": true,
+  "category": "arcade",
+  "who": "B",
+  "name": "Snake4",
+  "what": "Steer the snake to eat food and grow longer",
+  "reason": ""
+ },
+ {
+  "id": "spacearyarya",
+  "keep": true,
+  "category": "arcade",
+  "who": "O",
+  "name": "Space Aryarya",
+  "what": "Fly through pseudo-3D space and blast targets",
+  "reason": ""
+ },
+ {
+  "id": "spout",
+  "keep": true,
+  "category": "arcade",
+  "who": "O",
+  "name": "Spout",
+  "what": "Thrust a tiny ship upward through a cave",
+  "reason": ""
+ },
+ {
+  "id": "starvoyager",
+  "keep": true,
+  "category": "arcade",
+  "who": "O",
+  "name": "Star Voyager",
+  "what": "Fly a starship and explore space, Star Trek style",
+  "reason": ""
+ },
+ {
+  "id": "stax",
+  "keep": true,
+  "category": "arcade",
+  "who": "B",
+  "name": "Stax",
+  "what": "Swap blocks to make matches in puzzle modes",
+  "reason": ""
+ },
+ {
+  "id": "supertransball2",
+  "keep": true,
+  "category": "arcade",
+  "who": "O",
+  "name": "Super Transball 2",
+  "what": "Fly a ship with gravity and carry the ball out",
+  "reason": ""
+ },
+ {
+  "id": "tagua",
+  "keep": true,
+  "category": "board",
+  "who": "O",
+  "name": "Tagua Chess Variants",
+  "what": "Play chess, shogi and other board variants",
+  "reason": ""
+ },
+ {
+  "id": "tatan",
+  "keep": true,
+  "category": "arcade",
+  "who": "O",
+  "name": "Tatan",
+  "what": "Point and click to shoot in a quick arcade game",
+  "reason": ""
+ },
+ {
+  "id": "tecnoballz",
+  "keep": true,
+  "category": "arcade",
+  "who": "B",
+  "name": "TecnoballZ",
+  "what": "Break bricks and collect power-ups",
+  "reason": ""
+ },
+ {
+  "id": "tenmado",
+  "keep": true,
+  "category": "arcade",
+  "who": "O",
+  "name": "Tenmado",
+  "what": "Switch red and blue to beat a tough shooter",
+  "reason": ""
+ },
+ {
+  "id": "titanion",
+  "keep": true,
+  "category": "arcade",
+  "who": "O",
+  "name": "Titanion",
+  "what": "Shoot down fast swooping insects",
+  "reason": ""
+ },
+ {
+  "id": "torus-trooper",
+  "keep": true,
+  "category": "arcade",
+  "who": "O",
+  "name": "Torus Trooper",
+  "what": "Speed a ship through a twisting tunnel",
+  "reason": ""
+ },
+ {
+  "id": "transcend",
+  "keep": true,
+  "category": "arcade",
+  "who": "O",
+  "name": "Transcend",
+  "what": "Collect pieces and build music in an abstract shooter",
+  "reason": ""
+ },
+ {
+  "id": "tumiki-fighters",
+  "keep": true,
+  "category": "arcade",
+  "who": "O",
+  "name": "Tumiki Fighters",
+  "what": "Stick broken toy pieces to your ship as shields",
+  "reason": ""
+ },
+ {
+  "id": "val-and-rick",
+  "keep": true,
+  "category": "arcade",
+  "who": "O",
+  "name": "Val and Rick",
+  "what": "Team up as two heroes in an arcade shooter",
+  "reason": ""
+ },
+ {
+  "id": "vectoroids",
+  "keep": true,
+  "category": "arcade",
+  "who": "O",
+  "name": "Vectoroids",
+  "what": "Break up asteroids in classic vector style",
+  "reason": ""
+ },
+ {
+  "id": "viruskiller",
+  "keep": true,
+  "category": "arcade",
+  "who": "O",
+  "name": "Virus Killer",
+  "what": "Click viruses before they eat your files",
+  "reason": ""
+ },
+ {
+  "id": "vonsh",
+  "keep": true,
+  "category": "arcade",
+  "who": "B",
+  "name": "Vonsh",
+  "what": "Lead a line of people around to grab food",
+  "reason": ""
+ },
+ {
+  "id": "vor",
+  "keep": true,
+  "category": "arcade",
+  "who": "B",
+  "name": "VoR",
+  "what": "Dodge rocks flying through space",
+  "reason": ""
+ },
+ {
+  "id": "wing",
+  "keep": true,
+  "category": "arcade",
+  "who": "O",
+  "name": "Wing",
+  "what": "Galaga-style shooter with waves of aliens",
+  "reason": ""
+ },
+ {
+  "id": "wordwarvi",
+  "keep": true,
+  "category": "arcade",
+  "who": "O",
+  "name": "Word War vi",
+  "what": "Fly a ship in a retro side-scrolling shooter",
+  "reason": ""
+ },
+ {
+  "id": "xbill",
+  "keep": true,
+  "category": "arcade",
+  "who": "B",
+  "name": "XBill",
+  "what": "Stop Bill from installing bugs on computers",
+  "reason": ""
+ },
+ {
+  "id": "xblast-tnt",
+  "keep": false,
+  "category": "arcade",
+  "who": "B",
+  "name": "XBlast TNT",
+  "what": "Bomberman-style party game for friends",
+  "reason": "no .desktop file; launcher is in legacy.json"
+ },
+ {
+  "id": "xboard",
+  "keep": true,
+  "category": "board",
+  "who": "O",
+  "name": "XBoard Chess",
+  "what": "Play chess against the computer",
+  "reason": ""
+ },
+ {
+  "id": "xbomb",
+  "keep": true,
+  "category": "logic",
+  "who": "O",
+  "name": "XBomb Minesweeper",
+  "what": "Find hidden mines on square, hex or triangle grids",
+  "reason": ""
+ },
+ {
+  "id": "xbubble",
+  "keep": false,
+  "category": "arcade",
+  "who": "B",
+  "name": "XBubble",
+  "what": "Shoot bubbles to pop groups of the same colour",
+  "reason": "no .desktop file; launcher is in legacy.json"
+ },
+ {
+  "id": "xchain",
+  "keep": false,
+  "category": "board",
+  "who": "O",
+  "name": "XChain",
+  "what": "Build chain reactions to win the board",
+  "reason": "no .desktop file; launcher is in legacy.json"
+ },
+ {
+  "id": "xdemineur",
+  "keep": true,
+  "category": "logic",
+  "who": "O",
+  "name": "Xdemineur Minesweeper",
+  "what": "Clear the field without hitting a mine",
+  "reason": ""
+ },
+ {
+  "id": "xfrisk",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "XFrisk",
+  "what": "Risk board game, server and client",
+  "reason": "war-themed world conquest; server bundle"
+ },
+ {
+  "id": "xgalaga",
+  "keep": true,
+  "category": "arcade",
+  "who": "O",
+  "name": "XGalaga",
+  "what": "Shoot down waves of aliens, Galaga style",
+  "reason": ""
+ },
+ {
+  "id": "xgalaga++",
+  "keep": true,
+  "category": "arcade",
+  "who": "O",
+  "name": "XGalaga++",
+  "what": "Blast alien waves in a single-screen shooter",
+  "reason": ""
+ },
+ {
+  "id": "xgammon",
+  "keep": false,
+  "category": "board",
+  "who": "O",
+  "name": "XGammon Backgammon",
+  "what": "Race your checkers home in backgammon",
+  "reason": "no .desktop file; launcher is in legacy.json"
+ },
+ {
+  "id": "xinv3d",
+  "keep": false,
+  "category": "arcade",
+  "who": "O",
+  "name": "XInvaders 3D",
+  "what": "Stop space invaders coming at you in 3D",
+  "reason": "no .desktop file; launcher is in legacy.json"
+ },
+ {
+  "id": "xletters",
+  "keep": false,
+  "category": "typing",
+  "who": "B",
+  "name": "XLetters",
+  "what": "Type falling words before they land",
+  "reason": "no .desktop file; launcher is in legacy.json"
+ },
+ {
+  "id": "xmahjongg",
+  "keep": true,
+  "category": "board",
+  "who": "B",
+  "name": "XMahjongg",
+  "what": "Match pairs of tiles to clear the pile",
+  "reason": ""
+ },
+ {
+  "id": "xmpuzzles",
+  "keep": true,
+  "category": "logic",
+  "who": "O",
+  "name": "XMPuzzles",
+  "what": "Solve cubes, sliding and twisty puzzles",
+  "reason": ""
+ },
+ {
+  "id": "xonix",
+  "keep": true,
+  "category": "arcade",
+  "who": "B",
+  "name": "Xonix",
+  "what": "Cut off parts of the screen while dodging monsters",
+  "reason": ""
+ },
+ {
+  "id": "xpat2",
+  "keep": false,
+  "category": "board",
+  "who": "O",
+  "name": "XPat2 Patience",
+  "what": "Play many kinds of patience card games",
+  "reason": "no .desktop file; launcher is in legacy.json"
+ },
+ {
+  "id": "xpuzzles",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "XPuzzles",
+  "what": "Puzzle collection, plain X version",
+  "reason": "duplicate build of XMPuzzles (xmpuzzles kept)"
+ },
+ {
+  "id": "xracer",
+  "keep": false,
+  "category": "racing",
+  "who": "O",
+  "name": "XRacer",
+  "what": "Race futuristic hover ships on fast tracks",
+  "reason": "no .desktop file; launcher is in legacy.json"
+ },
+ {
+  "id": "xscavenger",
+  "keep": true,
+  "category": "adventure",
+  "who": "B",
+  "name": "XScavenger",
+  "what": "Collect treasure and dig past guards, Lode Runner style",
+  "reason": ""
+ },
+ {
+  "id": "xshisen",
+  "keep": true,
+  "category": "board",
+  "who": "B",
+  "name": "XShisen",
+  "what": "Match tile pairs joined by a simple path",
+  "reason": ""
+ },
+ {
+  "id": "xshogi",
+  "keep": true,
+  "category": "board",
+  "who": "O",
+  "name": "XShogi",
+  "what": "Play Japanese chess against the computer",
+  "reason": ""
+ },
+ {
+  "id": "xsok",
+  "keep": true,
+  "category": "logic",
+  "who": "B",
+  "name": "XSok",
+  "what": "Push boxes onto the targets in Sokoban",
+  "reason": ""
+ },
+ {
+  "id": "xsol",
+  "keep": true,
+  "category": "board",
+  "who": "B",
+  "name": "XSol Solitaire",
+  "what": "Play classic solitaire card games",
+  "reason": ""
+ },
+ {
+  "id": "xsoldier",
+  "keep": true,
+  "category": "arcade",
+  "who": "O",
+  "name": "XSoldier",
+  "what": "Blast alien waves, with a bonus for not shooting",
+  "reason": ""
+ },
+ {
+  "id": "xtron",
+  "keep": false,
+  "category": "arcade",
+  "who": "B",
+  "name": "XTron",
+  "what": "Ride a light trail and trap your opponent",
+  "reason": "no .desktop file; launcher is in legacy.json"
+ },
+ {
+  "id": "xvier",
+  "keep": false,
+  "category": "board",
+  "who": "B",
+  "name": "XVier Four in a Row",
+  "what": "Drop pieces to get four in a row",
+  "reason": "no .desktop file; launcher is in legacy.json"
+ },
+ {
+  "id": "xwelltris",
+  "keep": true,
+  "category": "arcade",
+  "who": "O",
+  "name": "XWelltris",
+  "what": "Drop blocks into a 3D well to clear lines",
+  "reason": ""
+ },
+ {
+  "id": "xye",
+  "keep": true,
+  "category": "logic",
+  "who": "B",
+  "name": "Xye",
+  "what": "Collect every gem in the room by solving puzzles",
+  "reason": ""
+ },
+ {
+  "id": "zatacka",
+  "keep": false,
+  "category": "arcade",
+  "who": "B",
+  "name": "Zatacka",
+  "what": "Steer a growing line and avoid all the others",
+  "reason": "no .desktop file; launcher is in legacy.json"
+ },
+ {
+  "id": "zec",
+  "keep": false,
+  "category": "",
+  "who": "B",
+  "name": "Zec",
+  "what": "Z-Shell Empire client",
+  "reason": "client for an online war game server"
+ }
+]

@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+scripts/kids.json
+scripts/menu_data/games.json
+scripts/menu_data/install_*.txt
+scripts/guide/guide_build.html
+scripts/guide/*.pdf
+scripts/guide/*.png
+*.log
