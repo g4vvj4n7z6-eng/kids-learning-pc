@@ -64,5 +64,13 @@
 | `tailscale up` with defaults | MagicDNS replaces the family DNS filter. Always `--accept-dns=false`. Disable key expiry for the device, or it drops off after 180 days. |
 | SSH password logins still on | On a strange network anyone can guess. `config/50-kids-pc.conf`: keys only. |
 | Old Timeshift snapshots at handover | They contain the setup sudo file and the Wi-Fi passwords. Delete them all after the lock-down, then take a fresh one. |
+| Deleting the builder's Wi-Fi from a Wi-Fi-only PC at lock-down | It is the only uplink. LAN and Tailscale die together and the remaining steps never run. Save the family's Wi-Fi first (`add_destination_wifi.sh`), and let the PC forget the builder's by itself after the move (`install_forget_wifi.sh`). |
+| Looking for saved Wi-Fi in `/etc/NetworkManager/system-connections` on Mint 22 | It is empty. NetworkManager uses the netplan backend: each profile, password included, is `/etc/netplan/90-NM-<uuid>.yaml`. |
+| Saved Wi-Fi inside Timeshift snapshots | Every snapshot carries the Wi-Fi passwords, and a restore puts `/etc` back as it was, without the family's Wi-Fi. `timeshift_exclude_wifi.py` leaves the profiles out of snapshots and restores. |
+| A forget-the-Wi-Fi check soon after boot, or on one scan | After a power cut the router is still starting while the neighbours' networks are already visible, and a single scan often misses a network. The job waits 10 minutes, needs three misses 2 minutes apart, and never decides on an empty scan. |
+| "The setup access is gone" while the work backup still has the child's `.ssh` | `kids-work-backup` copies the whole home folder. `.ssh/` is in `backup-exclude.txt`; delete it from older backup days at lock-down. |
+| `ssh host sudo bash script.sh "Two Words"` | ssh joins the words and the remote shell splits them again, so the script gets `Two` and `Words`. Quote the whole remote command: `ssh host 'sudo bash script.sh "Two Words"'`. |
+| A health check that treats any `nmcli` failure as "not found" | NetworkManager not answering (exit 8) is not "no such connection" (exit 10). The forget-Wi-Fi job only cleans up after exit 10. |
+| `pkcheck --process` on another user's process without sudo | It exits 127, which reads as "not authorised". Run it with sudo. |
 | Timeshift crashes after rsync (`free(): invalid pointer`) | Delete the partial snapshot directory and run it again. |
 | `systemctl show -p Result` of a unit that does not exist | Says `success`. A health check must first confirm the unit file exists (`kids_pc_check.py` matches by name pattern). |

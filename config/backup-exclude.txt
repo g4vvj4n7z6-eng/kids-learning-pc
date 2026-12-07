@@ -14,3 +14,4 @@
 .zoom/
 snap/
 setup/
+.ssh/

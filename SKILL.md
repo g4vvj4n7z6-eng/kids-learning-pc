@@ -44,7 +44,7 @@ Follow **references/build-phases.md** step by step. Each phase ends with a check
 | 6 | Hang test of every entry (hidden screens) | `hang_test.py`, `run_offscreen.sh` |
 | 7 | Desktop and menu look | `simple_desktop.py`, `light_menu.sh`, `wide_menu_patch.sh`, `screentime/` |
 | 8 | Hardware: heat, HDMI sound, power cuts | `config/*`, `heat_test.sh` |
-| 9 | Remote support and handover | Tailscale, `support_setup.sh`, config `50-kids-pc.conf`, `guide/build_guide.py` |
+| 9 | Remote support and handover | Tailscale, `support_setup.sh`, config `50-kids-pc.conf`, `add_destination_wifi.sh`, `install_forget_wifi.sh`, `timeshift_exclude_wifi.py`, `guide/build_guide.py` |
 
 ## Hard rules
 
@@ -55,8 +55,12 @@ Follow **references/build-phases.md** step by step. Each phase ends with a check
 - **Judge every item by whether a real child of that age would use it.** No chat, purchases, gambling, war
   themes or unfiltered streaming (remove Hypnotix). A six-year-old gets pictures, not paragraphs.
 - **Passwords:** the parent types them, in their own terminal (`sudo passwd <user>`). Never set or see one.
-- **Before going public or handing over:** remove setup keys and password-free sudo, the old Wi-Fi, and every
-  old Timeshift snapshot (they hold both).
+- **Before going public or handing over:** remove the setup key and the setup sudo rule (`90-setup`; the
+  hidden `support` login keeps its own rule), the builder's Wi-Fi, and every old Timeshift snapshot (they
+  hold all three). Follow the lock-down order in hardware-and-handover.md.
+- **Never delete the only Wi-Fi a PC has.** On a PC without Ethernet the builder's Wi-Fi is the only way in:
+  save the family's Wi-Fi first (`add_destination_wifi.sh`, the parent types the password), and let the PC
+  forget the builder's Wi-Fi by itself once it has moved (`install_forget_wifi.sh`).
 
 ## Common mistakes
 
@@ -74,6 +78,8 @@ Read **references/traps.md** before starting; every entry cost real time. The wo
 | `pkill -f` inside `ssh '...'` | Kills your own SSH shell |
 | HDMI sound "tested" by forcing the profile | WirePlumber saves HDMI=off and never switches on for the TV |
 | Default firmware power limit on a Mac mini | Full turbo up to 100 °C; throttles in a hot room |
+| Deleting the builder's Wi-Fi from a Wi-Fi-only PC during the lock-down | Offline for good: LAN and Tailscale die together and the rest of the lock-down never runs |
+| Leaving saved Wi-Fi inside Timeshift snapshots | The builder's Wi-Fi password travels with the PC, and a later restore wipes the family's Wi-Fi |
 
 See **references/content.md** for the curated content list and filters, and
 **references/hardware-and-handover.md** for cooling, sound, power, Tailscale and the lock-down.

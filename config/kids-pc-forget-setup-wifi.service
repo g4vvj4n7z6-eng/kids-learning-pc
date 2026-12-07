@@ -1,0 +1,7 @@
+[Unit]
+Description=Forget the setup Wi-Fi once this PC has moved away from it
+After=NetworkManager.service
+
+[Service]
+Type=oneshot
+ExecStart=/usr/local/sbin/forget-setup-wifi

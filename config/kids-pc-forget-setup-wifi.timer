@@ -1,0 +1,8 @@
+[Unit]
+Description=Check some minutes after boot whether the setup Wi-Fi can be forgotten
+
+[Timer]
+OnBootSec=10min
+
+[Install]
+WantedBy=timers.target

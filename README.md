@@ -20,6 +20,7 @@ A [Claude skill](https://docs.claude.com/en/docs/agents-and-tools/agent-skills) 
 - **Looked after without anyone noticing.** The children's own work (drawings, projects, game saves) is backed up every day, with 14 days kept, because Timeshift skips `/home`. A daily safety self-check confirms every protection is still in place and writes a report the parent can read remotely. uBlock Origin keeps ads off the online learning sites.
 - **Gentle, never strict.** Spoken break reminders after 45 minutes and a bedtime warning, with nothing locked or closed. Each game says "Opening <name>" so a pre-reader knows she picked the right one. `kids-say` puts a big spoken message on the TV from anywhere.
 - **HDMI sound that just works on a TV,** and **remote support from anywhere** through Tailscale with a hidden key-only support login.
+- **A clean handover.** The family's Wi-Fi is saved before the PC leaves, with the parent typing the password, so it goes online by itself at the new home. A Wi-Fi-only PC forgets the builder's Wi-Fi on its own once it has moved. Setup access is removed, and the one restore point that travels with the PC holds no setup access and no Wi-Fi password.
 
 ## The hard-won lessons baked in
 
@@ -29,6 +30,7 @@ A [Claude skill](https://docs.claude.com/en/docs/agents-and-tools/agent-skills) 
 - **A Mac mini's firmware lets the CPU draw 100 W.** It runs at full turbo until it hits 100 °C.
 - **Ask for the school board first.** 170 GB of the wrong board's videos is 170 GB a child never opens.
 - **`tailscale up` with default settings silently replaces the family DNS filter.**
+- **Deleting the builder's Wi-Fi at handover cuts off a Wi-Fi-only PC for good,** and every old restore point still holds its password.
 
 All of them are in [`references/traps.md`](references/traps.md).
 
@@ -54,9 +56,9 @@ You need a computer with Linux Mint 22 Cinnamon installed and SSH access to it f
 |---|---|
 | `SKILL.md` | When to use, phases, hard rules |
 | `references/` | Build phases, traps, content choices, hardware and handover |
-| `scripts/` | Menu builder and data, `lg-run` (`one_game.py`), hang test, desktop, library, filters, screen time, support login, printed guide |
+| `scripts/` | Menu builder and data, `lg-run` (`one_game.py`), hang test, desktop, library, filters, screen time, support login, handover Wi-Fi, printed guide |
 | `config/` | Fan curve, power cap, thermal limit, power-on after cut, HDMI priority, memory guard, SSH, kiwix service |
-| `tests/` | Unit tests for `lg-run` and screen time |
+| `tests/` | Tests for `lg-run`, screen time and the handover Wi-Fi scripts |
 
 ## License
 
