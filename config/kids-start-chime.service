@@ -1,0 +1,13 @@
+[Unit]
+Description=Start-up chime on the PC's own speaker and the TV
+After=pipewire-pulse.service wireplumber.service
+Wants=pipewire-pulse.service
+# Only in the child's own session, never when the support login connects.
+ConditionUser=user
+
+[Service]
+Type=oneshot
+ExecStart=/usr/local/bin/kids-start-chime
+
+[Install]
+WantedBy=default.target

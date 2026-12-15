@@ -143,8 +143,8 @@ About 900 programs take about an hour on a 4-thread CPU.
 ## 8. Hardware
 
 See hardware-and-handover.md: fan curve, power cap, thermal safety net, the display lock (one picture size
-on any TV, HDMI port forced on), HDMI sound, power-on after power cut, disks, Bluetooth. Measure the time
-from power-on to a visible desktop.
+on any TV, HDMI port forced on), the start-up animation and chime, HDMI sound, power-on after power cut,
+disks, Bluetooth. Measure the time from power-on to a visible desktop.
 
 ## 9. Remote support and handover
 

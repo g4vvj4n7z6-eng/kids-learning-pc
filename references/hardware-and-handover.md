@@ -100,6 +100,42 @@ current one, so copy those two aside before you restart the PC. Read them before
   after power-on. The honest measure is a stopwatch from the power button to the tiles, on a cold start,
   three times: it includes the firmware, the boot menu and the kernel, which no log line covers.
 
+## A start the family can see and hear
+
+Between the boot logo and the desktop the TV is black for about half a minute, and a family takes a black TV
+for a dead computer and switches it off. `sudo bash install_start_show.sh` fills that time. Run it from
+`scripts/` with `config/` beside it; if the child's login is not `user`, the variable goes after `sudo`:
+`sudo KIDS_USER=<login> bash install_start_show.sh`. `--undo` removes everything.
+
+- **Animation** (`start_animation.py` → `/usr/local/bin/kids-start-animation`): a penguin and a chick walk
+  towards a flag, pacing themselves by `EXPECTED_SECONDS` in `start_scene.py`, among a rocket, balloons,
+  butterflies and twinkling stars. lightdm starts it with `display-setup-script` as soon as the X server is
+  up, about 10 s after power-on, and it leaves when the desktop lists its first window. It never stays
+  longer than 120 s, and the launcher adds an outside limit of 150 s. It shows once per start of the PC:
+  after a logout lightdm runs the same script for the login screen, which must not be covered. The
+  pictures are drawn once by `make_start_art.py` from the colour emoji font.
+- **Still picture** (`start_picture.py`): shown instead if the animation ends with any error.
+- **Chime** (`start_chime.sh`, user unit `kids-start-chime.service`): plays on every sound output, the PC's
+  own speaker and the HDMI TV, 15 to 20 s after power-on. It tells the family the PC is on even if the TV
+  shows nothing, and proves the TV's sound. It runs in the child's session only (`ConditionUser=`).
+
+Set `EXPECTED_SECONDS` in `start_scene.py` to how long the animation runs on this PC: the time from
+power-on to a visible desktop, less the 10 s before it appears. Change the wording in `make_start_art.py`
+and `make_start_picture.py`. Then run the installer again.
+
+Check it on a real restart, not by eye alone. Restart the PC and, as soon as SSH answers, run
+`sudo python3 watch_start.py [child's login]`. It samples the screen three times a second and reports in
+how many samples the picture had moved and the longest pause. On the reference build the picture moved
+in 83 of 88 samples and the longest pause was about 2 s. An empty `/run/kids-start.log` means neither
+program reported a problem, and `sudo journalctl -b -t kids-start-chime` shows which outputs the chime
+played on.
+
+On Cinnamon the finished desktop covers the animation at the moment it is ready, so the ending drawn in
+`start_scene.py` (the dash to the flag and the party) is only seen on desktops that do not do that.
+
+An Intel Mac also has its own firmware chime. Its volume lives in the NVRAM variable `SystemAudioVolume`,
+which carries an Apple attribute bit that Linux's efivarfs refuses to write, so leave it alone.
+
 ## HDMI sound out of the box (PipeWire + WirePlumber 0.4)
 
 With the display lock above, the HDMI sink exists from power-on and step 3 no longer applies; steps 1, 2
@@ -224,3 +260,5 @@ Disable unused services: ModemManager, casper-md5check, kerneloops, openvpn, tou
    power-on to a visible desktop is measured and written in the guide, and the HDMI cable that works at
    the build place travels with the PC. Give the family the order: TV on and on the right HDMI input,
    cable in, mouse receiver in, power last, then wait a full minute without pressing the power button.
+   Tell them what they will notice: the animation after about 10 seconds, the chime after about 20, the
+   desktop after about 45.
