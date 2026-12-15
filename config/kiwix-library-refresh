@@ -1,11 +1,30 @@
 #!/usr/bin/env bash
-# Rebuild the library from finished downloads only (a file with an .aria2 control file is still downloading).
+# Rebuild the offline library's catalogue, but only when the set of books has changed.
+# Reading every book takes minutes on a hard disk, so doing it at each start kept the disk busy, starved the
+# desktop and ran into the service's time limit. A book with an .aria2 file beside it is still downloading.
 set -u
-tmp=$(mktemp -p "/media/Media/Library" .library-XXXXXX.xml)  # same folder: kiwix-manage stores relative paths
+LIBRARY_DIR="${KIWIX_LIBRARY_DIR:-/media/Media/Library}"
+ZIMS="$LIBRARY_DIR/zim"
+CATALOGUE="$LIBRARY_DIR/library.xml"
+
+rm -f "$LIBRARY_DIR"/.library-*.xml   # half-built catalogues left by interrupted runs
+
+# Adding, finishing or deleting a book changes the folder's own timestamp; replacing one changes the file's.
+if [ -s "$CATALOGUE" ] && [ ! "$ZIMS" -nt "$CATALOGUE" ] \
+        && [ -z "$(find "$ZIMS" -maxdepth 1 -name '*.zim' -newer "$CATALOGUE" -print -quit)" ]; then
+    echo "library catalogue is up to date"
+    exit 0
+fi
+
+tmp=$(mktemp -p "$LIBRARY_DIR" .library-XXXXXX.xml)  # same folder: kiwix-manage stores relative paths
 rm -f "$tmp"
-for zim in /media/Media/Library/zim/*.zim; do
+for zim in "$ZIMS"/*.zim; do
     [ -e "$zim" ] || continue
     [ -e "$zim.aria2" ] && continue
     kiwix-manage "$tmp" add "$zim" >/dev/null 2>&1 || echo "could not add $zim" >&2
 done
-[ -e "$tmp" ] && mv "$tmp" "/media/Media/Library/library.xml" && chmod 644 "/media/Media/Library/library.xml"
+if [ -e "$tmp" ]; then
+    mv "$tmp" "$CATALOGUE" && chmod 644 "$CATALOGUE" && echo "library catalogue rebuilt"
+else
+    echo "no finished book in $ZIMS; the catalogue is left as it was"
+fi

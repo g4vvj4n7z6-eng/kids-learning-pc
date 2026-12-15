@@ -24,6 +24,13 @@ MIN_FREE_GB = {"/": 5, str(DATA): 20}
 SERVICES = ["earlyoom", "mbpfan", "thermald", "kiwix-library", "tailscaled", "ssh"]
 # boot-time fixes, found by name pattern so differently named copies are checked too
 ONESHOT_PATTERNS = ["*power-cap.service", "*power-on-after-cut.service"]
+# Started on demand by its socket (Ubuntu and Mint do this for SSH): up while the socket listens.
+SOCKET_ACTIVATED = {"ssh": "ssh.socket"}
+SSHD_RUNTIME_DIR = Path("/run/sshd")
+# "activating" for these means a long start-up job is still running (the library reading its books).
+SLOW_STARTERS = {"kiwix-library"}
+DISPLAY_GRUB_FILE = Path("/etc/default/grub.d/60-kids-display.cfg")
+DISPLAY_PROFILE = Path("/lib/firmware/edid/kids-display.bin")
 
 
 def run(args: list[str]) -> str:
@@ -75,8 +82,14 @@ def check_guard() -> tuple[bool, str]:
     return True, f"{len(menu)} menu entries and {len(tiles)} desktop tiles go through lg-run"
 
 
+def is_up(service: str) -> bool:
+    units = {service, SOCKET_ACTIVATED.get(service, service)}
+    good = {"active", "activating"} if service in SLOW_STARTERS else {"active"}
+    return any(run(["systemctl", "is-active", unit]).strip() in good for unit in units)
+
+
 def check_services() -> tuple[bool, str]:
-    down = [s for s in SERVICES if run(["systemctl", "is-active", s]).strip() != "active"]
+    down = [s for s in SERVICES if not is_up(s)]
     failed = []
     for pattern in ONESHOT_PATTERNS:
         units = [p.name for p in Path("/etc/systemd/system").glob(pattern)]
@@ -133,15 +146,33 @@ def check_removed_apps() -> tuple[bool, str]:
 
 
 def check_ssh() -> tuple[bool, str]:
+    # `sshd -T` refuses to run without this folder, and on-demand SSH only makes it at the first login.
+    SSHD_RUNTIME_DIR.mkdir(mode=0o755, exist_ok=True)
     config = run(["sshd", "-T"])
-    return "passwordauthentication no" in config, "SSH keys only" if "passwordauthentication no" in config \
-        else "SSH accepts passwords"
+    if not config:
+        return False, "could not read the SSH settings"
+    keys_only = "passwordauthentication no" in config
+    return keys_only, "SSH keys only" if keys_only else "SSH accepts passwords"
+
+
+def check_display(cmdline: str | None = None) -> tuple[bool, str]:
+    """One picture size on any TV, HDMI port forced on (install_display_lock.sh)."""
+    if not DISPLAY_GRUB_FILE.exists():
+        return False, "no display lock: the picture size depends on the TV (install_display_lock.sh)"
+    if cmdline is None:
+        cmdline = Path("/proc/cmdline").read_text()
+    forced = [word for word in cmdline.split() if word.startswith("video=") and word.endswith("D")]
+    if "drm.edid_firmware=" not in cmdline or not forced:
+        return False, "display lock installed but not active in this start: restart the PC"
+    if not DISPLAY_PROFILE.exists():
+        return False, f"display profile missing: {DISPLAY_PROFILE}"
+    return True, f"picture locked ({forced[0].split(':')[-1].rstrip('D')}), HDMI port forced on"
 
 
 CHECKS = [("Family DNS", check_dns), ("Game-chat block", check_hosts), ("Firefox", check_firefox),
           ("One game at a time", check_guard), ("Services", check_services), ("Power cap", check_power_cap),
           ("Temperature", check_temperature), ("Disks", check_disks), ("Work backup", check_backups),
-          ("Removed apps", check_removed_apps), ("SSH", check_ssh)]
+          ("Removed apps", check_removed_apps), ("SSH", check_ssh), ("Display", check_display)]
 
 
 def main() -> None:

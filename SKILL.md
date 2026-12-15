@@ -1,6 +1,6 @@
 ---
 name: kids-learning-pc
-description: Use when turning a PC, old laptop or Intel Mac (Mac mini, MacBook) into a Linux Mint learning computer for children - hundreds of offline learning games sorted by subject, school lessons and an offline library, a child-proof desktop, safe internet, nothing that hangs or opens twice, HDMI TV sound, hot-climate cooling and remote support - or when such a kids' PC misbehaves (game stuck on splash screen, game will not close, hidden games eating CPU, no HDMI sound). Trigger word KIDSPC.
+description: Use when turning a PC, old laptop or Intel Mac (Mac mini, MacBook) into a Linux Mint learning computer for children - hundreds of offline learning games sorted by subject, school lessons and an offline library, a child-proof desktop, safe internet, nothing that hangs or opens twice, HDMI TV sound, hot-climate cooling and remote support - or when such a kids' PC misbehaves (game stuck on splash screen, game will not close, hidden games eating CPU, no HDMI sound, blank TV or no picture after delivery, desktop spilling past the TV's edges, icons shuffled after a resolution change, long black screen at start). Trigger word KIDSPC.
 ---
 
 # Kids' learning PC (Linux Mint)
@@ -43,7 +43,7 @@ Follow **references/build-phases.md** step by step. Each phase ends with a check
 | 5 | Child-proofing: one game at a time, red dot, STOP, memory guard; extras: work backup, safety self-check, ad blocker, break/bedtime reminders, spoken messages | `one_game.py` → `/usr/local/bin/lg-run`, `stop_button.py`, `guard_system_apps.py`, `quit_when_closed.sh`, `install_extras.sh`, config `earlyoom` |
 | 6 | Hang test of every entry (hidden screens) | `hang_test.py`, `run_offscreen.sh` |
 | 7 | Desktop and menu look | `simple_desktop.py`, `light_menu.sh`, `wide_menu_patch.sh`, `screentime/` |
-| 8 | Hardware: heat, HDMI sound, power cuts | `config/*`, `heat_test.sh` |
+| 8 | Hardware: heat, one picture size on any TV, HDMI sound, power cuts | `config/*`, `heat_test.sh`, `install_display_lock.sh`, `make_edid.py` |
 | 9 | Remote support and handover | Tailscale, `support_setup.sh`, config `50-kids-pc.conf`, `add_destination_wifi.sh`, `install_forget_wifi.sh`, `timeshift_exclude_wifi.py`, `guide/build_guide.py` |
 
 ## Hard rules
@@ -54,6 +54,9 @@ Follow **references/build-phases.md** step by step. Each phase ends with a check
 - **Every launcher goes through `lg-run`.** Menu, desktop tiles and Mint's own apps; no exceptions.
 - **Judge every item by whether a real child of that age would use it.** No chat, purchases, gambling, war
   themes or unfiltered streaming (remove Hypnotix). A six-year-old gets pictures, not paragraphs.
+- **Lock the picture before handover.** `install_display_lock.sh` gives one size (1080p at 60 Hz) on any TV
+  and forces the HDMI port on. Choose the size from the PC's limits, not the TV's label, and measure the
+  time from power-on to a visible desktop: `systemd-analyze` does not show it.
 - **Passwords:** the parent types them, in their own terminal (`sudo passwd <user>`). Never set or see one.
 - **Before going public or handing over:** remove the setup key and the setup sudo rule (`90-setup`; the
   hidden `support` login keeps its own rule), the builder's Wi-Fi, and every old Timeshift snapshot (they
@@ -78,8 +81,11 @@ Read **references/traps.md** before starting; every entry cost real time. The wo
 | `pkill -f` inside `ssh '...'` | Kills your own SSH shell |
 | HDMI sound "tested" by forcing the profile | WirePlumber saves HDMI=off and never switches on for the TV |
 | Default firmware power limit on a Mac mini | Full turbo up to 100 °C; throttles in a hot room |
+| Letting Linux pick the TV's picture size | 4096x2160 spills past a 4K panel, 4K runs at 30 Hz, and the desktop tiles get re-flowed |
+| Starting before the TV is detected, without the display lock | Cinnamon starts with no screen and stays blank when the TV appears |
 | Deleting the builder's Wi-Fi from a Wi-Fi-only PC during the lock-down | Offline for good: LAN and Tailscale die together and the rest of the lock-down never runs |
 | Leaving saved Wi-Fi inside Timeshift snapshots | The builder's Wi-Fi password travels with the PC, and a later restore wipes the family's Wi-Fi |
 
 See **references/content.md** for the curated content list and filters, and
-**references/hardware-and-handover.md** for cooling, sound, power, Tailscale and the lock-down.
+**references/hardware-and-handover.md** for cooling, the display lock, a blank-TV diagnosis, sound, power,
+Tailscale and the lock-down.

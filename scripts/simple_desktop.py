@@ -25,27 +25,35 @@ WALLPAPER_SRC = "/usr/share/backgrounds/linuxmint-wallpapers/jbaer_wave.jpg"
 WALLPAPER_OUT = f"{HOME}/Pictures/desktop-groups.png"
 NEMO_METADATA = f"{HOME}/.config/nemo/desktop-metadata"
 
-SCREEN_W, SCREEN_H = 1920, 1080
-TOP_PANEL_H = 30
+# The screen is designed at 1920x1080, and the picture is locked to that size (install_display_lock.sh): at any
+# other size Nemo re-flows the tiles away from their boxes. SCALE re-lays the whole screen for another locked
+# size: 2/3 gives 1280x720, with Nemo's desktop grid at icon size "small". At 2/3 also set the text scaling
+# factor, the panel height, the dock icon size, the cursor size and the menu sizes to 2/3 of their values.
+# Re-running this script puts shuffled tiles back.
+SCALE = 1
+SCREEN_W, SCREEN_H = round(1920 * SCALE), round(1080 * SCALE)
+TOP_PANEL_H = round(30 * SCALE)
+NEMO_ZOOM = 3 if SCALE == 1 else 2  # NemoZoomLevel: 3 = standard (48 px icons), 2 = small (32 px)
 
-# Nemo desktop grid, measured from a screenshot of this machine.
-GRID_X0, GRID_Y0 = 91, 38
-COL_PITCH, ROW_PITCH = 130, 100
-ICON_SIZE = 48
-CELL_HALF_W = 65
-LABEL_DEPTH = 95
+# Nemo desktop grid, measured from a screenshot of the reference machine at 1080p.
+GRID_X0, GRID_Y0 = 91 * SCALE, 38 * SCALE
+COL_PITCH, ROW_PITCH = 130 * SCALE, 100 * SCALE
+ICON_SIZE = round(48 * SCALE)
+CELL_HALF_W = 65 * SCALE
+LABEL_DEPTH = 95 * SCALE
 
 FIRST_ICON_ROW = 1
-PANEL_TOP = 44
-PANEL_PAD = 12
-TITLE_Y = 80
-SUBTITLE_Y = 108
-HEADING_Y = 143
-TITLE_FONT_PX = 30
-SUBTITLE_FONT_PX = 16
-HEADING_FONT_PX = 15
-HEADING_PILL_HALF_W = 58
-HEADING_PILL_HALF_H = 13
+PANEL_TOP = round(44 * SCALE)
+PANEL_PAD = round(12 * SCALE)
+PANEL_RADIUS = round(26 * SCALE)
+TITLE_Y = round(80 * SCALE)
+SUBTITLE_Y = round(108 * SCALE)
+HEADING_Y = round(143 * SCALE)
+TITLE_FONT_PX = round(30 * SCALE)
+SUBTITLE_FONT_PX = round(16 * SCALE)
+HEADING_FONT_PX = round(15 * SCALE)
+HEADING_PILL_HALF_W = round(58 * SCALE)
+HEADING_PILL_HALF_H = round(13 * SCALE)
 
 ONLINE_NOTE = "needs internet"
 
@@ -263,15 +271,15 @@ def rebuild_launchers() -> None:
 
 
 def stored_position(col: int, row: int) -> tuple[int, int]:
-    return GRID_X0 + col * COL_PITCH, GRID_Y0 + row * ROW_PITCH
+    return round(GRID_X0 + col * COL_PITCH), round(GRID_Y0 + row * ROW_PITCH)
 
 
 def column_centre_x(col: int) -> int:
-    return GRID_X0 + ICON_SIZE // 2 + col * COL_PITCH
+    return round(GRID_X0 + ICON_SIZE / 2 + col * COL_PITCH)
 
 
 def row_bottom_y(row: int) -> int:
-    return TOP_PANEL_H + GRID_Y0 + row * ROW_PITCH + LABEL_DEPTH
+    return round(TOP_PANEL_H + GRID_Y0 + row * ROW_PITCH + LABEL_DEPTH)
 
 
 def compute_layout() -> tuple[dict[str, tuple[int, int]], list[Panel]]:
@@ -290,9 +298,9 @@ def compute_layout() -> tuple[dict[str, tuple[int, int]], list[Panel]]:
             Panel(
                 group.title,
                 group.subtitle,
-                column_centre_x(group.first_col) - CELL_HALF_W - PANEL_PAD,
+                round(column_centre_x(group.first_col) - CELL_HALF_W - PANEL_PAD),
                 PANEL_TOP,
-                column_centre_x(last_col) + CELL_HALF_W + PANEL_PAD,
+                round(column_centre_x(last_col) + CELL_HALF_W + PANEL_PAD),
                 max(column.bottom_y for column in art) + PANEL_PAD,
                 tuple(art),
             )
@@ -311,7 +319,7 @@ def draw_panel(draw: ImageDraw.ImageDraw, panel: Panel, fonts: dict[str, ImageFo
     is_online = panel.subtitle == ONLINE_NOTE
     centre_x = (panel.x1 + panel.x2) // 2
     draw.rounded_rectangle(
-        (panel.x1, panel.y1, panel.x2, panel.y2), radius=26,
+        (panel.x1, panel.y1, panel.x2, panel.y2), radius=PANEL_RADIUS,
         fill=ONLINE_PANEL_FILL if is_online else PANEL_FILL,
         outline=PANEL_OUTLINE, width=1,
     )
@@ -384,6 +392,7 @@ def apply_icon_positions(positions: dict[str, tuple[int, int]]) -> None:
         "[desktop-monitor-0]",
         "nemo-icon-view-keep-aligned=true",
         "nemo-icon-view-auto-layout=false",
+        f"nemo-icon-view-zoom-level={NEMO_ZOOM}",
         f"nemo-icon-view-layout-timestamp={layout_stamp}",
         "",
     ]

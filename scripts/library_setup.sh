@@ -1,46 +1,16 @@
 #!/usr/bin/env bash
 # Offline Library on the computer: serves every finished .zim in /media/Media/Library/zim at http://127.0.0.1:8090
-# (this computer only), rebuilt at every start. Run with sudo once; re-run "kiwix-library-refresh" after adding files.
+# (this computer only). Installs config/kiwix-library-refresh and config/kiwix-library.service, so there is one
+# copy of each. The catalogue is rebuilt at a start only when books were added or removed.
+# Run with sudo once (keep config/ beside scripts/); run "kiwix-library-refresh" after adding files.
 set -euo pipefail
+HERE="$(cd "$(dirname "$0")" && pwd)"
+CONFIG="$HERE/../config"
+CHILD="${KIDS_USER:-user}"
 
-ZIM_DIR=/media/Media/Library/zim
-LIBRARY=/media/Media/Library/library.xml
-REFRESH=/usr/local/bin/kiwix-library-refresh
-UNIT=/etc/systemd/system/kiwix-library.service
-PORT=8090
-
-cat > "$REFRESH" <<EOF
-#!/usr/bin/env bash
-# Rebuild the library from finished downloads only (a file with an .aria2 control file is still downloading).
-set -u
-tmp=\$(mktemp -p "$(dirname "$LIBRARY")" .library-XXXXXX.xml)  # same folder: kiwix-manage stores relative paths
-rm -f "\$tmp"
-for zim in $ZIM_DIR/*.zim; do
-    [ -e "\$zim" ] || continue
-    [ -e "\$zim.aria2" ] && continue
-    kiwix-manage "\$tmp" add "\$zim" >/dev/null 2>&1 || echo "could not add \$zim" >&2
-done
-[ -e "\$tmp" ] && mv "\$tmp" "$LIBRARY" && chmod 644 "$LIBRARY"
-EOF
-chmod 755 "$REFRESH"
-
-cat > "$UNIT" <<EOF
-[Unit]
-Description=Offline Library (Kiwix) for this computer only
-RequiresMountsFor=/media/Media
-After=local-fs.target
-
-[Service]
-User=user
-ExecStartPre=$REFRESH
-ExecStart=/usr/bin/kiwix-serve --library $LIBRARY --monitorLibrary --address=127.0.0.1 --port=$PORT
-Restart=on-failure
-RestartSec=10
-
-[Install]
-WantedBy=multi-user.target
-EOF
+install -m 755 "$CONFIG/kiwix-library-refresh" /usr/local/bin/kiwix-library-refresh
+sed "s/^User=user$/User=$CHILD/" "$CONFIG/kiwix-library.service" > /etc/systemd/system/kiwix-library.service
 systemctl daemon-reload
-systemctl enable --now kiwix-library.service
-sleep 3
-systemctl is-active kiwix-library.service
+systemctl enable kiwix-library.service
+systemctl restart --no-block kiwix-library.service
+echo "library service started; the first catalogue build reads every book (journalctl -fu kiwix-library)"

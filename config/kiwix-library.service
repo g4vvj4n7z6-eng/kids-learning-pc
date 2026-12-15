@@ -5,6 +5,11 @@ After=local-fs.target
 
 [Service]
 User=user
+# The catalogue is rebuilt only when books were added or removed. That reads every book and can take many
+# minutes on a hard disk, so it gets time, and the desktop gets the disk first.
+TimeoutStartSec=45min
+Nice=10
+IOSchedulingClass=idle
 ExecStartPre=/usr/local/bin/kiwix-library-refresh
 ExecStart=/usr/bin/kiwix-serve --library /media/Media/Library/library.xml --monitorLibrary --address=127.0.0.1 --port=8090
 Restart=on-failure

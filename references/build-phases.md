@@ -45,7 +45,8 @@ library and videos on the data disk.
 ## 3. Offline library and lessons
 
 1. `sudo bash library_setup.sh` installs kiwix-serve as `kiwix-library.service` on 127.0.0.1:8090, using
-   `config/kiwix-library-refresh` and `config/kiwix-library.service`.
+   `config/kiwix-library-refresh` and `config/kiwix-library.service` (keep `config/` beside `scripts/`). The
+   first start reads every book and can take many minutes: follow it with `journalctl -fu kiwix-library`.
 2. Download ZIMs with aria2 from the `.meta4` links (checksums included):
    `aria2c -i urls.txt -d /media/Media/Library/zim -c -j 2 --async-dns=false`. Then run
    `sudo kiwix-library-refresh` and `python3 verify_zims.py`.
@@ -141,8 +142,9 @@ About 900 programs take about an hour on a 4-thread CPU.
 
 ## 8. Hardware
 
-See hardware-and-handover.md: fan curve, power cap, thermal safety net, HDMI sound, power-on after power
-cut, disks, Bluetooth.
+See hardware-and-handover.md: fan curve, power cap, thermal safety net, the display lock (one picture size
+on any TV, HDMI port forced on), HDMI sound, power-on after power cut, disks, Bluetooth. Measure the time
+from power-on to a visible desktop.
 
 ## 9. Remote support and handover
 

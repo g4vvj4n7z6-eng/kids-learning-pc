@@ -26,7 +26,84 @@ Files in `config/`:
 
 Before you start, sweep for leftover test processes: they caused the original 90 °C.
 
+## Picture: one size on any TV (display lock)
+
+A TV PC that goes to a family must send the same picture to whatever TV it meets. Left alone, Linux picks
+the TV's "best" size, and three things go wrong:
+- a 4K TV may offer 4096x2160, wider than its own panel, and the desktop spills past the edges;
+- at any size other than the one the desktop was built for, Nemo re-flows the tiles away from their boxes
+  and saves the new places;
+- if the TV is not detected when the PC starts (a slow smart TV, standby, a cable that does not pass the
+  "TV present" signal), X starts with no output and Cinnamon starts broken ("primaryMonitor is undefined"
+  in `~/.xsession-errors`). It does not recover when the TV appears.
+
+`sudo bash install_display_lock.sh [1080p|720p] [connector]` fixes all three. Run it next to `make_edid.py`;
+the defaults are 1080p on `HDMI-A-2`, `--undo` removes it, and it takes effect at the next start.
+- `make_edid.py` writes a display profile (EDID) with exactly one size at 60 Hz and stereo sound to
+  `/lib/firmware/edid/kids-display.bin`.
+- `/etc/default/grub.d/60-kids-display.cfg` adds
+  `drm.edid_firmware=<connector>:edid/kids-display.bin video=<connector>:1920x1080@60D`. The first parameter
+  makes every layer see a screen with one size: the boot splash, X, the desktop, the Display settings
+  panel. The `D` forces the port on, so picture and sound are sent whether or not a TV was detected.
+- The same file sets `GRUB_RECORDFAIL_TIMEOUT=0`. Without it, every start after a power cut or a
+  switched-off start waits 30 seconds at a boot menu nobody can see.
+
+Find the connector while a TV is plugged in:
+`for c in /sys/class/drm/card*-*; do echo "$c $(cat $c/status)"; done`.
+
+Choose the size from the PC's limits, not from the TV's label:
+- **1080p at 60 Hz is the default.** Every HD and 4K TV takes it, and a 4K panel shows it with each pixel
+  doubled. Read the PC's own limit in `/var/log/Xorg.0.log` ("HDMI max TMDS frequency"): 300000 kHz means
+  4K only at 30 Hz. That makes the pointer and games sluggish, runs 3D games hot, and leaves games with
+  fixed-size windows at a quarter of their size.
+- 720p is the lightest signal, but fixed 1024x768 game windows no longer fit. Use it only with `SCALE = 2/3`
+  in `simple_desktop.py` and the text scaling factor, panel, dock, cursor and menu sizes scaled to match.
+
+Check after the restart:
+- `cat /proc/cmdline` carries both parameters, and `journalctl -b -k | grep forcing` names the connector;
+- `sudo grep -A1 'recordfail}" = 1' /boot/grub/grub.cfg` shows `set timeout=0`;
+- `xrandr --query` (as the child, `DISPLAY=:0`) lists one size only;
+- `grep -E "eld_valid|monitor_name" /proc/asound/card*/eld*` shows `eld_valid 1` with the profile's name;
+- `pactl get-default-sink` is the HDMI sink. A sink that is new starts at 40 % volume. Set it to 100 %
+  (`pactl set-sink-volume <hdmi sink> 100%`), wait a few seconds for WirePlumber to save it before any
+  restart, and let the TV remote set the loudness;
+- if someone changed the resolution by hand earlier, delete `~/.config/cinnamon-monitors.xml` and re-run
+  `simple_desktop.py` to put the tiles back. A child can still drag a tile; the same re-run repairs that;
+- `sudo kids-pc-check` reports the lock under "Display".
+
+Prove the forced port without unplugging anything, on a spare, empty connector (as root):
+`cat kids-display.bin > /sys/kernel/debug/dri/<n>/<spare>/edid_override`, then
+`echo on-digital > /sys/class/drm/card<n>-<spare>/status`. It must read `connected` with one mode, and the
+desktop gains a second screen. Undo with `echo detect > .../status` and
+`printf reset > .../edid_override`. The profile alone is not enough: on kernel 7.0 an empty port with only
+the profile stays `disconnected`.
+
+Limits: with the port forced on, the built-in speaker is never the fallback, and a second screen on another
+port becomes an extended desktop. `edid-decode --check` reports one failure on purpose (no 640x480 fallback).
+
+## When the family says "nothing came on the TV"
+
+The journal keeps every start. `Xorg.0.log.old` and `.xsession-errors.old` keep only the start before the
+current one, so copy those two aside before you restart the PC. Read them before changing anything:
+- `sudo journalctl --list-boots`: how many starts there were and how long each lasted. Many short ones
+  mean they gave up before the desktop came.
+- `sudo grep -a -E "Output .* (connected|disconnected)" /var/log/Xorg.0.log.old`: whether any TV was seen
+  when X started on the previous boot.
+- Per boot, `sudo journalctl -b <n> -k | grep -E "i915drmfb|HPD interrupt storm"`: the time of the first
+  line is when a screen was first detected. A storm means the "TV present" signal was flapping, which points
+  at the cable or how it was seated.
+- `~/.xsession-errors.old`: "primaryMonitor is undefined" means the desktop started with no screen.
+- Time to a visible desktop: the gap between "About to start Cinnamon" and "Cinnamon started at" in
+  `~/.xsession-errors`. `systemd-analyze` does not include it. On the reference build it was 80 s of black
+  while a service kept the data disk busy; see what holds the disk with
+  `journalctl -b | grep -E "timed out|Activating|activated"`. After the fix the desktop shows about 45 s
+  after power-on. The honest measure is a stopwatch from the power button to the tiles, on a cold start,
+  three times: it includes the firmware, the boot menu and the kernel, which no log line covers.
+
 ## HDMI sound out of the box (PipeWire + WirePlumber 0.4)
+
+With the display lock above, the HDMI sink exists from power-on and step 3 no longer applies; steps 1, 2
+and 4 still do.
 
 1. Check the version: `wireplumber --version` (Mint 22 ships 0.4). For 0.4, copy `config/51-prefer-hdmi.lua`
    to `~/.config/wireplumber/main.lua.d/`. It sets priority 2000 on every sink whose name matches
@@ -143,3 +220,7 @@ Disable unused services: ModemManager, casper-md5check, kerneloops, openvpn, tou
    - volume on the TV remote;
    - switching off and power cuts;
    - Wi-Fi, hot weather, and a what-to-try table.
+6. **Picture and cable:** the display lock is installed and checked (section above), the time from
+   power-on to a visible desktop is measured and written in the guide, and the HDMI cable that works at
+   the build place travels with the PC. Give the family the order: TV on and on the right HDMI input,
+   cable in, mouse receiver in, power last, then wait a full minute without pressing the power button.

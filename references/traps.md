@@ -46,6 +46,7 @@
 | Curriculum from the wrong board | A 13-year-old on a state board got 170 GB of CBSE (NCERT) videos and Khan Academy; all removed. Ask the board first. |
 | YouTube licence | Download only items whose licence is CC on both DIKSHA and YouTube; about a third fail. |
 | `kiwix-manage` stores relative paths | Build `library.xml` in the library's own folder (`kiwix-library-refresh` does). |
+| Rebuilding the library catalogue at every start | Reading 65 collections from a hard disk took over 90 s: the service hit its time limit, restarted in a loop, and starved the desktop of the disk (80 s of black after power-on). `kiwix-library-refresh` now rebuilds only when books were added or removed, and the service runs with idle disk priority and a 45-minute limit. |
 | aria2 stalls on DNS mid-download | `--async-dns=false`, resume with `-c`. Overlapping Gutenberg sets (lcc-f is inside lcc-cdef): skip duplicates. |
 | SuperTuxKart with all add-on karts | OOM-kill at 7 GB on 8 GB RAM; keep about 40 karts. |
 | Gaia Sky texture packs in `dataFiles` | Crash at start; leave them out. |
@@ -73,4 +74,12 @@
 | A health check that treats any `nmcli` failure as "not found" | NetworkManager not answering (exit 8) is not "no such connection" (exit 10). The forget-Wi-Fi job only cleans up after exit 10. |
 | `pkcheck --process` on another user's process without sudo | It exits 127, which reads as "not authorised". Run it with sudo. |
 | Timeshift crashes after rsync (`free(): invalid pointer`) | Delete the partial snapshot directory and run it again. |
+| Letting Linux choose the picture size on a TV | A 4K TV offered 4096x2160 and the desktop spilled past the panel's edges; a 2014 Intel HDMI port does 4K only at 30 Hz; and at any size but the designed one Nemo re-flows the desktop tiles. Lock one size with `install_display_lock.sh` (1080p at 60 Hz). |
+| The PC starts before the TV is detected | X starts with no output and Cinnamon starts broken ("primaryMonitor is undefined"); it stays blank when the TV appears. The display lock forces the HDMI port on, so there is always a screen. |
+| A display profile (`drm.edid_firmware`) without forcing the port | On kernel 7.0 an undetected port stays `disconnected`. It needs `video=<connector>:<size>@60D` as well; `install_display_lock.sh` sets both. |
+| "Boot takes 17 s" from `systemd-analyze` | That ends before the desktop is drawn. The family saw 80 s of black. Measure "About to start Cinnamon" to "Cinnamon started at" in `~/.xsession-errors`. |
+| A family that sees a blank TV switches the PC off and on | Each interrupted start makes the next one wait 30 s at GRUB's hidden menu (`recordfail`), so it looks even more dead. `install_display_lock.sh` sets `GRUB_RECORDFAIL_TIMEOUT=0`. Tell the family to wait a full minute. |
+| A new HDMI sound sink | It starts at 40 % volume, and a change made seconds before a restart is not saved. Set 100 %, wait, then restart and read it back. |
+| The safety check right after a start says "ssh not running" and "SSH accepts passwords" | SSH is started on demand by `ssh.socket`, and `sshd -T` fails until `/run/sshd` exists. `kids_pc_check.py` now counts the socket and makes the folder. |
+| `sudo -u <child> env ... prog &` in a command sent over SSH | The sudo wrapper stays as the parent and keeps the SSH command from ending. Start session programs from a script file run as the child. |
 | `systemctl show -p Result` of a unit that does not exist | Says `success`. A health check must first confirm the unit file exists (`kids_pc_check.py` matches by name pattern). |
