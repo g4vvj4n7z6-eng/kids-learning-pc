@@ -35,6 +35,7 @@ def render_column(match: re.Match) -> str:
 def main() -> None:
     text = (HERE / "guide_template.md").read_text(encoding="utf-8")
     text = text.replace("{DESKTOP}", data_uri("desktop.png")).replace("{DOCK}", data_uri("dock.png"))
+    text = text.replace("{START}", data_uri("starting.png"))
     text = re.sub(r'<div class="col">\s*(.*?)\s*</div>\s*(?=<div class="col">|</div>\s*$)',
                   render_column, text, flags=re.S)
     css = (HERE / "guide.css").read_text(encoding="utf-8")

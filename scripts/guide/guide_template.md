@@ -3,17 +3,22 @@
 <p class="sub">A Mac mini with hundreds of learning games, school lessons and an offline library. Most of it works without internet.</p>
 </div>
 
-<img class="desk" src="{DESKTOP}" alt="The desktop: four boxes of icons">
+<div class="pics">
+<figure class="first"><img src="{START}" alt="The start-up cartoon"><figcaption><b>First:</b> this cartoon, after about half a minute</figcaption></figure>
+<figure class="then"><img src="{DESKTOP}" alt="The desktop: four boxes of icons"><figcaption><b>Then:</b> the desktop, after about a minute</figcaption></figure>
+</div>
 
 <div class="cols">
 <div class="col">
 
 ## Switching on
 
-1. Turn the TV on and set its input to **HDMI**.
-2. Press the **round button on the back of the Mac**, next to the power cable. In about a minute the screen above appears by itself. **No password is needed.**
-3. **Keyboard:** switch it on and press any key. It connects in a few seconds.
-4. **Mouse:** switch it on. The **small USB receiver must stay plugged into the back of the Mac**, or the mouse will not move.
+1. Switch the **TV on first** and wait for its home screen.
+2. Push the **HDMI cable** firmly into the Mac and the TV. With the TV remote, choose the **HDMI number** the cable is in.
+3. Connect the Mac's **power cable** and switch on the wall socket. It starts by itself. Next time, press the **round button on its back** once.
+4. **Wait, and press nothing.** After about half a minute you see the cartoon and hear a **chime**. After about a minute the desktop is there. **No password is needed.**
+
+The **keyboard and mouse** are already connected. The mouse's **small USB receiver must stay in the back of the Mac**.
 
 ## Using it
 
@@ -36,9 +41,9 @@
 </div>
 <div class="col">
 
-## Internet (only for the Online box)
+## Wi-Fi: do this once, on the first day
 
-Click the **Wi-Fi icon** in the top-right corner, choose your Wi-Fi, type its password and click **Connect**. You only do this once.
+Click the **Wi-Fi icon** in the top-right corner, choose your Wi-Fi, type its password and click **Connect**. The Online box needs it, and so does help from far away.
 
 ## Hot weather
 
@@ -53,7 +58,8 @@ Click the **Wi-Fi icon** in the top-right corner, choose your Wi-Fi, type its pa
 
 | Problem | Try this |
 |---|---|
-| No picture | TV on and set to **HDMI**; cable pushed in at both ends. |
+| No picture, but you heard the chime | The Mac is fine, **leave it on**. Choose the right **HDMI number** on the TV; pull the cable out and push it in again at both ends. |
+| No picture and no chime after 2 minutes | Check the wall socket and power cable, then press the **round button** once. |
 | Edges of the picture cut off | In the TV's picture settings choose **Just Scan** or **Screen Fit**. |
 | No sound | TV volume up and **not muted**. |
 | Mouse does not move | Mouse switched on; **USB receiver** plugged in; new battery. |

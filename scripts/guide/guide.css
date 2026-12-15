@@ -1,11 +1,16 @@
-/* One-page quick guide for the Mac computer's new owner: large, plain, printable. */
+/* One-page quick guide for the Mac mini's new owner: large, plain, printable. */
 @page { size: A4; margin: 0; }
 body { font-family: "Inter", "Segoe UI", Arial, sans-serif; font-size: 10pt; line-height: 1.3;
        color: #1d2433; margin: 0; padding: 9mm 12mm 7mm 12mm; }
 .hero { background: #1f3f7a; color: #fff; border-radius: 10px; padding: 9px 16px 10px 16px; margin-bottom: 8px; }
 .hero h1 { color: #fff; font-size: 21pt; margin: 0 0 2px 0; border: none; padding: 0; }
 .hero .sub { margin: 0; font-size: 10pt; color: #dfe8ff; }
-img.desk { display: block; width: 82%; margin-left: auto !important; margin-right: auto !important; border-radius: 8px; border: 1px solid #c8d2e6; margin: 0 0 8px 0; }
+.pics { display: flex; gap: 12px; align-items: flex-end; margin: 0 0 8px 0; }
+.pics figure { margin: 0; }
+.pics .first { flex: 1; min-width: 0; }
+.pics .then { flex: 1; min-width: 0; }
+.pics img { display: block; width: 100%; margin: 0; border-radius: 8px; border: 1px solid #c8d2e6; }
+.pics figcaption { font-size: 9.2pt; color: #1f3f7a; text-align: center; margin-top: 3px; }
 .cols { display: flex; gap: 14px; }
 .col { flex: 1; min-width: 0; }
 h2 { font-size: 12pt; color: #1f3f7a; margin: 6px 0 3px 0; padding: 0 0 2px 0;

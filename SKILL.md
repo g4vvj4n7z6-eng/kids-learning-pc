@@ -56,7 +56,8 @@ Follow **references/build-phases.md** step by step. Each phase ends with a check
   themes or unfiltered streaming (remove Hypnotix). A six-year-old gets pictures, not paragraphs.
 - **Lock the picture before handover.** `install_display_lock.sh` gives one size (1080p at 60 Hz) on any TV
   and forces the HDMI port on. Choose the size from the PC's limits, not the TV's label, and measure the
-  time from power-on to a visible desktop: `systemd-analyze` does not show it. Fill that time with
+  time from the power switch to a visible desktop with a stopwatch: `systemd-analyze`, the journal and
+  `/proc/uptime` all start counting 10 to 15 s later. Fill that time with
   `install_start_show.sh` (animation and chime): a black TV gets switched off.
 - **Passwords:** the parent types them, in their own terminal (`sudo passwd <user>`). Never set or see one.
 - **Before going public or handing over:** remove the setup key and the setup sudo rule (`90-setup`; the

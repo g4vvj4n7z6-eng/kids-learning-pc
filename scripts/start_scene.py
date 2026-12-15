@@ -8,7 +8,7 @@ from __future__ import annotations
 import math
 
 WIDTH, HEIGHT = 1920, 1080
-# How long the animation usually runs: from the X server starting (about 10 s after power-on) to the
+# How long the animation usually runs: from the X server starting (about 10 s after Linux starts) to the
 # desktop being ready. The walkers pace themselves by it.
 EXPECTED_SECONDS = 35.0
 WAITING_LIMIT = 0.92      # the walkers stop just short of the flag until the desktop really is ready

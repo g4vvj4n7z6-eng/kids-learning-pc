@@ -97,7 +97,8 @@ current one, so copy those two aside before you restart the PC. Read them before
   `~/.xsession-errors`. `systemd-analyze` does not include it. On the reference build it was 80 s of black
   while a service kept the data disk busy; see what holds the disk with
   `journalctl -b | grep -E "timed out|Activating|activated"`. After the fix the desktop shows about 45 s
-  after power-on. The honest measure is a stopwatch from the power button to the tiles, on a cold start,
+  after Linux starts, so about a minute after the power switch (the firmware and the boot menu take another
+  10 to 15 s). The honest measure is a stopwatch from the power button to the tiles, on a cold start,
   three times: it includes the firmware, the boot menu and the kernel, which no log line covers.
 
 ## A start the family can see and hear
@@ -110,18 +111,19 @@ for a dead computer and switches it off. `sudo bash install_start_show.sh` fills
 - **Animation** (`start_animation.py` → `/usr/local/bin/kids-start-animation`): a penguin and a chick walk
   towards a flag, pacing themselves by `EXPECTED_SECONDS` in `start_scene.py`, among a rocket, balloons,
   butterflies and twinkling stars. lightdm starts it with `display-setup-script` as soon as the X server is
-  up, about 10 s after power-on, and it leaves when the desktop lists its first window. It never stays
+  up, about 10 s after Linux starts, and it leaves when the desktop lists its first window. It never stays
   longer than 120 s, and the launcher adds an outside limit of 150 s. It shows once per start of the PC:
   after a logout lightdm runs the same script for the login screen, which must not be covered. The
   pictures are drawn once by `make_start_art.py` from the colour emoji font.
 - **Still picture** (`start_picture.py`): shown instead if the animation ends with any error.
 - **Chime** (`start_chime.sh`, user unit `kids-start-chime.service`): plays on every sound output, the PC's
-  own speaker and the HDMI TV, 15 to 20 s after power-on. It tells the family the PC is on even if the TV
+  own speaker and the HDMI TV, 15 to 20 s after Linux starts. It tells the family the PC is on even if the TV
   shows nothing, and proves the TV's sound. It runs in the child's session only (`ConditionUser=`).
 
 Set `EXPECTED_SECONDS` in `start_scene.py` to how long the animation runs on this PC: the time from
-power-on to a visible desktop, less the 10 s before it appears. Change the wording in `make_start_art.py`
-and `make_start_picture.py`. Then run the installer again.
+power-on to a visible desktop, less the time before it appears. `watch_start.py` (below) prints when it
+begins and ends. Change the wording in `make_start_art.py` and `make_start_picture.py`. Then run the
+installer again.
 
 Check it on a real restart, not by eye alone. Restart the PC and, as soon as SSH answers, run
 `sudo python3 watch_start.py [child's login]`. It samples the screen three times a second and reports in
@@ -248,17 +250,19 @@ Disable unused services: ModemManager, casper-md5check, kerneloops, openvpn, tou
         `sudo bash -c 'p=$(nmcli --escape no -s -g 802-11-wireless-security.psk connection show "$0") && [ -n "$p" ] && grep -rIlF -- "$p" "$1/etc" "$1/var/lib/NetworkManager" | wc -l' "<saved name>" "$S"`
         prints 0. No output at all means the saved name was not found: correct it and run it again;
       - `sudo cat /var/log/kids-pc-check.txt` still says ALL OK.
-5. **Printed guide:** `scripts/guide/`. Put a screenshot of the finished desktop (`desktop.png`) and the dock
-   (`dock.png`) next to `build_guide.py`, edit `guide_template.md`, run `python build_guide.py`; it uses the
-   pro-pdf renderer (Chromium) and must fit one A4 page. It covers:
-   - switching on (the round button on the back) and the mouse receiver;
+5. **Printed guide:** `scripts/guide/`. Put a screenshot of the finished desktop (`desktop.png`), the dock
+   (`dock.png`) and the start-up animation (`starting.png`, saved by
+   `sudo python3 watch_start.py <login> starting.png` during a restart) next to `build_guide.py`, edit
+   `guide_template.md`, run `python build_guide.py`; it uses the pro-pdf renderer (Chromium) and must fit one
+   A4 page. It covers:
+   - switching on, in order, with what they will see and hear, and the mouse receiver;
    - the red dot and the STOP sign;
    - volume on the TV remote;
    - switching off and power cuts;
-   - Wi-Fi, hot weather, and a what-to-try table.
+   - Wi-Fi, hot weather, and a what-to-try table (no picture with and without the chime are two rows).
 6. **Picture and cable:** the display lock is installed and checked (section above), the time from
    power-on to a visible desktop is measured and written in the guide, and the HDMI cable that works at
    the build place travels with the PC. Give the family the order: TV on and on the right HDMI input,
    cable in, mouse receiver in, power last, then wait a full minute without pressing the power button.
-   Tell them what they will notice: the animation after about 10 seconds, the chime after about 20, the
-   desktop after about 45.
+   Tell them what they will notice, counted from the power switch: the animation and the chime after
+   about half a minute, the desktop after about a minute. The guide says the same.

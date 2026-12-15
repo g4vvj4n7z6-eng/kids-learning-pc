@@ -1,7 +1,7 @@
 #!/bin/bash
 # Start-up chime: tells the family the PC is on even if the TV shows nothing, and proves the TV's sound.
 # Plays on every sound output (the PC's own speaker and the HDMI TV) as soon as the sound system is up,
-# 15 to 20 seconds after power-on. Run by the user service kids-start-chime.service.
+# 15 to 20 seconds after Linux starts. Run by the user service kids-start-chime.service.
 SOUND="${KIDS_CHIME_SOUND:-/usr/share/sounds/LinuxMint/stereo/desktop-login.ogg}"
 [ -r "$SOUND" ] || { echo "chime sound missing: $SOUND"; exit 1; }
 

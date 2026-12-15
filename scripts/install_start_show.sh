@@ -2,7 +2,7 @@
 # A start the family can see and hear, instead of half a minute of black TV:
 #   - a start-up animation from the moment the graphics start until the desktop is ready
 #     (start_animation.py; if it cannot start, the still "Starting up" picture from start_picture.py);
-#   - a chime on the PC's own speaker and on the TV 15 to 20 seconds after power-on (start_chime.sh),
+#   - a chime on the PC's own speaker and on the TV 15 to 20 seconds after Linux starts (start_chime.sh),
 #     so they know it is on even if the TV shows nothing, and that the TV's sound works.
 # The animation shows once per start of the PC, never over the login screen after a logout.
 # Run on the kids' PC from scripts/, with config/ beside it:
